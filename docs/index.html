@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StreamCraft Studio — Zero-Lag Animated OBS Browser Source Widgets (Free + Pro)</title>
+  <meta name="description" content="Customize 7 animated OBS Browser Source widgets live in your browser across 6 curated themes (42 HTML files + 6 StreamElements CSS packs). Download Minimal Glass free or unlock Pro." />
+  <meta name="keywords" content="OBS browser source widgets, free OBS overlay, OBS starting soon timer, OBS goal bar, OBS webcam frame, subathon timer OBS, cyberpunk stream overlay, lofi stream overlay" />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="StreamCraft Studio — Animated OBS Widgets You Customize Live" />
+  <meta property="og:description" content="6 Themes, 7 Widget Types, 42 standalone OBS .HTML files + 6 StreamElements CSS themes. Zero cloud lag, zero monthly fees." />
+  <meta property="og:url" content="https://oscarinusz.github.io/streamcraft-studio/" />
+  <meta property="og:image" content="https://oscarinusz.github.io/streamcraft-studio/assets/og-banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="StreamCraft Studio — Animated OBS Browser Source Widgets" />
+  <meta name="twitter:description" content="Customize live in your browser, drop straight into OBS Studio or Streamlabs. 7 widgets × 6 themes." />
+  <meta name="twitter:image" content="https://oscarinusz.github.io/streamcraft-studio/assets/og-banner.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">StreamCraft <small>Studio</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#studio" data-i18n="navStudio">Live Studio</a>
+        <a href="#pricing" data-i18n="navPricing">Pricing</a>
+        <a href="#setup" data-i18n="navSetup">OBS Setup</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+      </nav>
+      <div class="topbar-actions">
+        <button type="button" id="lang-toggle" class="btn btn-ghost btn-sm" aria-label="Switch language">ES / EN</button>
+        <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="navUnlock">Get Pro — 19€</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-pill" data-i18n="heroBadge">6 Themes • 7 Widget Types • 42 OBS .HTML Files + 6 StreamElements CSS</div>
+        <h1 data-i18n="heroTitle">Animated OBS Widgets You Customize Live & Own Forever</h1>
+        <p class="hero-sub" data-i18n="heroSub">
+          No monthly SaaS subscriptions, no cloud outages, and zero OBS plugins. Tweak your Starting Soon screens, Subathon Timers, Goal Bars, Live Tickers, Social Rotators, Chat Boxes, and Webcam Frames right below — then drop the standalone .html file straight into OBS.
+        </p>
+        <div class="hero-cta">
+          <a href="#studio" class="btn btn-primary btn-lg" data-i18n="heroCtaPrimary">Launch Live Customizer</a>
+          <a href="#pricing" class="btn btn-secondary btn-lg" data-i18n="heroCtaSecondary">Compare Free vs. Pro (48 Files)</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>6</strong><span data-i18n="statThemes">Curated Themes</span></div>
+          <div class="stat"><strong>42+6</strong><span data-i18n="statFiles">OBS HTML + CSS Files</span></div>
+          <div class="stat"><strong>0%</strong><span data-i18n="statCloud">Cloud Dependency</span></div>
+          <div class="stat"><strong>60 fps</strong><span data-i18n="statFps">Smooth CSS/Canvas</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Studio -->
+    <section id="studio" class="studio-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="studioTitle">Interactive Live Studio</h2>
+          <p data-i18n="studioSub">Test any of the 7 widgets across all 6 themes live at 60fps. Download Minimal Glass free, or unlock the full 48-file Pro Suite.</p>
+        </div>
+
+        <div class="studio-grid">
+          <!-- Left Controls -->
+          <aside class="studio-controls card-panel">
+            <div class="control-block">
+              <div class="control-label" data-i18n="labelChooseWidget">1. Choose OBS Widget (7 Types)</div>
+              <div id="widget-selector" class="pill-grid"></div>
+            </div>
+
+            <div class="control-block">
+              <div class="control-label" data-i18n="labelChooseTheme">2. Choose Visual Theme (6 Themes)</div>
+              <div id="theme-selector" class="theme-grid"></div>
+            </div>
+
+            <div class="control-block">
+              <div class="control-label" data-i18n="labelCustomize">3. Customize Text & Settings</div>
+              <div id="dynamic-fields" class="fields-stack"></div>
+            </div>
+          </aside>
+
+          <!-- Right Preview Stage -->
+          <div class="studio-preview card-panel">
+            <div class="preview-toolbar">
+              <div class="preview-meta">
+                <span id="preview-badge" class="tier-badge">FREE</span>
+                <span id="preview-title" class="preview-name">Animated Scene Screen — Minimal Glass</span>
+                <span id="preview-size" class="size-chip">1920 × 1080</span>
+              </div>
+              <div class="backdrop-switch">
+                <span class="backdrop-label" data-i18n="backdropLabel">Backdrop:</span>
+                <button type="button" id="bg-dark-btn" class="chip-btn active" data-i18n="bgDark">Dark</button>
+                <button type="button" id="bg-checker-btn" class="chip-btn" data-i18n="bgChecker">Transparent Grid</button>
+              </div>
+            </div>
+
+            <div id="stage-frame-wrap" class="stage-frame-wrap backdrop-dark">
+              <iframe id="preview-frame" title="OBS Widget Live Preview" sandbox="allow-scripts"></iframe>
+            </div>
+
+            <div class="preview-actions">
+              <div id="action-primary-wrap" class="action-buttons"></div>
+              <button type="button" id="copy-obs-btn" class="btn btn-secondary" data-i18n="btnCopySteps">Copy OBS Setup Steps</button>
+            </div>
+            <p id="studio-feedback" class="feedback-line" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="pricing-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="pricingTitle">One-Time Pricing. Yours Forever.</h2>
+          <p data-i18n="pricingSub">Start free with Minimal Glass or grab the complete 48-file studio suite via instant PayPal checkout.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div class="price-tier" data-i18n="tierFreeName">Free Starter</div>
+            <div class="price-amount">0€</div>
+            <p class="price-desc" data-i18n="tierFreeDesc">Full Minimal Glass theme across all 7 OBS widgets.</p>
+            <ul class="price-list">
+              <li data-i18n="fFree1">7 standalone OBS .html widgets (no watermark)</li>
+              <li data-i18n="fFree2">Live browser customizer access</li>
+              <li data-i18n="fFree3">URL parameter overrides (?title=, ?current=)</li>
+              <li data-i18n="fFree4">Personal & stream broadcast use</li>
+            </ul>
+            <a href="#studio" class="btn btn-secondary btn-full" data-i18n="btnStartFree">Customize & Download Free</a>
+          </article>
+
+          <article class="price-card featured">
+            <div class="popular-tag" data-i18n="mostPopular">INSTANT PAYPAL • SAVE 50%</div>
+            <div class="price-tier" data-i18n="tierProName">Pro All-Access Suite (Payhip)</div>
+            <div class="price-amount"><s class="anchor-price">39€</s> 19€</div>
+            <p class="price-desc" data-i18n="tierProDesc">Every theme, every widget, StreamElements CSS, commercial license & lifetime updates.</p>
+            <ul class="price-list">
+              <li data-i18n="fPro1">All 6 themes × 7 widgets (42 .html files)</li>
+              <li data-i18n="fPro2">6 StreamElements / Streamlabs Chat CSS themes</li>
+              <li data-i18n="fPro3">Commercial license for client & agency setups</li>
+              <li data-i18n="fPro4">Instant ZIP download via PayPal or Card</li>
+            </ul>
+            <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" data-i18n="btnBuyPro">Unlock Pro Suite — 19€ (Payhip)</a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-tier" data-i18n="tierItchName">itch.io Creator Bundle</div>
+            <div class="price-amount">$19</div>
+            <p class="price-desc" data-i18n="tierItchDesc">Same full 48-file Pro Suite + Free Minimal Glass demo directly on itch.io.</p>
+            <ul class="price-list">
+              <li data-i18n="fItch1">42 OBS HTML widgets + 6 Chat CSS files</li>
+              <li data-i18n="fItch2">Includes Free Starter demo download</li>
+              <li data-i18n="fItch3">Integrated itch.io library & update alerts</li>
+              <li data-i18n="fItch4">Fast PayPal & Card checkout</li>
+            </ul>
+            <a href="https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-full" data-i18n="btnBuyItch">Get on itch.io — $19</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- OBS 3-Step Setup -->
+    <section id="setup" class="setup-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="setupTitle">30-Second OBS Studio Setup</h2>
+          <p data-i18n="setupSub">Works on OBS Studio, Streamlabs Desktop, Twitch, YouTube, Kick, and offline recordings.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3 data-i18n="s1Title">Customize & Save .HTML</h3>
+            <p data-i18n="s1Desc">Configure your titles, timer, goals, ticker, or handles in the Live Studio above and save the self-contained .html file anywhere on your PC.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3 data-i18n="s2Title">Add OBS Browser Source</h3>
+            <p data-i18n="s2Desc">In OBS Studio, click + under Sources → Browser → tick "Local file" and select your downloaded .html file.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3 data-i18n="s3Title">Set Size & Go Live</h3>
+            <p data-i18n="s3Desc">Enter the recommended width & height (e.g. 1920×1080 for Scenes or 800×160 for Goal Bar). Transparency works automatically!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="faqTitle">Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-grid">
+          <details class="faq-item" open>
+            <summary data-i18n="q1">Do I need an internet connection or third-party account to run these in OBS?</summary>
+            <p data-i18n="a1">No. Every widget is a single self-contained HTML file with inline CSS, SVGs, and JavaScript. Even if an external platform goes down, your overlays stay 100% rock solid.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="q2">Can I update numbers or text without re-downloading?</summary>
+            <p data-i18n="a2">Yes! Every widget supports clean URL query parameters (for example ?current=410&target=500 on the Goal Bar or ?hours=2&mins=30 on the Subathon Timer).</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="q3">How do I pay and receive the Pro Suite?</summary>
+            <p data-i18n="a3">Checkout runs safely via Payhip and itch.io supporting instant PayPal and card payments. Right after payment, you receive the full ZIP archive containing all 42 HTML widgets, 6 StreamElements CSS themes, and commercial license.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="q4">Will this slow down my PC or drop frames while gaming?</summary>
+            <p data-i18n="a4">Widgets run GPU-accelerated CSS transforms and lightweight 2D canvas particles inside OBS Browser Source with negligible CPU impact.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-seo-links">
+        <span data-i18n="footerGuides">Free OBS Guides:</span>
+        <a href="./free-obs-countdown-timer.html">OBS Countdown &amp; Subathon Timer</a>
+        <a href="./free-obs-goal-bar.html">Free OBS Goal Bar</a>
+        <a href="./free-obs-webcam-frame.html">OBS Webcam Frame</a>
+        <a href="./obs-cyberpunk-lofi-overlays.html">Cyberpunk &amp; Lofi Overlays</a>
+        <a href="https://github.com/oscarinusz/streamcraft-studio" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <div class="footer-inner">
+        <span>© 2026 StreamCraft Studio. <span data-i18n="footerNote">Built for creators — zero subscriptions, 100% local OBS widgets.</span></span>
+        <a href="#studio" data-i18n="backTop">Back to Studio ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Pro Checkout Modal -->
+  <div id="pro-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button type="button" id="close-modal-btn" class="modal-close" aria-label="Close">×</button>
+      <div class="hero-pill" data-i18n="modalBadge">StreamCraft Pro All-Access Suite</div>
+      <h3 id="modal-title" data-i18n="modalTitle">Unlock All 6 Themes (42 OBS Widgets + 6 CSS) — 19€</h3>
+      <p id="modal-desc" class="modal-sub" data-i18n="modalDesc">
+        Instant ZIP download with Minimal Glass, Cyberpunk Neon, Cozy Lofi Café, Obsidian RPG, Retro CRT Arcade, and Tactical Esports — across all 7 widget types + StreamElements CSS + commercial license.
+      </p>
+      <ul class="price-list modal-list">
+        <li data-i18n="mItem1">42 standalone .html files (clean, zero watermark) organized by theme</li>
+        <li data-i18n="mItem2">6 matching StreamElements / Streamlabs Chat CSS stylesheets</li>
+        <li data-i18n="mItem3">Commercial use license + instant PayPal checkout via Payhip or itch.io</li>
+      </ul>
+      <div id="modal-checkout-links" class="modal-actions"></div>
+      <p id="modal-status-note" class="modal-note"></p>
+    </div>
+  </div>
+
+  <script type="module" src="./src/studio-app.js"></script>
+</body>
+</html>

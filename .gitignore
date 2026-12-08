@@ -1,0 +1,8 @@
+# Never publish paid ZIP archives or runtime files to the public GitHub repo
+dist/
+.preview.pid
+.tmp_shots/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

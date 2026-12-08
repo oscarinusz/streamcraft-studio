@@ -1,0 +1,12 @@
+{
+  "name": "streamcraft-studio",
+  "version": "1.0.0",
+  "description": "Zero-lag animated OBS Browser Source widgets and live customizer storefront.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "preview": "node scripts/preview-server.mjs"
+  }
+}
