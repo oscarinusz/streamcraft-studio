@@ -5,6 +5,8 @@ import { WIDGETS, generateStreamElementsCss, generateWidgetHtml, getWidgetById }
 const I18N = {
   en: {
     navStudio: 'Live Studio',
+    navTools: 'Free Tools',
+    navNiches: 'Niche Setups',
     navPricing: 'Pricing',
     navSetup: 'OBS Setup',
     navFaq: 'FAQ',
@@ -94,6 +96,8 @@ const I18N = {
   },
   es: {
     navStudio: 'Estudio en Vivo',
+    navTools: 'Herramientas Gratis',
+    navNiches: 'Por Juego / Nicho',
     navPricing: 'Precios',
     navSetup: 'Guía OBS',
     navFaq: 'Preguntas',
@@ -239,6 +243,8 @@ const state = {
 
 function applyUrlDeepLink() {
   const params = new URLSearchParams(window.location.search);
+  const langParam = params.get('lang');
+  if (langParam === 'es' || langParam === 'en') state.lang = langParam;
   const w = params.get('widget');
   const th = params.get('theme');
   if (w && WIDGETS.some((item) => item.id === w)) state.widgetId = w;

@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Twitch &amp; Kick Panel Maker (320×100 PNG Export) | StreamCraft Studio</title>
+  <meta name="description" content="Design crisp 320x100 Twitch and Kick About Me, Schedule, Donate, Discord, and PC Specs panel banners live in your browser. Instant PNG &amp; 6-panel ZIP export." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/tools/twitch-panel-generator.html" />
+  <meta property="og:title" content="Free Twitch &amp; Kick Panel Maker — StreamCraft Studio" />
+  <meta property="og:description" content="Create matching stream profile panels in seconds with 6 themes and instant PNG download." />
+  <meta property="og:image" content="https://oscarinusz.github.io/streamcraft-studio/assets/og-banner.png" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .tool-wrap { padding: 42px 0 64px; }
+    .tool-grid { display: grid; grid-template-columns: 380px 1fr; gap: 22px; align-items: start; }
+    .preset-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .canvas-stage {
+      min-height: 260px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      padding: 28px;
+      border-radius: 14px;
+      background:
+        radial-gradient(circle at 50% 25%, rgba(56, 189, 248, 0.14), transparent 55%),
+        #05070d;
+      border: 1px solid var(--border);
+    }
+    #panel-canvas {
+      width: min(480px, 100%);
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.6);
+    }
+    .icon-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .tool-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .promo-strip {
+      margin-top: 28px;
+      padding: 20px 24px;
+      border-radius: 14px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    @media (max-width: 960px) { .tool-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">StreamCraft <small>Tools</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html#studio">Widget Studio</a>
+        <a href="./index.html">Free Tools</a>
+        <a href="../niches/index.html">Niche Setups</a>
+        <a href="../index.html#pricing">Pricing</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get Pro — 19€</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="tool-wrap">
+    <div class="container">
+      <div class="section-head">
+        <div class="hero-pill">Free Browser Tool • Instant 320×100 PNG Export</div>
+        <h1>Twitch &amp; Kick Panel Banner Maker</h1>
+        <p>Create crisp profile panels matching your OBS overlays. Download Minimal Glass PNGs free — or grab all 6 themes + 42 OBS widgets in Pro.</p>
+      </div>
+
+      <div class="tool-grid">
+        <aside class="card-panel">
+          <div class="control-block">
+            <div class="control-label">1. Quick Preset</div>
+            <div id="preset-list" class="preset-pills"></div>
+          </div>
+
+          <div class="control-block">
+            <div class="control-label">2. Panel Text &amp; Icon</div>
+            <div class="fields-stack">
+              <div class="field-group">
+                <label for="panel-title">Main Title</label>
+                <input id="panel-title" type="text" value="ABOUT ME" maxlength="22" />
+              </div>
+              <div class="field-group">
+                <label for="panel-sub">Sub-label (optional)</label>
+                <input id="panel-sub" type="text" value="CLICK TO LEARN MORE" maxlength="32" />
+              </div>
+              <div class="field-group">
+                <label>Panel Icon</label>
+                <div id="icon-picker" class="icon-grid"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <div class="control-label">3. Visual Theme</div>
+            <div id="theme-picker" class="theme-grid"></div>
+          </div>
+        </aside>
+
+        <section class="card-panel">
+          <div class="preview-toolbar">
+            <div class="preview-meta">
+              <span id="panel-tier-badge" class="tier-badge">FREE</span>
+              <strong id="panel-theme-title">Minimal Glass — 320 × 100 PNG</strong>
+            </div>
+            <span class="size-chip">Twitch &amp; Kick Standard</span>
+          </div>
+
+          <div class="canvas-stage">
+            <canvas id="panel-canvas" width="640" height="200"></canvas>
+            <p class="muted" style="color: var(--muted); font-size: 13px;">Exported at crisp 640×200 (2× Retina, automatically scales cleanly to Twitch 320px width).</p>
+          </div>
+
+          <div id="panel-actions" class="tool-actions"></div>
+          <p id="panel-feedback" class="feedback-line" aria-live="polite"></p>
+
+          <div class="promo-strip">
+            <div>
+              <strong>Want animated Starting Soon screens, Goal Bars &amp; Webcam Frames that match?</strong>
+              <div style="color: var(--muted); font-size: 13.5px;">Unlock 42 zero-lag OBS HTML widgets + 6 Chat CSS packs for a one-time 19€ payment.</div>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Payhip (19€ • PayPal)</a>
+              <a href="https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">itch.io ($19)</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft Studio — <a href="./index.html">More Free Creator Tools</a></span>
+      <a href="../index.html">Open OBS Widget Studio ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initPanelMaker() {
+      const THEMES = [
+        { id: 'minimal-glass', name: 'Minimal Glass', tier: 'free', bg1: '#0c1324', bg2: '#15223d', primary: '#38bdf8', secondary: '#a5f3fc', text: '#f8fafc', radius: 22 },
+        { id: 'cyberpunk-neon', name: 'Cyberpunk Neon', tier: 'pro', bg1: '#0b051c', bg2: '#220b3a', primary: '#ff2a85', secondary: '#00f5d4', text: '#fdf4ff', radius: 12 },
+        { id: 'cozy-lofi', name: 'Cozy Lofi Café', tier: 'pro', bg1: '#1d1512', bg2: '#33231b', primary: '#f59e0b', secondary: '#fb923c', text: '#fef3c7', radius: 28 },
+        { id: 'rpg-fantasy', name: 'Obsidian RPG', tier: 'pro', bg1: '#0d0b0e', bg2: '#211912', primary: '#d4af37', secondary: '#f97316', text: '#faf3e0', radius: 8 },
+        { id: 'retro-crt', name: 'Retro CRT Arcade', tier: 'pro', bg1: '#041208', bg2: '#092814', primary: '#22c55e', secondary: '#facc15', text: '#dcfce7', radius: 6 },
+        { id: 'tactical-esports', name: 'Tactical Esports', tier: 'pro', bg1: '#0b0d12', bg2: '#221017', primary: '#ef4444', secondary: '#f8fafc', text: '#ffffff', radius: 4 }
+      ];
+
+      const PRESETS = [
+        { title: 'ABOUT ME', sub: 'WELCOME TO THE STREAM', icon: 'star', slug: 'about-me' },
+        { title: 'SCHEDULE', sub: 'MON • WED • FRI 19:00', icon: 'calendar', slug: 'schedule' },
+        { title: 'DONATE', sub: 'SUPPORT THE STREAM', icon: 'heart', slug: 'donate' },
+        { title: 'DISCORD', sub: 'JOIN THE COMMUNITY', icon: 'discord', slug: 'discord' },
+        { title: 'PC SPECS', sub: 'GEAR & OBS SETUP', icon: 'pc', slug: 'pc-specs' },
+        { title: 'RULES', sub: 'BE KIND & HAVE FUN', icon: 'crown', slug: 'rules' }
+      ];
+
+      const ICONS = [
+        { id: 'star', label: 'Star' },
+        { id: 'gamepad', label: 'Game' },
+        { id: 'heart', label: 'Heart' },
+        { id: 'discord', label: 'Chat' },
+        { id: 'pc', label: 'Gear' },
+        { id: 'calendar', label: 'Sched' },
+        { id: 'bolt', label: 'Bolt' },
+        { id: 'crown', label: 'Crown' }
+      ];
+
+      const state = {
+        title: 'ABOUT ME',
+        sub: 'WELCOME TO THE STREAM',
+        icon: 'star',
+        themeId: 'minimal-glass'
+      };
+
+      const canvas = document.getElementById('panel-canvas');
+      const ctx = canvas.getContext('2d');
+      const titleInput = document.getElementById('panel-title');
+      const subInput = document.getElementById('panel-sub');
+
+      function drawRoundRectPath(c, x, y, w, h, r) {
+        c.beginPath();
+        c.moveTo(x + r, y);
+        c.lineTo(x + w - r, y);
+        c.quadraticCurveTo(x + w, y, x + w, y + r);
+        c.lineTo(x + w, y + h - r);
+        c.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+        c.lineTo(x + r, y + h);
+        c.quadraticCurveTo(x, y + h, x, y + h - r);
+        c.lineTo(x, y + r);
+        c.quadraticCurveTo(x, y, x + r, y);
+        c.closePath();
+      }
+
+      function drawVectorIcon(c, iconId, cx, cy, color) {
+        c.save();
+        c.translate(cx, cy);
+        c.strokeStyle = color;
+        c.fillStyle = color;
+        c.lineWidth = 3.2;
+        c.lineCap = 'round';
+        c.lineJoin = 'round';
+
+        if (iconId === 'star') {
+          c.beginPath();
+          for (let i = 0; i < 10; i++) {
+            const rad = i % 2 === 0 ? 22 : 10;
+            const ang = (Math.PI / 5) * i - Math.PI / 2;
+            const px = Math.cos(ang) * rad;
+            const py = Math.sin(ang) * rad;
+            if (i === 0) c.moveTo(px, py);
+            else c.lineTo(px, py);
+          }
+          c.closePath();
+          c.fill();
+        } else if (iconId === 'heart') {
+          c.beginPath();
+          c.moveTo(0, 18);
+          c.bezierCurveTo(-24, 4, -24, -18, 0, -6);
+          c.bezierCurveTo(24, -18, 24, 4, 0, 18);
+          c.fill();
+        } else if (iconId === 'bolt') {
+          c.beginPath();
+          c.moveTo(4, -22);
+          c.lineTo(-14, 2);
+          c.lineTo(-1, 2);
+          c.lineTo(-6, 22);
+          c.lineTo(15, -3);
+          c.lineTo(2, -3);
+          c.closePath();
+          c.fill();
+        } else if (iconId === 'crown') {
+          c.beginPath();
+          c.moveTo(-20, 14);
+          c.lineTo(-22, -10);
+          c.lineTo(-9, 2);
+          c.lineTo(0, -16);
+          c.lineTo(9, 2);
+          c.lineTo(22, -10);
+          c.lineTo(20, 14);
+          c.closePath();
+          c.fill();
+        } else if (iconId === 'calendar') {
+          c.strokeRect(-18, -14, 36, 30);
+          c.beginPath();
+          c.moveTo(-18, -4);
+          c.lineTo(18, -4);
+          c.moveTo(-9, -20);
+          c.lineTo(-9, -10);
+          c.moveTo(9, -20);
+          c.lineTo(9, -10);
+          c.stroke();
+        } else if (iconId === 'pc') {
+          c.strokeRect(-20, -16, 40, 26);
+          c.beginPath();
+          c.moveTo(-8, 10);
+          c.lineTo(-10, 18);
+          c.moveTo(8, 10);
+          c.lineTo(10, 18);
+          c.moveTo(-15, 18);
+          c.lineTo(15, 18);
+          c.stroke();
+        } else if (iconId === 'discord') {
+          drawRoundRectPath(c, -20, -15, 40, 26, 8);
+          c.stroke();
+          c.beginPath();
+          c.arc(-7, -2, 3.2, 0, Math.PI * 2);
+          c.arc(7, -2, 3.2, 0, Math.PI * 2);
+          c.fill();
+        } else {
+          drawRoundRectPath(c, -21, -12, 42, 24, 10);
+          c.stroke();
+          c.beginPath();
+          c.moveTo(-11, -4);
+          c.lineTo(-11, 4);
+          c.moveTo(-15, 0);
+          c.lineTo(-7, 0);
+          c.stroke();
+          c.beginPath();
+          c.arc(10, -2, 2.5, 0, Math.PI * 2);
+          c.arc(14, 3, 2.5, 0, Math.PI * 2);
+          c.fill();
+        }
+        c.restore();
+      }
+
+      function renderPanelOnCanvas(targetCtx, customCfg, withWatermark) {
+        const theme = THEMES.find((t) => t.id === customCfg.themeId) || THEMES[0];
+        const w = 640;
+        const h = 200;
+        targetCtx.clearRect(0, 0, w, h);
+
+        // Outer card with glow border
+        const grad = targetCtx.createLinearGradient(0, 0, w, h);
+        grad.addColorStop(0, theme.bg1);
+        grad.addColorStop(1, theme.bg2);
+
+        drawRoundRectPath(targetCtx, 8, 8, w - 16, h - 16, theme.radius);
+        targetCtx.fillStyle = grad;
+        targetCtx.fill();
+
+        // Accent top-left radial highlight
+        targetCtx.save();
+        targetCtx.clip();
+        const glow = targetCtx.createRadialGradient(100, 100, 10, 100, 100, 240);
+        glow.addColorStop(0, theme.primary + '38');
+        glow.addColorStop(1, 'transparent');
+        targetCtx.fillStyle = glow;
+        targetCtx.fillRect(0, 0, w, h);
+
+        // Left accent stripe
+        targetCtx.fillStyle = theme.primary;
+        targetCtx.fillRect(8, 8, 10, h - 16);
+        targetCtx.restore();
+
+        drawRoundRectPath(targetCtx, 8, 8, w - 16, h - 16, theme.radius);
+        targetCtx.lineWidth = 3;
+        targetCtx.strokeStyle = theme.primary;
+        targetCtx.stroke();
+
+        // Icon badge
+        drawRoundRectPath(targetCtx, 42, 46, 108, 108, Math.max(8, theme.radius - 4));
+        targetCtx.fillStyle = 'rgba(255,255,255,0.06)';
+        targetCtx.fill();
+        targetCtx.lineWidth = 2;
+        targetCtx.strokeStyle = theme.secondary + '88';
+        targetCtx.stroke();
+
+        drawVectorIcon(targetCtx, customCfg.icon, 96, 100, theme.primary);
+
+        // Text
+        const hasSub = customCfg.sub && customCfg.sub.trim() !== '';
+        targetCtx.fillStyle = theme.text;
+        targetCtx.font = '800 44px "Segoe UI", system-ui, sans-serif';
+        targetCtx.textBaseline = 'middle';
+        targetCtx.fillText((customCfg.title || 'PANEL').toUpperCase(), 176, hasSub ? 82 : 100, 425);
+
+        if (hasSub) {
+          targetCtx.fillStyle = theme.secondary;
+          targetCtx.font = '700 18px "Segoe UI", system-ui, sans-serif';
+          targetCtx.fillText(customCfg.sub.toUpperCase(), 178, 130, 420);
+        }
+
+        if (withWatermark) {
+          targetCtx.save();
+          targetCtx.translate(w / 2, h / 2);
+          targetCtx.rotate(-0.22);
+          drawRoundRectPath(targetCtx, -180, -24, 360, 48, 24);
+          targetCtx.fillStyle = 'rgba(8, 11, 18, 0.72)';
+          targetCtx.fill();
+          targetCtx.strokeStyle = 'rgba(245, 158, 11, 0.85)';
+          targetCtx.lineWidth = 2;
+          targetCtx.stroke();
+          targetCtx.fillStyle = '#fcd34d';
+          targetCtx.font = '800 18px "Segoe UI", system-ui, sans-serif';
+          targetCtx.textAlign = 'center';
+          targetCtx.fillText('PRO PREVIEW • STREAMCRAFT', 0, 1);
+          targetCtx.restore();
+        }
+      }
+
+      function crc32(bytes) {
+        let c = -1;
+        for (let i = 0; i < bytes.length; i++) {
+          c ^= bytes[i];
+          for (let k = 0; k < 8; k++) c = (c >>> 1) ^ (0xedb88320 & -(c & 1));
+        }
+        return (c ^ -1) >>> 0;
+      }
+
+      function buildStoreZip(files) {
+        const encoder = new TextEncoder();
+        const chunks = [];
+        const central = [];
+        let offset = 0;
+
+        files.forEach((f) => {
+          const nameBytes = encoder.encode(f.name);
+          const data = f.data;
+          const crc = crc32(data);
+
+          const lh = new ArrayBuffer(30 + nameBytes.length);
+          const lv = new DataView(lh);
+          lv.setUint32(0, 0x04034b50, true);
+          lv.setUint16(4, 20, true);
+          lv.setUint16(6, 0, true);
+          lv.setUint16(8, 0, true);
+          lv.setUint16(10, 0, true);
+          lv.setUint16(12, 0, true);
+          lv.setUint32(14, crc, true);
+          lv.setUint32(18, data.length, true);
+          lv.setUint32(22, data.length, true);
+          lv.setUint16(26, nameBytes.length, true);
+          lv.setUint16(28, 0, true);
+          new Uint8Array(lh, 30).set(nameBytes);
+
+          chunks.push(new Uint8Array(lh), data);
+
+          const cd = new ArrayBuffer(46 + nameBytes.length);
+          const cv = new DataView(cd);
+          cv.setUint32(0, 0x02014b50, true);
+          cv.setUint16(4, 20, true);
+          cv.setUint16(6, 20, true);
+          cv.setUint16(8, 0, true);
+          cv.setUint16(10, 0, true);
+          cv.setUint16(12, 0, true);
+          cv.setUint16(14, 0, true);
+          cv.setUint32(16, crc, true);
+          cv.setUint32(20, data.length, true);
+          cv.setUint32(24, data.length, true);
+          cv.setUint16(28, nameBytes.length, true);
+          cv.setUint16(30, 0, true);
+          cv.setUint16(32, 0, true);
+          cv.setUint16(34, 0, true);
+          cv.setUint16(36, 0, true);
+          cv.setUint32(38, 0, true);
+          cv.setUint32(42, offset, true);
+          new Uint8Array(cd, 46).set(nameBytes);
+          central.push(new Uint8Array(cd));
+
+          offset += lh.byteLength + data.length;
+        });
+
+        const cdSize = central.reduce((acc, a) => acc + a.length, 0);
+        const eocd = new ArrayBuffer(22);
+        const ev = new DataView(eocd);
+        ev.setUint32(0, 0x06054b50, true);
+        ev.setUint16(4, 0, true);
+        ev.setUint16(6, 0, true);
+        ev.setUint16(8, files.length, true);
+        ev.setUint16(10, files.length, true);
+        ev.setUint32(12, cdSize, true);
+        ev.setUint32(16, offset, true);
+        ev.setUint16(20, 0, true);
+
+        return new Blob([...chunks, ...central, new Uint8Array(eocd)], { type: 'application/zip' });
+      }
+
+      async function canvasToUint8(offscreenCanvas) {
+        const blob = await new Promise((res) => offscreenCanvas.toBlob(res, 'image/png'));
+        return new Uint8Array(await blob.arrayBuffer());
+      }
+
+      function renderUI() {
+        const theme = THEMES.find((t) => t.id === state.themeId) || THEMES[0];
+        renderPanelOnCanvas(ctx, state, theme.tier === 'pro');
+
+        const badge = document.getElementById('panel-tier-badge');
+        badge.textContent = theme.tier === 'free' ? 'FREE' : 'PRO';
+        badge.className = 'tier-badge ' + (theme.tier === 'pro' ? 'pro' : '');
+        document.getElementById('panel-theme-title').textContent = theme.name + ' — 640 × 200 PNG';
+
+        const actHost = document.getElementById('panel-actions');
+        actHost.innerHTML = '';
+
+        if (theme.tier === 'free') {
+          const dlOne = document.createElement('button');
+          dlOne.type = 'button';
+          dlOne.className = 'btn btn-primary';
+          dlOne.textContent = 'Download Panel PNG — Free';
+          dlOne.addEventListener('click', () => {
+            const url = canvas.toDataURL('image/png');
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = (state.title || 'panel').toLowerCase().replace(/[^a-z0-9]+/g, '-') + '.png';
+            a.click();
+            document.getElementById('panel-feedback').textContent = 'Downloaded clean 640×200 PNG banner!';
+          });
+
+          const dlPack = document.createElement('button');
+          dlPack.type = 'button';
+          dlPack.className = 'btn btn-secondary';
+          dlPack.textContent = 'Download 6-Panel Free Starter ZIP';
+          dlPack.addEventListener('click', async () => {
+            const off = document.createElement('canvas');
+            off.width = 640;
+            off.height = 200;
+            const octx = off.getContext('2d');
+            const files = [];
+            for (const p of PRESETS) {
+              renderPanelOnCanvas(octx, { title: p.title, sub: p.sub, icon: p.icon, themeId: 'minimal-glass' }, false);
+              files.push({ name: 'minimal-glass-' + p.slug + '.png', data: await canvasToUint8(off) });
+            }
+            const zipBlob = buildStoreZip(files);
+            const zUrl = URL.createObjectURL(zipBlob);
+            const a = document.createElement('a');
+            a.href = zUrl;
+            a.download = 'StreamCraft-Minimal-Glass-6-Panels.zip';
+            a.click();
+            URL.revokeObjectURL(zUrl);
+            document.getElementById('panel-feedback').textContent = 'Downloaded 6-panel Minimal Glass ZIP pack!';
+          });
+
+          actHost.appendChild(dlOne);
+          actHost.appendChild(dlPack);
+        } else {
+          const buyBtn = document.createElement('a');
+          buyBtn.href = 'https://payhip.com/b/7YU1j';
+          buyBtn.target = '_blank';
+          buyBtn.rel = 'noopener noreferrer';
+          buyBtn.className = 'btn btn-pro';
+          buyBtn.textContent = 'Unlock All 6 Themes + 42 OBS Widgets (19€)';
+          actHost.appendChild(buyBtn);
+        }
+      }
+
+      const presetHost = document.getElementById('preset-list');
+      PRESETS.forEach((p) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'chip-btn';
+        b.textContent = p.title;
+        b.addEventListener('click', () => {
+          state.title = p.title;
+          state.sub = p.sub;
+          state.icon = p.icon;
+          titleInput.value = p.title;
+          subInput.value = p.sub;
+          renderIconButtons();
+          renderUI();
+        });
+        presetHost.appendChild(b);
+      });
+
+      function renderIconButtons() {
+        const iconHost = document.getElementById('icon-picker');
+        iconHost.innerHTML = '';
+        ICONS.forEach((ic) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'chip-btn ' + (state.icon === ic.id ? 'active' : '');
+          b.textContent = ic.label;
+          b.addEventListener('click', () => {
+            state.icon = ic.id;
+            renderIconButtons();
+            renderUI();
+          });
+          iconHost.appendChild(b);
+        });
+      }
+
+      function renderThemeButtons() {
+        const thHost = document.getElementById('theme-picker');
+        thHost.innerHTML = '';
+        THEMES.forEach((th) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'theme-btn ' + (state.themeId === th.id ? 'active' : '');
+          b.innerHTML = '<div class="theme-top"><span class="swatch" style="background:linear-gradient(135deg,' + th.primary + ',' + th.secondary + ')"></span><span class="tier-tag ' + th.tier + '">' + th.tier.toUpperCase() + '</span></div><span class="theme-name">' + th.name + '</span>';
+          b.addEventListener('click', () => {
+            state.themeId = th.id;
+            renderThemeButtons();
+            renderUI();
+          });
+          thHost.appendChild(b);
+        });
+      }
+
+      titleInput.addEventListener('input', () => { state.title = titleInput.value; renderUI(); });
+      subInput.addEventListener('input', () => { state.sub = subInput.value; renderUI(); });
+
+      renderIconButtons();
+      renderThemeButtons();
+      renderUI();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
+    <link>https://oscarinusz.github.io/streamcraft-studio/</link>
+    <description>Zero-lag local HTML OBS widgets, free creator tools, and niche OBS setup guides.</description>
+    <lastBuildDate>Wed, 09 Dec 2026 15:04:58 GMT</lastBuildDate>
+    <item>
+      <title>Free Twitch &amp; Kick Panel Banner Maker (640x200 PNG)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/twitch-panel-generator.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/twitch-panel-generator.html</guid>
+      <description>Create crisp matching profile panels in 6 themes and download PNGs or a 6-panel ZIP.</description>
+    </item>
+    <item>
+      <title>Free OBS Alert Sound Synthesizer (.WAV)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/obs-alert-sound-generator.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/obs-alert-sound-generator.html</guid>
+      <description>Synthesize royalty-free follower, sub, donation, raid &amp; 8-bit .WAV alerts in your browser.</description>
+    </item>
+    <item>
+      <title>4-in-1 OBS Bitrate, Earnings &amp; Subathon Calculators</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/stream-calculators.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/stream-calculators.html</guid>
+      <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
+    </item>
+    <item>
+      <title>Pixel Art &amp; Indie Dev Retro CRT OBS Overlay &amp; Goal Bar</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/pixel-art-crt-obs-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/pixel-art-crt-obs-overlay.html</guid>
+      <description>Match Aseprite and pixel-art game streams with phosphor terminal green Retro CRT overlays, chat bubbles, and social rotators.</description>
+    </item>
+    <item>
+      <title>D&amp;D &amp; Tabletop RPG Obsidian OBS Overlay &amp; Multi-Cam Frames</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/tabletop-dnd-rpg-obs-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/tabletop-dnd-rpg-obs-overlay.html</guid>
+      <description>Antique gold Obsidian RPG frames for DM + party cams, Foundry/Roll20 scenes, and session recap tickers.</description>
+    </item>
+    <item>
+      <title>Market &amp; Crypto Live Chart OBS Broadcast Ticker &amp; Clock</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/trading-chart-ticker-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/trading-chart-ticker-obs.html</guid>
+      <description>Professional financial broadcast lower-third ticker, session clock, and Minimal Glass webcam frame for trading &amp; market analysis streams.</description>
+    </item>
+    <item>
+      <title>Live DJ Set Cyberpunk Neon OBS Overlay &amp; Track Ticker</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/dj-set-neon-obs-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/dj-set-neon-obs-overlay.html</guid>
+      <description>Club-ready Cyberpunk Neon grid scenes, track/BPM tickers, and glowing camera frames for Twitch &amp; YouTube DJ sets.</description>
+    </item>
+    <item>
+      <title>Indie Horror Game Minimal &amp; Dark OBS Webcam Frame</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/horror-game-obs-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/horror-game-obs-overlay.html</guid>
+      <description>Keep dark horror atmospheres intact with subtle Minimal Glass or Obsidian borders and clean non-distracting overlays.</description>
+    </item>
+    <item>
+      <title>Roblox Streamer Free Minimal Glass OBS Overlay &amp; Goal Bar</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/roblox-stream-obs-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/roblox-stream-obs-overlay.html</guid>
+      <description>Bright, crisp Minimal Glass OBS webcam frame, sub goal bar, and social rotator that fit any Roblox game cleanly.</description>
+    </item>
+    <item>
+      <title>World of Warcraft (WoW) Obsidian RPG OBS Overlay Pack</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/world-of-warcraft-rpg-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/world-of-warcraft-rpg-overlay.html</guid>
+      <description>Antique gold borders, ember-lit Starting Soon screens, and raid-safe compact chat boxes for World of Warcraft &amp; MMO streamers.</description>
+    </item>
+    <item>
+      <title>Overwatch 2 Tactical OBS Webcam Frame &amp; Rank Tracker</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/overwatch-2-obs-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/overwatch-2-obs-overlay.html</guid>
+      <description>High-energy Tactical Esports webcam frames and rank progression goal bars built for Overwatch 2 streams.</description>
+    </item>
+    <item>
+      <title>Dota 2 Esports &amp; RPG OBS Overlay (No Minimap Block)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/dota-2-esports-obs-hud.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/dota-2-esports-obs-hud.html</guid>
+      <description>Keep Dota 2 minimap, shop, and abilities untouched with compact Tactical Esports or Obsidian RPG overlays.</description>
+    </item>
+    <item>
+      <title>Pokemon Nuzlocke OBS Webcam Frame &amp; Badge Goal Bar</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/pokemon-nuzlocke-obs-widgets.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/pokemon-nuzlocke-obs-widgets.html</guid>
+      <description>Frame 4:3 or 16:9 Pokemon layouts cleanly with Retro CRT Arcade borders, Gym Badge trackers, and encounter tickers.</description>
+    </item>
+  </channel>
+</rss>

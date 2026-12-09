@@ -1,12 +1,12 @@
 /**
  * Central storefront & product configuration for StreamCraft Studio.
- * Wired with live GitHub Pages, Payhip, and itch.io links.
+ * Wired with live GitHub Pages, Payhip, itch.io, and free creator tools URLs.
  */
 export const STUDIO_CONFIG = {
   brandName: 'StreamCraft Studio',
-  taglineEn: 'Zero-lag animated OBS Browser Source widgets. Customize live, drop straight into OBS.',
-  taglineEs: 'Widgets animados para OBS sin lag. Personaliza en vivo y arrastra directo a OBS.',
-  version: '2.0.0',
+  taglineEn: 'Zero-lag animated OBS Browser Source widgets & free creator tools. Customize live, drop straight into OBS.',
+  taglineEs: 'Widgets animados para OBS sin lag y herramientas gratis para creadores. Personaliza en vivo y arrastra directo a OBS.',
+  version: '3.0.0',
   pricing: {
     freePrice: '0€',
     proBundlePrice: '19€',
@@ -19,6 +19,20 @@ export const STUDIO_CONFIG = {
     githubRepo: 'https://github.com/oscarinusz/streamcraft-studio',
     liveSiteUrl: 'https://oscarinusz.github.io/streamcraft-studio/',
     checkoutReady: true,
+  },
+  toolsUrls: {
+    hub: './tools/index.html',
+    panelGenerator: './tools/twitch-panel-generator.html',
+    soundGenerator: './tools/obs-alert-sound-generator.html',
+    calculators: './tools/stream-calculators.html',
+    nichesHub: './niches/index.html',
+    esHub: './es/overlays-obs-gratis.html',
+    ptHub: './pt/overlays-obs-gratis.html',
+  },
+  affiliates: {
+    enabled: false,
+    beehiivUrl: '',
+    shopifyUrl: '',
   },
   counts: {
     themesTotal: 6,

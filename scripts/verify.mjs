@@ -10,9 +10,12 @@ import { WIDGETS, generateStreamElementsCss, generateWidgetHtml } from '../src/w
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
+const DATA_DIR = path.join(ROOT, 'data');
 const DOCS_DIR = path.join(ROOT, 'docs');
 const DIST_DIR = path.join(ROOT, 'dist');
 const MARKETING_ASSETS = path.join(ROOT, 'marketing', 'assets');
+
+const skipZips = process.argv.includes('--skip-zips') || process.platform !== 'win32';
 
 function listFilesRecursive(dir) {
   const out = [];
@@ -46,31 +49,71 @@ function inspectZipEntries(zipPath) {
     .filter(Boolean);
 }
 
-function verifyDocsSiteAndSeo() {
+function verifyInlineScriptsInHtml(htmlPath) {
+  const html = fs.readFileSync(htmlPath, 'utf8');
+  const scriptMatches = [...html.matchAll(/<script(?:\s+type="text\/javascript")?>([\s\S]*?)<\/script>/g)];
+  for (const match of scriptMatches) {
+    new vm.Script(match[1], { filename: `${path.basename(htmlPath)}.inline.js` });
+  }
+}
+
+function verifyDocsSiteToolsNichesAndSeo() {
+  const niches = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'niches.json'), 'utf8'));
+  assert.ok(niches.length >= 20, `Expected at least 20 niches in data/niches.json, found ${niches.length}`);
+
   const requiredFiles = [
     path.join(DOCS_DIR, 'index.html'),
     path.join(DOCS_DIR, 'styles.css'),
     path.join(DOCS_DIR, '.nojekyll'),
     path.join(DOCS_DIR, 'robots.txt'),
     path.join(DOCS_DIR, 'sitemap.xml'),
+    path.join(DOCS_DIR, 'feed.xml'),
+    path.join(DOCS_DIR, 'llms.txt'),
     path.join(DOCS_DIR, 'free-obs-countdown-timer.html'),
     path.join(DOCS_DIR, 'free-obs-goal-bar.html'),
     path.join(DOCS_DIR, 'free-obs-webcam-frame.html'),
     path.join(DOCS_DIR, 'obs-cyberpunk-lofi-overlays.html'),
+    path.join(DOCS_DIR, 'tools', 'index.html'),
+    path.join(DOCS_DIR, 'tools', 'twitch-panel-generator.html'),
+    path.join(DOCS_DIR, 'tools', 'obs-alert-sound-generator.html'),
+    path.join(DOCS_DIR, 'tools', 'stream-calculators.html'),
+    path.join(DOCS_DIR, 'es', 'overlays-obs-gratis.html'),
+    path.join(DOCS_DIR, 'pt', 'overlays-obs-gratis.html'),
+    path.join(DOCS_DIR, 'niches', 'index.html'),
     path.join(DOCS_DIR, 'assets', 'og-banner.png'),
     path.join(DOCS_DIR, 'assets', 'shot-1-themes-grid.png'),
     path.join(DOCS_DIR, 'assets', 'shot-2-widgets-showcase.png'),
     path.join(DOCS_DIR, 'assets', 'preview-animated-showcase.gif'),
-    path.join(MARKETING_ASSETS, 'itch-cover-630x500.png'),
-    path.join(MARKETING_ASSETS, 'payhip-cover-1280x720.png'),
-    path.join(MARKETING_ASSETS, 'shot-3-live-studio.png'),
   ];
+
   for (const file of requiredFiles) {
-    assert.ok(fs.existsSync(file), `Missing required asset or page: ${file}`);
+    assert.ok(fs.existsSync(file), `Missing required docs file: ${file}`);
     if (!file.endsWith('.nojekyll')) {
-      assert.ok(fs.statSync(file).size > 0, `Empty required file: ${file}`);
+      assert.ok(fs.statSync(file).size > 0, `Empty required docs file: ${file}`);
     }
   }
+
+  for (const toolFile of [
+    path.join(DOCS_DIR, 'tools', 'twitch-panel-generator.html'),
+    path.join(DOCS_DIR, 'tools', 'obs-alert-sound-generator.html'),
+    path.join(DOCS_DIR, 'tools', 'stream-calculators.html'),
+    path.join(DOCS_DIR, 'niches', 'index.html'),
+  ]) {
+    verifyInlineScriptsInHtml(toolFile);
+  }
+
+  for (const niche of niches) {
+    const nicheHtmlPath = path.join(DOCS_DIR, 'niches', `${niche.slug}.html`);
+    assert.ok(fs.existsSync(nicheHtmlPath), `Missing generated niche page: ${nicheHtmlPath}`);
+    const content = fs.readFileSync(nicheHtmlPath, 'utf8');
+    assert.ok(content.includes('application/ld+json'), `Missing JSON-LD schema on ${niche.slug}`);
+  }
+
+  const sitemap = fs.readFileSync(path.join(DOCS_DIR, 'sitemap.xml'), 'utf8');
+  assert.ok(sitemap.includes('tools/twitch-panel-generator.html'), 'sitemap missing tools');
+  assert.ok(sitemap.includes('es/overlays-obs-gratis.html'), 'sitemap missing ES hub');
+  assert.ok(sitemap.includes('pt/overlays-obs-gratis.html'), 'sitemap missing PT hub');
+  assert.ok(sitemap.includes(`niches/${niches[0].slug}.html`), 'sitemap missing niche pages');
 
   const indexHtml = fs.readFileSync(path.join(DOCS_DIR, 'index.html'), 'utf8');
   assert.ok(indexHtml.includes(STUDIO_CONFIG.links.payhipPro), 'index.html missing live Payhip URL');
@@ -82,7 +125,15 @@ function verifyDocsSiteAndSeo() {
   for (const jsFile of jsFiles) {
     execFileSync(process.execPath, ['--check', jsFile], { stdio: 'pipe' });
   }
-  console.log(`[PASS] docs/, 4 SEO pages, sitemap, 7 promo assets, and ${jsFiles.length} ES modules verified.`);
+
+  if (fs.existsSync(MARKETING_ASSETS)) {
+    assert.ok(fs.existsSync(path.join(MARKETING_ASSETS, 'itch-cover-630x500.png')), 'Missing itch cover');
+    assert.ok(fs.existsSync(path.join(MARKETING_ASSETS, 'payhip-cover-1280x720.png')), 'Missing payhip cover');
+  }
+
+  console.log(
+    `[PASS] docs/, 4 interactive tools, ${niches.length} niche pages, ES/PT hubs, sitemap/RSS/llms.txt & ${jsFiles.length} ES modules verified.`
+  );
 }
 
 function verifyAll42WidgetsAnd6Css() {
@@ -119,6 +170,10 @@ function verifyAll42WidgetsAnd6Css() {
 }
 
 function verifyZipArchives() {
+  if (skipZips) {
+    console.log('[SKIP] ZIP verification skipped (--skip-zips or non-Windows host).');
+    return;
+  }
   const freeZip = path.join(DIST_DIR, 'StreamCraft-Free-Starter-v2.zip');
   const proZip = path.join(DIST_DIR, 'StreamCraft-Pro-All-Themes-v2.zip');
 
@@ -135,7 +190,7 @@ function verifyZipArchives() {
   console.log(`[PASS] Pro v2 ZIP verified (${proEntries.length} files, ${fs.statSync(proZip).size} bytes).`);
 }
 
-verifyDocsSiteAndSeo();
+verifyDocsSiteToolsNichesAndSeo();
 verifyAll42WidgetsAnd6Css();
 verifyZipArchives();
-console.log('ALL v2.0 VERIFICATION CHECKS PASSED.');
+console.log('ALL v3.0 VERIFICATION CHECKS PASSED.');

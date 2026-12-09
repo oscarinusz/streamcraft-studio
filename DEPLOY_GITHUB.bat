@@ -36,8 +36,8 @@ echo ========================================================
 echo  SUCCESS! Code pushed to GitHub.
 echo  Final 10-second click in GitHub:
 echo  1. Open https://github.com/oscarinusz/streamcraft-studio/settings/pages
-echo  2. Under "Build and deployment -> Source", pick "Deploy from a branch"
-echo  3. Select Branch: "main" and Folder: "/docs" -> Save
+echo  2. Under "Build and deployment -^> Source", pick "Deploy from a branch"
+echo  3. Select Branch: "main" and Folder: "/docs" -^> Save
 echo  Live URL in ~60s: https://oscarinusz.github.io/streamcraft-studio/
 echo ========================================================
 pause

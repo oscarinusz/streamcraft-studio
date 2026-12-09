@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free OBS Alert Sound Synthesizer (.WAV Download) | StreamCraft Studio</title>
+  <meta name="description" content="Synthesize royalty-free follower, sub, donation, raid, cyberpunk &amp; retro 8-bit alert sounds right in your browser and download crisp .WAV files for OBS &amp; StreamElements." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/tools/obs-alert-sound-generator.html" />
+  <meta property="og:title" content="Free OBS Alert Sound Synthesizer (.WAV) — StreamCraft Studio" />
+  <meta property="og:description" content="Generate custom royalty-free alert sounds for Twitch, YouTube &amp; Kick OBS alerts with zero copyright issues." />
+  <meta property="og:image" content="https://oscarinusz.github.io/streamcraft-studio/assets/og-banner.png" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .tool-wrap { padding: 42px 0 64px; }
+    .sound-grid { display: grid; grid-template-columns: 380px 1fr; gap: 22px; align-items: start; }
+    .preset-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .wave-box {
+      padding: 20px;
+      border-radius: 14px;
+      background: #05070d;
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+    }
+    #wave-canvas { width: 100%; height: 150px; display: block; }
+    .range-row { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+    .range-row label { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); font-weight: 600; }
+    .range-row input[type="range"] { width: 100%; accent-color: var(--accent); }
+    .promo-strip {
+      margin-top: 24px;
+      padding: 20px 24px;
+      border-radius: 14px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    @media (max-width: 960px) { .sound-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">StreamCraft <small>Tools</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html#studio">Widget Studio</a>
+        <a href="./index.html">Free Tools</a>
+        <a href="../niches/index.html">Niche Setups</a>
+        <a href="../index.html#pricing">Pricing</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get Pro — 19€</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="tool-wrap">
+    <div class="container">
+      <div class="section-head">
+        <div class="hero-pill">100% Royalty-Free Web Audio Synth • Real .WAV Export</div>
+        <h1>OBS Alert Sound Synthesizer</h1>
+        <p>Audition custom follower, sub, raid, and donation alert chimes synthesized fresh in your browser — download clean 44.1kHz .WAV files free for OBS &amp; StreamElements.</p>
+      </div>
+
+      <div class="sound-grid">
+        <aside class="card-panel">
+          <div class="control-block">
+            <div class="control-label">1. Choose Alert Sound Preset</div>
+            <div id="sound-presets" class="preset-grid"></div>
+          </div>
+          <div class="control-block">
+            <div class="control-label">2. Shape Tone</div>
+            <div class="range-row">
+              <label><span>Pitch Multiplier</span><strong id="pitch-val">1.00×</strong></label>
+              <input id="pitch-range" type="range" min="0.7" max="1.45" step="0.05" value="1.0" />
+            </div>
+            <div class="range-row">
+              <label><span>Duration</span><strong id="len-val">0.85s</strong></label>
+              <input id="len-range" type="range" min="0.4" max="1.8" step="0.05" value="0.85" />
+            </div>
+          </div>
+        </aside>
+
+        <section class="card-panel">
+          <div class="preview-toolbar">
+            <div class="preview-meta">
+              <span class="tier-badge">ROYALTY FREE</span>
+              <strong id="active-sound-name">Follower Chime</strong>
+            </div>
+            <span class="size-chip">44.1 kHz • 16-bit PCM .WAV</span>
+          </div>
+
+          <div class="wave-box">
+            <canvas id="wave-canvas" width="760" height="150"></canvas>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <button type="button" id="play-sound-btn" class="btn btn-secondary">▶ Play Sound</button>
+            <button type="button" id="download-wav-btn" class="btn btn-primary">Download .WAV (Free)</button>
+          </div>
+          <p id="sound-feedback" class="feedback-line" aria-live="polite"></p>
+
+          <div class="promo-strip">
+            <div>
+              <strong>Need matching animated OBS scenes, Goal Bars &amp; Webcam Frames?</strong>
+              <div style="color: var(--muted); font-size: 13.5px;">Pair your custom alert sounds with 42 zero-lag OBS HTML widgets + 6 Chat CSS packs.</div>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Payhip (19€)</a>
+              <a href="../index.html#studio" class="btn btn-secondary btn-sm">Open Widget Studio</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft Studio — <a href="./index.html">More Free Creator Tools</a></span>
+      <a href="../index.html">Open OBS Widget Studio ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initSoundSynth() {
+      const PRESETS = [
+        { id: 'follower', name: 'Follower Chime', wave: 'sine', notes: [523.25, 659.25, 783.99, 1046.5] },
+        { id: 'sub', name: 'New Sub Fanfare', wave: 'triangle', notes: [440, 554.37, 659.25, 880, 1108.73] },
+        { id: 'donation', name: 'Donation Coin', wave: 'sine', notes: [987.77, 1318.51] },
+        { id: 'raid', name: 'Raid Synth Surge', wave: 'sawtooth', notes: [220, 329.63, 440, 659.25, 880] },
+        { id: 'cyberpunk', name: 'Cyberpunk Glitch', wave: 'sawtooth', notes: [660, 493.88, 880, 1174.66] },
+        { id: 'cozy', name: 'Cozy Café Bell', wave: 'sine', notes: [587.33, 739.99, 880] },
+        { id: 'retro', name: 'Retro 8-Bit Up', wave: 'square', notes: [392, 523.25, 659.25, 783.99, 1046.5] },
+        { id: 'tactical', name: 'Tactical Lock', wave: 'triangle', notes: [740, 987.77, 1479.98] }
+      ];
+
+      let activeId = 'follower';
+      let pitch = 1.0;
+      let duration = 0.85;
+      let audioCtx = null;
+
+      function synthesizeSamples() {
+        const sr = 44100;
+        const totalSamples = Math.floor(sr * duration);
+        const samples = new Float32Array(totalSamples);
+        const preset = PRESETS.find((p) => p.id === activeId) || PRESETS[0];
+        const segLen = totalSamples / preset.notes.length;
+
+        for (let i = 0; i < totalSamples; i++) {
+          const noteIdx = Math.min(preset.notes.length - 1, Math.floor(i / segLen));
+          const localIdx = i - noteIdx * segLen;
+          const localNorm = localIdx / segLen;
+          const freq = preset.notes[noteIdx] * pitch;
+          const phase = (2 * Math.PI * freq * i) / sr;
+
+          let osc = 0;
+          if (preset.wave === 'sine') {
+            osc = Math.sin(phase) * 0.75 + Math.sin(phase * 2) * 0.18;
+          } else if (preset.wave === 'triangle') {
+            osc = (2 / Math.PI) * Math.asin(Math.sin(phase));
+          } else if (preset.wave === 'square') {
+            osc = Math.sin(phase) >= 0 ? 0.52 : -0.52;
+          } else {
+            const p = ((freq * i) / sr) % 1;
+            osc = (2 * p - 1) * 0.55;
+          }
+
+          const noteEnv = Math.min(1, localNorm * 14) * Math.exp(-localNorm * 3.2);
+          const tailEnv = 1 - Math.pow(i / totalSamples, 4);
+          samples[i] = Math.max(-0.95, Math.min(0.95, osc * noteEnv * tailEnv * 0.72));
+        }
+        return { sr, samples };
+      }
+
+      function drawWaveform() {
+        const { samples } = synthesizeSamples();
+        const canvas = document.getElementById('wave-canvas');
+        const c = canvas.getContext('2d');
+        const w = canvas.width;
+        const h = canvas.height;
+        c.clearRect(0, 0, w, h);
+
+        c.strokeStyle = 'rgba(148, 163, 184, 0.2)';
+        c.beginPath();
+        c.moveTo(0, h / 2);
+        c.lineTo(w, h / 2);
+        c.stroke();
+
+        const step = Math.max(1, Math.floor(samples.length / w));
+        c.strokeStyle = '#38bdf8';
+        c.lineWidth = 2;
+        c.beginPath();
+        for (let x = 0; x < w; x++) {
+          const s = samples[Math.min(samples.length - 1, x * step)] || 0;
+          const y = h / 2 - s * (h * 0.44);
+          if (x === 0) c.moveTo(x, y);
+          else c.lineTo(x, y);
+        }
+        c.stroke();
+      }
+
+      function encodeWav(sr, samples) {
+        const buf = new ArrayBuffer(44 + samples.length * 2);
+        const view = new DataView(buf);
+        function writeStr(off, str) {
+          for (let i = 0; i < str.length; i++) view.setUint8(off + i, str.charCodeAt(i));
+        }
+        writeStr(0, 'RIFF');
+        view.setUint32(4, 36 + samples.length * 2, true);
+        writeStr(8, 'WAVE');
+        writeStr(12, 'fmt ');
+        view.setUint32(16, 16, true);
+        view.setUint16(20, 1, true);
+        view.setUint16(22, 1, true);
+        view.setUint32(24, sr, true);
+        view.setUint32(28, sr * 2, true);
+        view.setUint16(32, 2, true);
+        view.setUint16(34, 16, true);
+        writeStr(36, 'data');
+        view.setUint32(40, samples.length * 2, true);
+
+        let offset = 44;
+        for (let i = 0; i < samples.length; i++) {
+          const s = Math.max(-1, Math.min(1, samples[i]));
+          view.setInt16(offset, s < 0 ? s * 0x8000 : s * 0x7fff, true);
+          offset += 2;
+        }
+        return new Blob([buf], { type: 'audio/wav' });
+      }
+
+      function playCurrent() {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (!Ctx) return;
+        if (!audioCtx) audioCtx = new Ctx();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const { sr, samples } = synthesizeSamples();
+        const ab = audioCtx.createBuffer(1, samples.length, sr);
+        ab.getChannelData(0).set(samples);
+        const src = audioCtx.createBufferSource();
+        src.buffer = ab;
+        src.connect(audioCtx.destination);
+        src.start();
+      }
+
+      function renderPresets() {
+        const host = document.getElementById('sound-presets');
+        host.innerHTML = '';
+        PRESETS.forEach((p) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'select-card ' + (activeId === p.id ? 'active' : '');
+          b.innerHTML = '<span class="select-card-title">' + p.name + '</span><span class="select-card-sub">' + p.wave.toUpperCase() + '</span>';
+          b.addEventListener('click', () => {
+            activeId = p.id;
+            document.getElementById('active-sound-name').textContent = p.name;
+            renderPresets();
+            drawWaveform();
+            playCurrent();
+          });
+          host.appendChild(b);
+        });
+      }
+
+      document.getElementById('pitch-range').addEventListener('input', (e) => {
+        pitch = Number(e.target.value);
+        document.getElementById('pitch-val').textContent = pitch.toFixed(2) + '×';
+        drawWaveform();
+      });
+
+      document.getElementById('len-range').addEventListener('input', (e) => {
+        duration = Number(e.target.value);
+        document.getElementById('len-val').textContent = duration.toFixed(2) + 's';
+        drawWaveform();
+      });
+
+      document.getElementById('play-sound-btn').addEventListener('click', playCurrent);
+      document.getElementById('download-wav-btn').addEventListener('click', () => {
+        const { sr, samples } = synthesizeSamples();
+        const wav = encodeWav(sr, samples);
+        const url = URL.createObjectURL(wav);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'streamcraft-alert-' + activeId + '.wav';
+        a.click();
+        URL.revokeObjectURL(url);
+        document.getElementById('sound-feedback').textContent = 'Downloaded streamcraft-alert-' + activeId + '.wav!';
+      });
+
+      renderPresets();
+      drawWaveform();
+    })();
+  </script>
+</body>
+</html>

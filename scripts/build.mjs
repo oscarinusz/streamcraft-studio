@@ -3,22 +3,42 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { STUDIO_CONFIG } from '../src/config.js';
-import { THEMES } from '../src/themes.js';
-import { WIDGETS, generateStreamElementsCss, generateWidgetHtml } from '../src/widgets/index.js';
+import { THEMES, getThemeById } from '../src/themes.js';
+import { WIDGETS, generateStreamElementsCss, generateWidgetHtml, getWidgetById } from '../src/widgets/index.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const SITE_DIR = path.join(ROOT, 'site');
 const SRC_DIR = path.join(ROOT, 'src');
+const DATA_DIR = path.join(ROOT, 'data');
 const DOCS_DIR = path.join(ROOT, 'docs');
 const DIST_DIR = path.join(ROOT, 'dist');
 const STAGING_DIR = path.join(DIST_DIR, 'staging');
 const MARKETING_ASSETS_DIR = path.join(ROOT, 'marketing', 'assets');
 
+const skipZips = process.argv.includes('--skip-zips') || process.platform !== 'win32';
+
+function escapeHtml(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function escapeXml(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
 function cleanDocsKeepingAssets() {
   fs.mkdirSync(DOCS_DIR, { recursive: true });
   for (const entry of fs.readdirSync(DOCS_DIR, { withFileTypes: true })) {
-    if (entry.name === 'assets') continue;
+    if (entry.name === 'assets' || entry.name === 'status.json') continue;
     fs.rmSync(path.join(DOCS_DIR, entry.name), { recursive: true, force: true });
   }
   fs.mkdirSync(path.join(DOCS_DIR, 'assets'), { recursive: true });
@@ -42,7 +62,7 @@ function copyRecursive(src, dest) {
   }
 }
 
-const README_OBS_SETUP = `StreamCraft Studio v2.0 — Quick OBS Studio / Streamlabs Setup Guide
+const README_OBS_SETUP = `StreamCraft Studio v3.0 — Quick OBS Studio / Streamlabs Setup Guide
 ===================================================================
 
 1. Extract this ZIP anywhere safe on your computer (for example, Documents\\StreamCraft\\).
@@ -168,12 +188,12 @@ function renderSeoPage(page) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>${page.title} | StreamCraft Studio</title>
-  <meta name="description" content="${page.description}" />
+  <title>${escapeHtml(page.title)} | StreamCraft Studio</title>
+  <meta name="description" content="${escapeHtml(page.description)}" />
   <link rel="canonical" href="${canonical}" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="${page.title}" />
-  <meta property="og:description" content="${page.description}" />
+  <meta property="og:title" content="${escapeHtml(page.title)}" />
+  <meta property="og:description" content="${escapeHtml(page.description)}" />
   <meta property="og:url" content="${canonical}" />
   <meta property="og:image" content="${STUDIO_CONFIG.links.liveSiteUrl}assets/og-banner.png" />
   <link rel="stylesheet" href="./styles.css" />
@@ -186,6 +206,7 @@ function renderSeoPage(page) {
         <span class="brand-text">StreamCraft <small>Studio</small></span>
       </a>
       <div class="topbar-actions">
+        <a href="./tools/index.html" class="btn btn-ghost btn-sm">Free Tools</a>
         <a href="./index.html?widget=${page.widgetId}&theme=${page.themeId}#studio" class="btn btn-secondary btn-sm">Open Studio</a>
         <a href="${STUDIO_CONFIG.links.payhipPro}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get Pro — 19€</a>
       </div>
@@ -196,10 +217,10 @@ function renderSeoPage(page) {
     <section class="seo-hero">
       <div class="container">
         <div class="hero-pill">StreamCraft OBS Guide • Zero Cloud Lag</div>
-        <h1>${page.h1}</h1>
-        <p class="hero-sub">${page.lead}</p>
+        <h1>${escapeHtml(page.h1)}</h1>
+        <p class="hero-sub">${escapeHtml(page.lead)}</p>
         <div class="hero-cta">
-          <a href="./index.html?widget=${page.widgetId}&theme=${page.themeId}#studio" class="btn btn-primary btn-lg">${page.ctaLabel}</a>
+          <a href="./index.html?widget=${page.widgetId}&theme=${page.themeId}#studio" class="btn btn-primary btn-lg">${escapeHtml(page.ctaLabel)}</a>
           <a href="${STUDIO_CONFIG.links.payhipPro}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">Unlock All 6 Pro Themes (19€)</a>
         </div>
       </div>
@@ -207,10 +228,10 @@ function renderSeoPage(page) {
 
     <section class="container">
       <div class="seo-box">
-        <img src="${page.image}" alt="${page.h1}" class="seo-showcase-img" loading="lazy" />
+        <img src="${page.image}" alt="${escapeHtml(page.h1)}" class="seo-showcase-img" loading="lazy" />
         <h2>Why Streamers Use StreamCraft Local HTML Widgets</h2>
         <ul>
-          ${page.bullets.map((b) => `<li>${b}</li>`).join('\n          ')}
+          ${page.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n          ')}
         </ul>
         <h2>How to Add to OBS Studio in 30 Seconds</h2>
         <p>1. Open the <a href="./index.html?widget=${page.widgetId}&theme=${page.themeId}#studio" style="color: var(--accent);">Live Customizer</a> and edit your text, timer, or handles.</p>
@@ -222,7 +243,7 @@ function renderSeoPage(page) {
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>© 2026 StreamCraft Studio — Zero-Lag OBS Widgets</span>
+      <span>© 2026 StreamCraft Studio — <a href="./niches/index.html">Browse Niche Setups</a></span>
       <a href="./index.html">Back to Main Studio ↑</a>
     </div>
   </footer>
@@ -230,13 +251,436 @@ function renderSeoPage(page) {
 </html>`;
 }
 
-function buildSitemapXml() {
+function renderNichePage(niche, relatedNiches) {
+  const theme = getThemeById(niche.recommendedTheme);
+  const widget = getWidgetById(niche.recommendedWidget);
+  const canonical = `${STUDIO_CONFIG.links.liveSiteUrl}niches/${niche.slug}.html`;
+
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: (niche.faqs || []).map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  };
+
+  const appSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: niche.title,
+    applicationCategory: 'MultimediaApplication',
+    operatingSystem: 'Windows, macOS, Linux (OBS Studio / Streamlabs)',
+    offers: [
+      { '@type': 'Offer', price: '0', priceCurrency: 'EUR', name: 'Minimal Glass Free Starter' },
+      { '@type': 'Offer', price: '19', priceCurrency: 'EUR', name: 'Pro All-Access Suite (48 Files)', url: STUDIO_CONFIG.links.payhipPro },
+    ],
+  };
+
+  const schemaSafe = (obj) => JSON.stringify(obj).replace(/</g, '\\u003c');
+  const heroImg = widget.id === 'scene-screen' ? '../assets/shot-1-themes-grid.png' : '../assets/shot-2-widgets-showcase.png';
+
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${escapeHtml(niche.title)} | StreamCraft Studio</title>
+  <meta name="description" content="${escapeHtml(niche.metaDescription)}" />
+  <link rel="canonical" href="${canonical}" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="${escapeHtml(niche.title)}" />
+  <meta property="og:description" content="${escapeHtml(niche.metaDescription)}" />
+  <meta property="og:url" content="${canonical}" />
+  <meta property="og:image" content="${STUDIO_CONFIG.links.liveSiteUrl}assets/og-banner.png" />
+  <script type="application/ld+json">${schemaSafe(appSchema)}<\/script>
+  <script type="application/ld+json">${schemaSafe(faqSchema)}<\/script>
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .spec-table { width: 100%; border-collapse: collapse; margin: 14px 0 22px; }
+    .spec-table td { padding: 10px 12px; border-bottom: 1px solid rgba(148,163,184,0.16); font-size: 14.5px; }
+    .spec-table td:first-child { color: var(--muted); width: 42%; font-weight: 600; }
+    .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
+    .rel-card {
+      padding: 14px; border-radius: 12px; background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border); text-decoration: none; color: var(--text); font-size: 13.5px; font-weight: 700;
+    }
+    .rel-card:hover { border-color: var(--accent); }
+    @media (max-width: 780px) { .related-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">StreamCraft <small>Niches</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html#studio">Widget Studio</a>
+        <a href="../tools/index.html">Free Tools</a>
+        <a href="./index.html">All Niches</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="../index.html${escapeHtml(niche.presetQuery)}" class="btn btn-secondary btn-sm">Launch Preset</a>
+        <a href="${STUDIO_CONFIG.links.payhipPro}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get Pro — 19€</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="seo-hero">
+      <div class="container">
+        <div class="hero-pill">${escapeHtml(niche.category)} • Recommended: ${escapeHtml(theme.name)}</div>
+        <h1>${escapeHtml(niche.h1)}</h1>
+        <p class="hero-sub">${escapeHtml(niche.metaDescription)}</p>
+        <div class="hero-cta">
+          <a href="../index.html${escapeHtml(niche.presetQuery)}" class="btn btn-primary btn-lg">Open ${escapeHtml(widget.nameEn)} Preset Live</a>
+          <a href="${STUDIO_CONFIG.links.payhipPro}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">Unlock 48 Pro Files (19€)</a>
+          <a href="${STUDIO_CONFIG.links.itchPro}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">itch.io ($19)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="seo-box">
+        <img src="${heroImg}" alt="${escapeHtml(niche.h1)}" class="seo-showcase-img" loading="lazy" />
+
+        <h2>Recommended OBS Studio Settings</h2>
+        <table class="spec-table">
+          <tr><td>Canvas / Output Resolution</td><td><strong>${escapeHtml(niche.obsSpec.resolution)}</strong></td></tr>
+          <tr><td>Target Frame Rate</td><td><strong>${escapeHtml(niche.obsSpec.fps)}</strong></td></tr>
+          <tr><td>Recommended Bitrate</td><td><strong>${escapeHtml(niche.obsSpec.bitrate)}</strong></td></tr>
+          <tr><td>OBS Browser Source Size</td><td><strong>${escapeHtml(niche.obsSpec.sourceSize)}</strong></td></tr>
+          <tr><td>Matched StreamCraft Theme</td><td><strong>${escapeHtml(theme.name)}</strong> (${theme.tier === 'free' ? 'Free Starter' : 'Included in Pro Suite'})</td></tr>
+        </table>
+
+        <h2>Pro Setup Tips for This Niche</h2>
+        <ul>
+          ${(niche.tips || []).map((tip) => `<li>${escapeHtml(tip)}</li>`).join('\n          ')}
+        </ul>
+
+        <h2>Frequently Asked Questions</h2>
+        <div style="display:grid; gap:10px; margin: 12px 0 22px;">
+          ${(niche.faqs || [])
+            .map(
+              (f) =>
+                `<details class="faq-item" open><summary>${escapeHtml(f.q)}</summary><p>${escapeHtml(f.a)}</p></details>`
+            )
+            .join('\n          ')}
+        </div>
+
+        <h2>More Free Creator Utilities</h2>
+        <p>Pair your overlays with our <a href="../tools/twitch-panel-generator.html" style="color:var(--accent);">Free Twitch Panel Maker</a>, <a href="../tools/obs-alert-sound-generator.html" style="color:var(--accent);">Alert Sound .WAV Synth</a>, and <a href="../tools/stream-calculators.html" style="color:var(--accent);">OBS Bitrate &amp; Earnings Calculators</a>.</p>
+
+        <h2 style="margin-top:26px;">Related Niche OBS Setups</h2>
+        <div class="related-grid">
+          ${relatedNiches
+            .map((r) => `<a class="rel-card" href="./${r.slug}.html">${escapeHtml(r.h1)} →</a>`)
+            .join('\n          ')}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft Studio — <a href="./index.html">Browse All Niche Setups</a></span>
+      <a href="../index.html">Open Main Widget Studio ↑</a>
+    </div>
+  </footer>
+</body>
+</html>`;
+}
+
+function renderNichesDirectory(niches) {
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OBS Overlay &amp; Widget Setups by Game &amp; Niche (${niches.length}+ Guides) | StreamCraft Studio</title>
+  <meta name="description" content="Find exact OBS bitrate settings, recommended HTML widgets, and zero-lag themes for Valorant, Minecraft, Elden Ring, Study With Me, VTubers, Kick &amp; more." />
+  <link rel="canonical" href="${STUDIO_CONFIG.links.liveSiteUrl}niches/index.html" />
+  <meta property="og:image" content="${STUDIO_CONFIG.links.liveSiteUrl}assets/og-banner.png" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 24px 0; }
+    .search-box {
+      width: min(460px, 100%); margin: 0 auto 18px; display: block;
+      padding: 12px 16px; border-radius: 12px; border: 1px solid var(--border);
+      background: rgba(5, 8, 16, 0.85); color: var(--text); font-size: 15px;
+    }
+    .niche-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 56px; }
+    .niche-card {
+      padding: 20px; border-radius: 14px; background: var(--panel); border: 1px solid var(--border);
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .niche-card h2 { font-size: 17px; line-height: 1.3; }
+    .niche-card p { font-size: 13.5px; color: var(--muted); flex: 1; }
+    @media (max-width: 940px) { .niche-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 620px) { .niche-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">StreamCraft <small>Niches</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html#studio">Widget Studio</a>
+        <a href="../tools/index.html">Free Tools</a>
+        <a href="../es/overlays-obs-gratis.html">ES</a>
+        <a href="../pt/overlays-obs-gratis.html">PT</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="${STUDIO_CONFIG.links.payhipPro}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get Pro — 19€</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:46px;">
+    <div class="section-head">
+      <div class="hero-pill">${niches.length} Curated OBS Setups • Updated Automatically</div>
+      <h1>OBS Overlays &amp; Settings by Game &amp; Niche</h1>
+      <p>Every guide includes tested OBS bitrate specs, zero-lag HTML widget presets, and 1-click launch into our Live Browser Studio.</p>
+    </div>
+
+    <input id="niche-search" class="search-box" type="search" placeholder="Search game or niche (e.g. Valorant, Cozy, VTuber, Pomodoro, Kick)..." />
+    <div class="filter-bar" id="cat-filters">
+      <button type="button" class="chip-btn active" data-cat="All">All (${niches.length})</button>
+      <button type="button" class="chip-btn" data-cat="Gaming">Gaming</button>
+      <button type="button" class="chip-btn" data-cat="Creator">Creator</button>
+      <button type="button" class="chip-btn" data-cat="Aesthetic">Aesthetic</button>
+      <button type="button" class="chip-btn" data-cat="Study & Focus">Study &amp; Focus</button>
+      <button type="button" class="chip-btn" data-cat="Platform">Platform</button>
+    </div>
+
+    <div class="niche-grid" id="niche-grid">
+      ${niches
+        .map(
+          (n) => `
+      <article class="niche-card" data-cat="${escapeHtml(n.category)}" data-search="${escapeHtml((n.title + ' ' + n.h1 + ' ' + n.metaDescription + ' ' + n.category).toLowerCase())}">
+        <span class="tier-badge">${escapeHtml(n.category)}</span>
+        <h2>${escapeHtml(n.h1)}</h2>
+        <p>${escapeHtml(n.metaDescription)}</p>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:6px;">
+          <a href="./${n.slug}.html" class="btn btn-secondary btn-sm">View Guide</a>
+          <a href="../index.html${escapeHtml(n.presetQuery)}" class="btn btn-primary btn-sm">Try Live</a>
+        </div>
+      </article>`
+        )
+        .join('')}
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft Studio — <a href="../tools/index.html">Free Creator Tools Hub</a></span>
+      <a href="../index.html">Back to Main Studio ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initDirectoryFilter() {
+      let activeCat = 'All';
+      const searchInput = document.getElementById('niche-search');
+      const cards = Array.from(document.querySelectorAll('#niche-grid .niche-card'));
+
+      function applyFilter() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        cards.forEach(function (card) {
+          const catOk = activeCat === 'All' || card.dataset.cat === activeCat;
+          const qOk = !q || card.dataset.search.includes(q);
+          card.style.display = (catOk && qOk) ? 'flex' : 'none';
+        });
+      }
+
+      document.querySelectorAll('#cat-filters .chip-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('#cat-filters .chip-btn').forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          activeCat = btn.dataset.cat;
+          applyFilter();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilter);
+    })();
+  <\/script>
+</body>
+</html>`;
+}
+
+function renderMultilingualHub(langCfg) {
+  return `<!DOCTYPE html>
+<html lang="${langCfg.lang}">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${escapeHtml(langCfg.title)} | StreamCraft Studio</title>
+  <meta name="description" content="${escapeHtml(langCfg.description)}" />
+  <link rel="canonical" href="${STUDIO_CONFIG.links.liveSiteUrl}${langCfg.relPath}" />
+  <meta property="og:title" content="${escapeHtml(langCfg.title)}" />
+  <meta property="og:description" content="${escapeHtml(langCfg.description)}" />
+  <meta property="og:image" content="${STUDIO_CONFIG.links.liveSiteUrl}assets/og-banner.png" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">StreamCraft <small>Studio</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html${langCfg.studioQuery}">${escapeHtml(langCfg.navStudio)}</a>
+        <a href="../tools/index.html">${escapeHtml(langCfg.navTools)}</a>
+        <a href="../niches/index.html">${escapeHtml(langCfg.navNiches)}</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="${STUDIO_CONFIG.links.payhipPro}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${escapeHtml(langCfg.ctaPro)}</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="seo-hero">
+      <div class="container">
+        <div class="hero-pill">${escapeHtml(langCfg.badge)}</div>
+        <h1>${escapeHtml(langCfg.h1)}</h1>
+        <p class="hero-sub">${escapeHtml(langCfg.lead)}</p>
+        <div class="hero-cta">
+          <a href="../index.html${langCfg.studioQuery}" class="btn btn-primary btn-lg">${escapeHtml(langCfg.ctaStudio)}</a>
+          <a href="${STUDIO_CONFIG.links.payhipPro}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">${escapeHtml(langCfg.ctaPro)}</a>
+          <a href="${STUDIO_CONFIG.links.itchPro}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">itch.io ($19)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="seo-box">
+        <img src="../assets/shot-1-themes-grid.png" alt="${escapeHtml(langCfg.h1)}" class="seo-showcase-img" loading="lazy" />
+        <h2>${escapeHtml(langCfg.sec1Title)}</h2>
+        <ul>
+          ${langCfg.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n          ')}
+        </ul>
+        <h2>${escapeHtml(langCfg.sec2Title)}</h2>
+        <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:12px;">
+          <a href="../tools/twitch-panel-generator.html" class="btn btn-secondary btn-sm">${escapeHtml(langCfg.toolPanel)}</a>
+          <a href="../tools/obs-alert-sound-generator.html" class="btn btn-secondary btn-sm">${escapeHtml(langCfg.toolSound)}</a>
+          <a href="../tools/stream-calculators.html" class="btn btn-secondary btn-sm">${escapeHtml(langCfg.toolCalc)}</a>
+          <a href="../niches/index.html" class="btn btn-secondary btn-sm">${escapeHtml(langCfg.navNiches)}</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft Studio</span>
+      <a href="../index.html${langCfg.studioQuery}">${escapeHtml(langCfg.ctaStudio)} ↑</a>
+    </div>
+  </footer>
+</body>
+</html>`;
+}
+
+function buildSitemapXml(niches) {
   const base = STUDIO_CONFIG.links.liveSiteUrl;
-  const urls = [base, ...SEO_PAGES.map((p) => `${base}${p.filename}`)];
+  const urls = [
+    base,
+    `${base}tools/index.html`,
+    `${base}tools/twitch-panel-generator.html`,
+    `${base}tools/obs-alert-sound-generator.html`,
+    `${base}tools/stream-calculators.html`,
+    `${base}es/overlays-obs-gratis.html`,
+    `${base}pt/overlays-obs-gratis.html`,
+    `${base}niches/index.html`,
+    ...SEO_PAGES.map((p) => `${base}${p.filename}`),
+    ...niches.map((n) => `${base}niches/${n.slug}.html`),
+  ];
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>${u}</loc><changefreq>weekly</changefreq></url>`).join('\n')}
+${urls.map((u) => `  <url><loc>${escapeXml(u)}</loc><changefreq>weekly</changefreq></url>`).join('\n')}
 </urlset>
+`;
+}
+
+function buildRssFeedXml(niches) {
+  const base = STUDIO_CONFIG.links.liveSiteUrl;
+  const now = new Date().toUTCString();
+  const items = [
+    {
+      title: 'Free Twitch & Kick Panel Banner Maker (640x200 PNG)',
+      link: `${base}tools/twitch-panel-generator.html`,
+      desc: 'Create crisp matching profile panels in 6 themes and download PNGs or a 6-panel ZIP.',
+    },
+    {
+      title: 'Free OBS Alert Sound Synthesizer (.WAV)',
+      link: `${base}tools/obs-alert-sound-generator.html`,
+      desc: 'Synthesize royalty-free follower, sub, donation, raid & 8-bit .WAV alerts in your browser.',
+    },
+    {
+      title: '4-in-1 OBS Bitrate, Earnings & Subathon Calculators',
+      link: `${base}tools/stream-calculators.html`,
+      desc: 'Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime & sponsor rates.',
+    },
+    ...niches.slice(-10).reverse().map((n) => ({
+      title: n.title,
+      link: `${base}niches/${n.slug}.html`,
+      desc: n.metaDescription,
+    })),
+  ];
+
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
+    <link>${escapeXml(base)}</link>
+    <description>Zero-lag local HTML OBS widgets, free creator tools, and niche OBS setup guides.</description>
+    <lastBuildDate>${escapeXml(now)}</lastBuildDate>
+${items
+  .map(
+    (it) => `    <item>
+      <title>${escapeXml(it.title)}</title>
+      <link>${escapeXml(it.link)}</link>
+      <guid>${escapeXml(it.link)}</guid>
+      <description>${escapeXml(it.desc)}</description>
+    </item>`
+  )
+  .join('\n')}
+  </channel>
+</rss>
+`;
+}
+
+function buildLlmsTxt(niches) {
+  const base = STUDIO_CONFIG.links.liveSiteUrl;
+  return `# StreamCraft Studio
+> Zero-lag, 100% local HTML Browser Source widgets & free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, and Kick streamers.
+
+## Core Resources
+- [Live OBS Widget Studio (Free Minimal Glass + 6 Themes Preview)](${base}): Customize and download 7 widget types locally without cloud lag.
+- [Pro All-Access Suite on Payhip (19 EUR)](${STUDIO_CONFIG.links.payhipPro}): 42 OBS HTML widgets across 6 themes + 6 StreamElements Custom Chat CSS files + Commercial License.
+- [itch.io Bundle ($19 + Free Demo)](${STUDIO_CONFIG.links.itchPro})
+
+## Free Browser Tools
+- [Free Creator Tools Hub](${base}tools/index.html)
+- [Twitch & Kick Panel PNG Maker](${base}tools/twitch-panel-generator.html)
+- [OBS Alert Sound .WAV Synthesizer](${base}tools/obs-alert-sound-generator.html)
+- [OBS Bitrate, Earnings & Subathon Calculators](${base}tools/stream-calculators.html)
+
+## Multilingual Hubs
+- [Español: Overlays OBS Gratis y Widgets](${base}es/overlays-obs-gratis.html)
+- [Português: Overlays OBS Grátis e Widgets](${base}pt/overlays-obs-gratis.html)
+
+## Niche OBS Setup Guides (${niches.length})
+- [Niche Setups Directory](${base}niches/index.html)
+${niches.map((n) => `- [${n.h1}](${base}niches/${n.slug}.html): ${n.metaDescription}`).join('\n')}
 `;
 }
 
@@ -252,24 +696,105 @@ function compressFolderToZip(sourceDir, zipPath) {
 }
 
 function build() {
-  console.log('1/5 Building GitHub Pages site, SEO pages & sitemap in docs/...');
+  const niches = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'niches.json'), 'utf8'));
+
+  console.log('1/5 Building GitHub Pages site, tools, niches, multilingual hubs & SEO in docs/...');
   cleanDocsKeepingAssets();
   fs.copyFileSync(path.join(SITE_DIR, 'index.html'), path.join(DOCS_DIR, 'index.html'));
   fs.copyFileSync(path.join(SITE_DIR, 'styles.css'), path.join(DOCS_DIR, 'styles.css'));
   copyRecursive(SRC_DIR, path.join(DOCS_DIR, 'src'));
+  copyRecursive(path.join(SITE_DIR, 'tools'), path.join(DOCS_DIR, 'tools'));
   fs.writeFileSync(path.join(DOCS_DIR, '.nojekyll'), '');
 
   for (const page of SEO_PAGES) {
     fs.writeFileSync(path.join(DOCS_DIR, page.filename), renderSeoPage(page), 'utf8');
   }
+
+  // Niche directory & pages
+  const nichesDir = path.join(DOCS_DIR, 'niches');
+  fs.mkdirSync(nichesDir, { recursive: true });
+  fs.writeFileSync(path.join(nichesDir, 'index.html'), renderNichesDirectory(niches), 'utf8');
+  niches.forEach((niche, idx) => {
+    const related = niches.filter((_, i) => i !== idx).slice(0, 3);
+    fs.writeFileSync(path.join(nichesDir, `${niche.slug}.html`), renderNichePage(niche, related), 'utf8');
+  });
+
+  // Multilingual ES & PT hubs
+  fs.mkdirSync(path.join(DOCS_DIR, 'es'), { recursive: true });
+  fs.mkdirSync(path.join(DOCS_DIR, 'pt'), { recursive: true });
+  fs.writeFileSync(
+    path.join(DOCS_DIR, 'es', 'overlays-obs-gratis.html'),
+    renderMultilingualHub({
+      lang: 'es',
+      relPath: 'es/overlays-obs-gratis.html',
+      title: 'Overlays OBS Gratis y Widgets HTML Sin Lag (Twitch, Kick, YouTube)',
+      description:
+        'Personaliza gratis en vivo pantallas Starting Soon, barra de metas, temporizador Subathon, marco de cámara y paneles Twitch sin pagar suscripciones.',
+      badge: '100% Local en OBS • Cero Cuotas Mensuales',
+      h1: 'Overlays y Widgets Gratis para OBS Studio en Español',
+      lead: 'Personaliza 7 tipos de widgets animados en tu navegador y descárgalos en HTML puro sin lag ni servidores externos. Empieza gratis con Minimal Glass o desbloquea los 6 temas Pro.',
+      studioQuery: '?lang=es#studio',
+      navStudio: 'Estudio en Vivo',
+      navTools: 'Herramientas Gratis',
+      navNiches: 'Guías por Juego',
+      ctaStudio: 'Abrir Estudio en Español (Gratis)',
+      ctaPro: 'Desbloquear Suite Pro — 19€',
+      sec1Title: 'Qué incluye StreamCraft Studio (Gratis + Pro)',
+      bullets: [
+        '7 widgets OBS independientes gratis con Minimal Glass (Starting Soon, Barra de Metas, Subathon Timer, Webcam 16:9 y 4:3, Redes, Ticker y Chat).',
+        'Suite Pro de pago único (19€ por PayPal en Payhip): 42 widgets HTML en 6 temas + 6 hojas CSS para StreamElements/Streamlabs + Licencia Comercial.',
+        'Cero caídas ni dependencias cloud: funciona incluso grabando sin conexión a internet.',
+      ],
+      sec2Title: 'Más herramientas gratis para streamers',
+      toolPanel: 'Generador Paneles Twitch (PNG)',
+      toolSound: 'Sintetizador Sonidos Alerta (.WAV)',
+      toolCalc: 'Calculadora Bitrate OBS y Subathon',
+    }),
+    'utf8'
+  );
+
+  fs.writeFileSync(
+    path.join(DOCS_DIR, 'pt', 'overlays-obs-gratis.html'),
+    renderMultilingualHub({
+      lang: 'pt',
+      relPath: 'pt/overlays-obs-gratis.html',
+      title: 'Overlay OBS Grátis e Widgets HTML Leves para Twitch, Kick e YouTube',
+      description:
+        'Crie telas Starting Soon, barra de metas, timer de subathon e moldura de webcam para OBS Studio grátis no navegador sem mensalidade.',
+      badge: '100% Local no OBS • Zero Lag na Nuvem',
+      h1: 'Overlays e Widgets Grátis para OBS Studio (Twitch, Kick e YouTube)',
+      lead: 'Personalize 7 widgets animados em tempo real e baixe arquivos .html leves que rodam direto no OBS como Arquivo Local — sem mensalidade.',
+      studioQuery: '#studio',
+      navStudio: 'Estúdio ao Vivo',
+      navTools: 'Ferramentas Grátis',
+      navNiches: 'Guias por Jogo',
+      ctaStudio: 'Abrir Estúdio Grátis Agora',
+      ctaPro: 'Desbloquear Pacote Pro — 19€',
+      sec1Title: 'O que vem no StreamCraft Studio',
+      bullets: [
+        '7 widgets HTML gratuitos no tema Minimal Glass: Tela Inicial com timer, Barra de Metas, Timer Subathon/Pomodoro, Moldura Webcam 16:9/4:3, Redes, Ticker e Chat.',
+        'Pacote Pro com pagamento único (19€ via PayPal no Payhip ou $19 no itch.io): 42 widgets HTML em 6 temas + 6 CSS para StreamElements + Licença Comercial.',
+        'Zero dependência de servidores externos e impacto mínimo na GPU/CPU.',
+      ],
+      sec2Title: 'Ferramentas gratuitas extras',
+      toolPanel: 'Criador de Painéis Twitch (PNG)',
+      toolSound: 'Gerador de Sons de Alerta (.WAV)',
+      toolCalc: 'Calculadora OBS Bitrate e Subathon',
+    }),
+    'utf8'
+  );
+
+  // SEO discovery files
   fs.writeFileSync(
     path.join(DOCS_DIR, 'robots.txt'),
     `User-agent: *\nAllow: /\nSitemap: ${STUDIO_CONFIG.links.liveSiteUrl}sitemap.xml\n`,
     'utf8'
   );
-  fs.writeFileSync(path.join(DOCS_DIR, 'sitemap.xml'), buildSitemapXml(), 'utf8');
+  fs.writeFileSync(path.join(DOCS_DIR, 'sitemap.xml'), buildSitemapXml(niches), 'utf8');
+  fs.writeFileSync(path.join(DOCS_DIR, 'feed.xml'), buildRssFeedXml(niches), 'utf8');
+  fs.writeFileSync(path.join(DOCS_DIR, 'llms.txt'), buildLlmsTxt(niches), 'utf8');
 
-  // Sync marketing web assets into docs/assets if already generated
+  // Sync marketing web assets into docs/assets if present
   if (fs.existsSync(MARKETING_ASSETS_DIR)) {
     for (const assetName of ['og-banner.png', 'shot-1-themes-grid.png', 'shot-2-widgets-showcase.png', 'preview-animated-showcase.gif']) {
       const srcAsset = path.join(MARKETING_ASSETS_DIR, assetName);
@@ -279,13 +804,14 @@ function build() {
     }
   }
 
-  console.log('2/5 Removing old v1 archives and generating 42 widgets + 6 CSS in staging...');
-  fs.mkdirSync(DIST_DIR, { recursive: true });
-  for (const oldFile of ['StreamCraft-Free-Starter-v1.zip', 'StreamCraft-Pro-All-Themes-v1.zip']) {
-    const oldPath = path.join(DIST_DIR, oldFile);
-    if (fs.existsSync(oldPath)) fs.unlinkSync(oldPath);
+  if (skipZips) {
+    console.log('2/5 Skipping Windows ZIP packaging (--skip-zips or non-Windows platform).');
+    console.log(`Build complete: ${niches.length} niche pages + tools + ES/PT hubs + SEO built in docs/.`);
+    return;
   }
 
+  console.log('2/5 Generating 42 widgets + 6 CSS in staging...');
+  fs.mkdirSync(DIST_DIR, { recursive: true });
   cleanDir(STAGING_DIR);
   const freeStage = path.join(STAGING_DIR, 'free');
   const proStage = path.join(STAGING_DIR, 'pro');
@@ -294,7 +820,6 @@ function build() {
   fs.mkdirSync(proStage, { recursive: true });
   fs.mkdirSync(proCssDir, { recursive: true });
 
-  // Free Starter v2 ZIP: Minimal Glass (7 widgets) + README = 8 files
   const freeTheme = THEMES.find((t) => t.tier === 'free') || THEMES[0];
   for (const widget of WIDGETS) {
     const html = generateWidgetHtml(widget.id, freeTheme.id, { previewWatermark: false });
@@ -302,7 +827,6 @@ function build() {
   }
   fs.writeFileSync(path.join(freeStage, 'README-OBS-SETUP.txt'), README_OBS_SETUP, 'utf8');
 
-  // Pro All-Themes v2 ZIP: 6 themes x 7 widgets (42) + 6 CSS + README + LICENSE = 50 files
   for (const theme of THEMES) {
     const themeFolder = path.join(proStage, theme.id);
     fs.mkdirSync(themeFolder, { recursive: true });
@@ -324,10 +848,7 @@ function build() {
   console.log('4/5 Cleaning staging directory...');
   fs.rmSync(STAGING_DIR, { recursive: true, force: true });
 
-  console.log('5/5 Build complete:');
-  console.log(` - ${path.join(DOCS_DIR, 'index.html')} (+ ${SEO_PAGES.length} SEO pages)`);
-  console.log(` - ${freeZip}`);
-  console.log(` - ${proZip}`);
+  console.log(`5/5 Build complete: ${niches.length} niche pages + 4 tools + ES/PT hubs + ZIPs.`);
 }
 
 build();

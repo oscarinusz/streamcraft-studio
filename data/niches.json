@@ -1,0 +1,402 @@
+[
+  {
+    "slug": "apex-legends-obs-overlay",
+    "title": "Apex Legends Tactical Esports OBS Overlay & Webcam Frame",
+    "h1": "Apex Legends Tactical Esports OBS Overlay Setup",
+    "metaDescription": "Zero-drop Apex Legends OBS webcam frame, ranked RP goal bar, and fast-paced tactical HUD.",
+    "category": "Gaming",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "tactical-esports",
+    "obsSpec": { "resolution": "1920 × 1080 (936p60)", "fps": "60 FPS", "bitrate": "6000 kbps", "sourceSize": "1280 × 720" },
+    "presetQuery": "?widget=webcam-frame&theme=tactical-esports#studio",
+    "tips": [
+      "Keep top-right clear for kill feed and squad count; dock webcam above bottom-left shield bar.",
+      "Track Ranked RP targets using Goal Bar (?label=Master%20RP&current=14200&target=24000).",
+      "Use 936p60 NVENC for crisp tracking during fast octane/movement fights."
+    ],
+    "faqs": [
+      { "q": "Will overlays cause micro-stutter in Apex?", "a": "Local HTML CSS/Canvas widgets run light and independent of game capture." },
+      { "q": "Can I download a free version?", "a": "Yes, Minimal Glass is 100% free." }
+    ]
+  },
+  {
+    "slug": "gta-rp-obs-widgets",
+    "title": "GTA V RP (FiveM) Cyberpunk & Glass OBS Overlay Widgets",
+    "h1": "GTA RP & FiveM OBS Overlay, Ticker & Chat Theme",
+    "metaDescription": "Enhance GTA RP FiveM streams with minimalist webcam frames, character story tickers, and zero-lag Starting Soon screens.",
+    "category": "Gaming",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "60 FPS", "bitrate": "6000 kbps", "sourceSize": "1920 × 76" },
+    "presetQuery": "?widget=live-ticker&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Keep overlays ultra-compact so RP phone UI, radio HUD, and minimap stay readable.",
+      "Share your character name, server rules reminder, and Discord via the bottom Live Ticker.",
+      "Use Starting Soon screens while waiting in FiveM server queues."
+    ],
+    "faqs": [
+      { "q": "Does this work with FiveM Game Capture?", "a": "Yes, place Browser Sources above Game Capture in OBS." },
+      { "q": "Can I customize character names?", "a": "Yes, edit any text or URL query string in seconds." }
+    ]
+  },
+  {
+    "slug": "baldurs-gate-rpg-overlay",
+    "title": "Baldur's Gate 3 Obsidian RPG OBS Overlay & Party Ticker",
+    "h1": "Baldur's Gate 3 Obsidian RPG OBS Overlay Pack",
+    "metaDescription": "Antique gold Obsidian RPG Starting Soon screens, chat boxes, and webcam frames tailored for Baldur's Gate 3 & CRPG streams.",
+    "category": "Gaming",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "60 FPS", "bitrate": "6000 kbps", "sourceSize": "1920 × 1080" },
+    "presetQuery": "?widget=scene-screen&theme=rpg-fantasy#studio",
+    "tips": [
+      "Frame your camera top-left above party portraits so dialogue choices at the bottom are never hidden.",
+      "List Honour Mode rules or current party build in the Broadcast Live Ticker.",
+      "Pair with our Obsidian RPG StreamElements Chat CSS for seamless immersion."
+    ],
+    "faqs": [
+      { "q": "Can I track Honour Mode attempts?", "a": "Yes, use the Goal Bar or title parameter to show attempt counts." },
+      { "q": "Works for offline YouTube episodes?", "a": "Yes, 100% local HTML." }
+    ]
+  },
+  {
+    "slug": "stardew-valley-cozy-overlay",
+    "title": "Stardew Valley Cozy Lofi Café OBS Overlay & Farm Goal Bar",
+    "h1": "Stardew Valley Cozy OBS Overlay & Goal Bar",
+    "metaDescription": "Warm Cozy Lofi Café frames, golden bokeh Starting Soon scenes, and Perfection goal bars for Stardew Valley streamers.",
+    "category": "Aesthetic",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "cozy-lofi",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "60 FPS", "bitrate": "5500 kbps", "sourceSize": "800 × 160" },
+    "presetQuery": "?widget=goal-bar&theme=cozy-lofi#studio",
+    "tips": [
+      "Track Perfection % cleanly with the Goal Bar (?label=Perfection&current=74&target=100&unit=%).",
+      "Keep bottom-center clear for Stardew inventory slots and top-right clear for clock/gold.",
+      "Pair with our Cozy Café Bell alert sound in the free Synthesizer tool."
+    ],
+    "faqs": [
+      { "q": "Does Cozy Lofi match cozy farming sims?", "a": "Yes, its warm amber & cream tones complement pixel art beautifully." },
+      { "q": "Easy to set up?", "a": "Add as an OBS Browser Local File in under 30 seconds." }
+    ]
+  },
+  {
+    "slug": "chess-stream-obs-setup",
+    "title": "Chess Streamer OBS Layout, Rating Goal Bar & Clock",
+    "h1": "Chess Streamer OBS Rating Goal Bar & Minimal HUD",
+    "metaDescription": "Clean Minimal Glass Elo rating goal bar, blitz stream ticker, and camera frame designed around the Chess.com / Lichess board.",
+    "category": "Study & Focus",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "60 FPS", "bitrate": "5000 kbps", "sourceSize": "800 × 160" },
+    "presetQuery": "?widget=goal-bar&theme=minimal-glass#studio",
+    "tips": [
+      "Use Goal Bar to show your climb to 2000 Elo (?label=Road%20to%202000%20Elo&current=1840&target=2000).",
+      "Place Chat Box and Webcam in the side panel beside the square chess board.",
+      "Use Minimal Glass so evaluation bars and piece contrast stay 100% legible."
+    ],
+    "faqs": [
+      { "q": "Does this cover Chess.com notation?", "a": "No, place overlays in the left/right margins beside the board." },
+      { "q": "Is Minimal Glass free?", "a": "Yes, all 7 Minimal Glass widgets are free." }
+    ]
+  },
+  {
+    "slug": "music-producer-obs-overlay",
+    "title": "Music Producer & Beatmaker OBS Overlay (FL Studio / Ableton)",
+    "h1": "Music Producer & Beatmaking OBS Overlay & Countdown",
+    "metaDescription": "Show your DAW cleanly while framing your webcam, beat-battle timer, and social links with Minimal Glass or Cyberpunk Neon.",
+    "category": "Creator",
+    "recommendedWidget": "subathon-timer",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "60 FPS", "bitrate": "6000 kbps + 320k Audio", "sourceSize": "640 × 180" },
+    "presetQuery": "?widget=subathon-timer&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Bump OBS Audio Bitrate to 320 kbps for crisp synths, sub-bass, and vocals.",
+      "Use the Countdown / Pomodoro timer for 15-minute beat-making challenges.",
+      "Put your BeatStars / SoundCloud / Spotify links in the Social Rotator."
+    ],
+    "faqs": [
+      { "q": "Can I use this for beat battles?", "a": "Yes, use the Countdown timer with ?mins=15 and +5m/+Pause hotbar." },
+      { "q": "Any audio interference?", "a": "Zero — OBS widgets have no audio output unless you add your own alerts." }
+    ]
+  },
+  {
+    "slug": "cooking-stream-obs-widgets",
+    "title": "Cooking & Kitchen Stream Clean OBS Overlay & Timer",
+    "h1": "Cooking Stream Clean OBS Recipe Ticker & Kitchen Timer",
+    "metaDescription": "Display ingredients in a clean scrolling ticker and run an always-visible oven/prep countdown right inside OBS.",
+    "category": "Creator",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "cozy-lofi",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "30 or 60 FPS", "bitrate": "5500 kbps", "sourceSize": "1920 × 76" },
+    "presetQuery": "?widget=live-ticker&theme=cozy-lofi#studio",
+    "tips": [
+      "Put today's recipe & ingredient list inside the bottom Broadcast Live Ticker so latecomers never have to ask.",
+      "Run the Subathon/Countdown timer as a live bake/prep timer.",
+      "Keep the center screen wide open for overhead and kitchen angles."
+    ],
+    "faqs": [
+      { "q": "Easy to update ingredients per stream?", "a": "Yes, edit the pipe-separated ?messages= parameter in seconds." },
+      { "q": "Works on Twitch & YouTube?", "a": "Yes, 100% compatible." }
+    ]
+  },
+  {
+    "slug": "fitness-workout-timer-obs",
+    "title": "Fitness & Workout Live Stream OBS Interval Timer & Goal Bar",
+    "h1": "Fitness Stream OBS Workout Timer & Goal Bar",
+    "metaDescription": "Clean high-contrast workout countdown clock and rep/charity goal bar for IRL fitness and home gym streamers.",
+    "category": "Study & Focus",
+    "recommendedWidget": "subathon-timer",
+    "recommendedTheme": "tactical-esports",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "60 FPS", "bitrate": "6000 kbps", "sourceSize": "640 × 180" },
+    "presetQuery": "?widget=subathon-timer&theme=tactical-esports#studio",
+    "tips": [
+      "High-contrast Tactical Esports digits stay readable even when viewers watch on small phone screens.",
+      "Track pushups, miles, or charity km with the transparent Goal Bar.",
+      "Place your camera feed full-screen with the clock docked neatly top-left."
+    ],
+    "faqs": [
+      { "q": "Can chat trigger extra workout time?", "a": "Use the +5m hover button or edit ?mins= cleanly." },
+      { "q": "Zero lag?", "a": "Yes, pure local HTML." }
+    ]
+  },
+  {
+    "slug": "book-club-cozy-obs-overlay",
+    "title": "Book Club & Reading Cozy Lofi OBS Overlay & Chapter Goal",
+    "h1": "Book Club & Cozy Reading OBS Overlay Suite",
+    "metaDescription": "Warm Cozy Lofi Café overlays, current book tickers, and page-goal progress bars for reading & booktube streams.",
+    "category": "Aesthetic",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "cozy-lofi",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "30 FPS", "bitrate": "4000 kbps", "sourceSize": "1920 × 1080" },
+    "presetQuery": "?widget=scene-screen&theme=cozy-lofi#studio",
+    "tips": [
+      "Show current book title & chapter spoiler warnings in the Broadcast Live Ticker.",
+      "Use the Goal Bar to track reading sprint page goals.",
+      "30 FPS saves upload bandwidth while keeping Cozy Lofi bokeh smooth."
+    ],
+    "faqs": [
+      { "q": "Includes Pomodoro sprint timers?", "a": "Yes, switch our Timer widget to Pomodoro mode for reading sprints." },
+      { "q": "Any subscription fee?", "a": "Zero monthly fees." }
+    ]
+  },
+  {
+    "slug": "indie-dev-godot-stream-overlay",
+    "title": "Indie Game Dev (Godot / Unity) OBS Overlay & Devlog Ticker",
+    "h1": "Indie Game Dev OBS Overlay for Godot, Unity & Unreal Streams",
+    "metaDescription": "Keep your engine viewport uncluttered with Minimal Glass or Retro CRT overlays, dev-sprint timers, and Steam wishlist goal bars.",
+    "category": "Study & Focus",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "60 FPS", "bitrate": "6000 kbps", "sourceSize": "800 × 160" },
+    "presetQuery": "?widget=goal-bar&theme=minimal-glass#studio",
+    "tips": [
+      "Promote your Steam Wishlist milestone live using the Goal Bar (?label=Steam%20Wishlists&current=850&target=1000).",
+      "Share your itch.io page and Steam link continuously with the Social Rotator & Live Ticker.",
+      "Capture engine windows rather than full monitors to protect private credentials."
+    ],
+    "faqs": [
+      { "q": "Are these open-source friendly?", "a": "Yes, pure HTML/CSS/JS widgets with zero external dependencies." },
+      { "q": "Can I use them in devlog YouTube recordings?", "a": "Yes, they render offline inside OBS recordings." }
+    ]
+  },
+  {
+    "slug": "pokemon-nuzlocke-obs-widgets",
+    "title": "Pokemon Nuzlocke OBS Webcam Frame & Badge Goal Bar",
+    "h1": "Pokemon Nuzlocke Retro CRT & Minimal OBS Overlay",
+    "metaDescription": "Frame 4:3 or 16:9 Pokemon layouts cleanly with Retro CRT Arcade borders, Gym Badge trackers, and encounter tickers.",
+    "category": "Gaming",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "retro-crt",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "60 FPS", "bitrate": "6000 kbps", "sourceSize": "960 × 720 (4:3)" },
+    "presetQuery": "?widget=webcam-frame&theme=retro-crt#studio",
+    "tips": [
+      "Use the 4:3 Webcam Frame ratio above your party overlay column.",
+      "Track Gym Badges or shiny hunts with the Goal Bar widget.",
+      "Use our Retro 8-Bit alert sound in the free Synthesizer tool!"
+    ],
+    "faqs": [
+      { "q": "Does 4:3 ratio fit classic GBA/DS layouts?", "a": "Yes, switch to 4:3 in one click." },
+      { "q": "Zero lag?", "a": "Yes, runs purely inside OBS Browser Source." }
+    ]
+  },
+  {
+    "slug": "dota-2-esports-obs-hud",
+    "title": "Dota 2 Esports & RPG OBS Overlay (No Minimap Block)",
+    "h1": "Dota 2 Competitive OBS Overlay & Starting Soon Timer",
+    "metaDescription": "Keep Dota 2 minimap, shop, and abilities untouched with compact Tactical Esports or Obsidian RPG overlays.",
+    "category": "Gaming",
+    "recommendedWidget": "social-rotator",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "60 FPS", "bitrate": "6000 kbps", "sourceSize": "520 × 110" },
+    "presetQuery": "?widget=social-rotator&theme=rpg-fantasy#studio",
+    "tips": [
+      "Avoid bottom-left (minimap) and bottom-right (shop); dock socials top-center-left.",
+      "Use Starting Soon timers during ranked role queue wait times.",
+      "Use Obsidian RPG for fantasy flavor without cluttering teamfights."
+    ],
+    "faqs": [
+      { "q": "Will this block hero abilities?", "a": "No, overlays are modular so you place each widget where your layout has room." },
+      { "q": "Works on Twitch & Kick?", "a": "Yes." }
+    ]
+  },
+  {
+    "slug": "overwatch-2-obs-overlay",
+    "title": "Overwatch 2 Tactical OBS Webcam Frame & Rank Tracker",
+    "h1": "Overwatch 2 Clean Esports OBS Webcam Frame & Goal Bar",
+    "metaDescription": "High-energy Tactical Esports webcam frames and rank progression goal bars built for Overwatch 2 streams.",
+    "category": "Gaming",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "tactical-esports",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "60 FPS", "bitrate": "6000 kbps", "sourceSize": "1280 × 720" },
+    "presetQuery": "?widget=webcam-frame&theme=tactical-esports#studio",
+    "tips": [
+      "Keep bottom-left portrait and bottom-right ability icons clear.",
+      "Display main role/sens/DPI in the Broadcast Live Ticker.",
+      "Pair with P5 NVENC 6000 kbps for fast-moving ultimates."
+    ],
+    "faqs": [
+      { "q": "Zero FPS impact?", "a": "Yes, local HTML CSS/Canvas widgets are ultra-light." },
+      { "q": "Easy setup?", "a": "Add Local File in OBS Browser Source." }
+    ]
+  },
+  {
+    "slug": "world-of-warcraft-rpg-overlay",
+    "title": "World of Warcraft (WoW) Obsidian RPG OBS Overlay Pack",
+    "h1": "World of Warcraft Obsidian RPG OBS Overlay & Raid Timer",
+    "metaDescription": "Antique gold borders, ember-lit Starting Soon screens, and raid-safe compact chat boxes for World of Warcraft & MMO streamers.",
+    "category": "Gaming",
+    "recommendedWidget": "chat-box-theme",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "60 FPS", "bitrate": "6000–7500 kbps", "sourceSize": "480 × 620" },
+    "presetQuery": "?widget=chat-box-theme&theme=rpg-fantasy#studio",
+    "tips": [
+      "Hide your in-game whisper tabs behind our themed Chat Box widget for clean raid privacy.",
+      "Display Mythic+ score or guild recruitment in the Broadcast Live Ticker.",
+      "Run Starting Soon screens while forming 20-player raid rosters."
+    ],
+    "faqs": [
+      { "q": "Includes StreamElements Chat CSS?", "a": "Yes, Obsidian RPG Chat CSS is included in the Pro Suite." },
+      { "q": "Safe for Mythic raids?", "a": "Zero network overhead or addon conflicts." }
+    ]
+  },
+  {
+    "slug": "roblox-stream-obs-overlay",
+    "title": "Roblox Streamer Free Minimal Glass OBS Overlay & Goal Bar",
+    "h1": "Roblox Clean Minimal Glass OBS Overlay & Sub Goal Bar",
+    "metaDescription": "Bright, crisp Minimal Glass OBS webcam frame, sub goal bar, and social rotator that fit any Roblox game cleanly.",
+    "category": "Gaming",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "60 FPS", "bitrate": "5500–6000 kbps", "sourceSize": "800 × 160" },
+    "presetQuery": "?widget=goal-bar&theme=minimal-glass#studio",
+    "tips": [
+      "Minimal Glass stays neutral so it looks great across bright obbies, horror games, and anime RPGs.",
+      "Display your private server or Roblox group join info in the Social Rotator.",
+      "All 7 Minimal Glass widgets can be downloaded free right in the Studio."
+    ],
+    "faqs": [
+      { "q": "Completely free to start?", "a": "Yes, Minimal Glass has no watermark and costs 0€." },
+      { "q": "Works on YouTube & Twitch?", "a": "Yes!" }
+    ]
+  },
+  {
+    "slug": "horror-game-obs-overlay",
+    "title": "Indie Horror Game Minimal & Dark OBS Webcam Frame",
+    "h1": "Indie Horror Stream Minimal Dark OBS Webcam Frame",
+    "metaDescription": "Keep dark horror atmospheres intact with subtle Minimal Glass or Obsidian borders and clean non-distracting overlays.",
+    "category": "Gaming",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "60 FPS", "bitrate": "6000 kbps", "sourceSize": "1280 × 720" },
+    "presetQuery": "?widget=webcam-frame&theme=minimal-glass#studio",
+    "tips": [
+      "Avoid bright neon clutter on horror games — Minimal Glass keeps shadows moody while highlighting your reaction cam.",
+      "Use a slightly higher bitrate (6000+ kbps) to reduce dark-scene compression banding.",
+      "Use the Be Right Back scene between short indie horror titles."
+    ],
+    "faqs": [
+      { "q": "Can I turn off the LIVE pill?", "a": "Yes, toggle Show LIVE badge off in Studio or pass ?live=false." },
+      { "q": "No watermark on Minimal Glass?", "a": "Correct, zero watermark on downloaded free widgets." }
+    ]
+  },
+  {
+    "slug": "dj-set-neon-obs-overlay",
+    "title": "Live DJ Set Cyberpunk Neon OBS Overlay & Track Ticker",
+    "h1": "Live DJ & Electronic Music Set Cyberpunk OBS Overlay",
+    "metaDescription": "Club-ready Cyberpunk Neon grid scenes, track/BPM tickers, and glowing camera frames for Twitch & YouTube DJ sets.",
+    "category": "Aesthetic",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "60 FPS", "bitrate": "6000 kbps + 320k Audio", "sourceSize": "1920 × 1080" },
+    "presetQuery": "?widget=scene-screen&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Set OBS Audio Bitrate to 320 kbps for clean kick punch and crisp hi-hats.",
+      "Use the Broadcast Live Ticker for genre, BPM, and SoundCloud/Mixcloud links.",
+      "Switch smoothly from Cyberpunk Starting Soon countdown straight into your decks cam."
+    ],
+    "faqs": [
+      { "q": "Does the perspective grid animate smoothly at 60fps?", "a": "Yes, rendered via hardware-accelerated HTML5 Canvas." },
+      { "q": "Can I customize colors/text?", "a": "Customize titles, channel name, timer, and socials right in Studio." }
+    ]
+  },
+  {
+    "slug": "trading-chart-ticker-obs",
+    "title": "Market & Crypto Live Chart OBS Broadcast Ticker & Clock",
+    "h1": "Live Market & Finance Stream OBS Broadcast Ticker",
+    "metaDescription": "Professional financial broadcast lower-third ticker, session clock, and Minimal Glass webcam frame for trading & market analysis streams.",
+    "category": "Creator",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "30 FPS", "bitrate": "5000–6000 kbps", "sourceSize": "1920 × 76" },
+    "presetQuery": "?widget=live-ticker&theme=minimal-glass#studio",
+    "tips": [
+      "Run important risk disclaimers and Discord/newsletter links continuously in the bottom Broadcast Ticker.",
+      "Capture TradingView windows crisply at native 1080p 30fps.",
+      "Use the Countdown timer for NY / London market open countdowns."
+    ],
+    "faqs": [
+      { "q": "Can I put a legal disclaimer in the ticker?", "a": "Yes, add any custom message separated by | in the Live Ticker field." },
+      { "q": "Completely local?", "a": "Yes, zero external data leaks." }
+    ]
+  },
+  {
+    "slug": "tabletop-dnd-rpg-obs-overlay",
+    "title": "D&D & Tabletop RPG Obsidian OBS Overlay & Multi-Cam Frames",
+    "h1": "D&D & Tabletop RPG Obsidian OBS Overlay Suite",
+    "metaDescription": "Antique gold Obsidian RPG frames for DM + party cams, Foundry/Roll20 scenes, and session recap tickers.",
+    "category": "Aesthetic",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "30 or 60 FPS", "bitrate": "5500 kbps", "sourceSize": "1280 × 720" },
+    "presetQuery": "?widget=webcam-frame&theme=rpg-fantasy#studio",
+    "tips": [
+      "Duplicate the Obsidian RPG Webcam Frame with ?channel=DM and player names for instant multi-cam VTT layouts.",
+      "Summarize last session's lore in the bottom Broadcast Ticker for new viewers.",
+      "Use the Obsidian Starting Soon screen with ember sparks before rolling initiative."
+    ],
+    "faqs": [
+      { "q": "Works with Roll20 & Foundry VTT?", "a": "Yes, stack over any browser or VTT capture in OBS." },
+      { "q": "Commercial license for actual-play podcasts?", "a": "Included in the Pro Suite." }
+    ]
+  },
+  {
+    "slug": "pixel-art-crt-obs-overlay",
+    "title": "Pixel Art & Indie Dev Retro CRT OBS Overlay & Goal Bar",
+    "h1": "Pixel Art Stream Retro CRT Arcade OBS Overlay",
+    "metaDescription": "Match Aseprite and pixel-art game streams with phosphor terminal green Retro CRT overlays, chat bubbles, and social rotators.",
+    "category": "Aesthetic",
+    "recommendedWidget": "chat-box-theme",
+    "recommendedTheme": "retro-crt",
+    "obsSpec": { "resolution": "1920 × 1080", "fps": "60 FPS", "bitrate": "5500 kbps", "sourceSize": "480 × 620" },
+    "presetQuery": "?widget=chat-box-theme&theme=retro-crt#studio",
+    "tips": [
+      "Dock your Chat Box & Social Rotator next to your Aseprite canvas.",
+      "Use the Goal Bar to track daily sprite sheets or commission slots.",
+      "Generate matching 8-bit alert WAVs with our free Alert Sound Synthesizer."
+    ],
+    "faqs": [
+      { "q": "Does it blur pixel art?", "a": "No, your Aseprite capture layer stays untouched." },
+      { "q": "Works on macOS & Windows OBS?", "a": "Yes, standard HTML/CSS/JS works across Windows, macOS, and Linux OBS." }
+    ]
+  }
+]

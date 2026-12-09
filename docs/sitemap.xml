@@ -1,8 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://oscarinusz.github.io/streamcraft-studio/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/tools/index.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/tools/twitch-panel-generator.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/tools/obs-alert-sound-generator.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/tools/stream-calculators.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/es/overlays-obs-gratis.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/pt/overlays-obs-gratis.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/index.html</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://oscarinusz.github.io/streamcraft-studio/free-obs-countdown-timer.html</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://oscarinusz.github.io/streamcraft-studio/free-obs-goal-bar.html</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://oscarinusz.github.io/streamcraft-studio/free-obs-webcam-frame.html</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://oscarinusz.github.io/streamcraft-studio/obs-cyberpunk-lofi-overlays.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/apex-legends-obs-overlay.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/gta-rp-obs-widgets.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/baldurs-gate-rpg-overlay.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/stardew-valley-cozy-overlay.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/chess-stream-obs-setup.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/music-producer-obs-overlay.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/cooking-stream-obs-widgets.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/fitness-workout-timer-obs.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/book-club-cozy-obs-overlay.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/indie-dev-godot-stream-overlay.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/pokemon-nuzlocke-obs-widgets.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/dota-2-esports-obs-hud.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/overwatch-2-obs-overlay.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/world-of-warcraft-rpg-overlay.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/roblox-stream-obs-overlay.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/horror-game-obs-overlay.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/dj-set-neon-obs-overlay.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/trading-chart-ticker-obs.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/tabletop-dnd-rpg-obs-overlay.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://oscarinusz.github.io/streamcraft-studio/niches/pixel-art-crt-obs-overlay.html</loc><changefreq>weekly</changefreq></url>
 </urlset>

@@ -1,0 +1,40 @@
+# StreamCraft Studio
+> Zero-lag, 100% local HTML Browser Source widgets & free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, and Kick streamers.
+
+## Core Resources
+- [Live OBS Widget Studio (Free Minimal Glass + 6 Themes Preview)](https://oscarinusz.github.io/streamcraft-studio/): Customize and download 7 widget types locally without cloud lag.
+- [Pro All-Access Suite on Payhip (19 EUR)](https://payhip.com/b/7YU1j): 42 OBS HTML widgets across 6 themes + 6 StreamElements Custom Chat CSS files + Commercial License.
+- [itch.io Bundle ($19 + Free Demo)](https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets)
+
+## Free Browser Tools
+- [Free Creator Tools Hub](https://oscarinusz.github.io/streamcraft-studio/tools/index.html)
+- [Twitch & Kick Panel PNG Maker](https://oscarinusz.github.io/streamcraft-studio/tools/twitch-panel-generator.html)
+- [OBS Alert Sound .WAV Synthesizer](https://oscarinusz.github.io/streamcraft-studio/tools/obs-alert-sound-generator.html)
+- [OBS Bitrate, Earnings & Subathon Calculators](https://oscarinusz.github.io/streamcraft-studio/tools/stream-calculators.html)
+
+## Multilingual Hubs
+- [Español: Overlays OBS Gratis y Widgets](https://oscarinusz.github.io/streamcraft-studio/es/overlays-obs-gratis.html)
+- [Português: Overlays OBS Grátis e Widgets](https://oscarinusz.github.io/streamcraft-studio/pt/overlays-obs-gratis.html)
+
+## Niche OBS Setup Guides (20)
+- [Niche Setups Directory](https://oscarinusz.github.io/streamcraft-studio/niches/index.html)
+- [Apex Legends Tactical Esports OBS Overlay Setup](https://oscarinusz.github.io/streamcraft-studio/niches/apex-legends-obs-overlay.html): Zero-drop Apex Legends OBS webcam frame, ranked RP goal bar, and fast-paced tactical HUD.
+- [GTA RP & FiveM OBS Overlay, Ticker & Chat Theme](https://oscarinusz.github.io/streamcraft-studio/niches/gta-rp-obs-widgets.html): Enhance GTA RP FiveM streams with minimalist webcam frames, character story tickers, and zero-lag Starting Soon screens.
+- [Baldur's Gate 3 Obsidian RPG OBS Overlay Pack](https://oscarinusz.github.io/streamcraft-studio/niches/baldurs-gate-rpg-overlay.html): Antique gold Obsidian RPG Starting Soon screens, chat boxes, and webcam frames tailored for Baldur's Gate 3 & CRPG streams.
+- [Stardew Valley Cozy OBS Overlay & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/stardew-valley-cozy-overlay.html): Warm Cozy Lofi Café frames, golden bokeh Starting Soon scenes, and Perfection goal bars for Stardew Valley streamers.
+- [Chess Streamer OBS Rating Goal Bar & Minimal HUD](https://oscarinusz.github.io/streamcraft-studio/niches/chess-stream-obs-setup.html): Clean Minimal Glass Elo rating goal bar, blitz stream ticker, and camera frame designed around the Chess.com / Lichess board.
+- [Music Producer & Beatmaking OBS Overlay & Countdown](https://oscarinusz.github.io/streamcraft-studio/niches/music-producer-obs-overlay.html): Show your DAW cleanly while framing your webcam, beat-battle timer, and social links with Minimal Glass or Cyberpunk Neon.
+- [Cooking Stream Clean OBS Recipe Ticker & Kitchen Timer](https://oscarinusz.github.io/streamcraft-studio/niches/cooking-stream-obs-widgets.html): Display ingredients in a clean scrolling ticker and run an always-visible oven/prep countdown right inside OBS.
+- [Fitness Stream OBS Workout Timer & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/fitness-workout-timer-obs.html): Clean high-contrast workout countdown clock and rep/charity goal bar for IRL fitness and home gym streamers.
+- [Book Club & Cozy Reading OBS Overlay Suite](https://oscarinusz.github.io/streamcraft-studio/niches/book-club-cozy-obs-overlay.html): Warm Cozy Lofi Café overlays, current book tickers, and page-goal progress bars for reading & booktube streams.
+- [Indie Game Dev OBS Overlay for Godot, Unity & Unreal Streams](https://oscarinusz.github.io/streamcraft-studio/niches/indie-dev-godot-stream-overlay.html): Keep your engine viewport uncluttered with Minimal Glass or Retro CRT overlays, dev-sprint timers, and Steam wishlist goal bars.
+- [Pokemon Nuzlocke Retro CRT & Minimal OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/pokemon-nuzlocke-obs-widgets.html): Frame 4:3 or 16:9 Pokemon layouts cleanly with Retro CRT Arcade borders, Gym Badge trackers, and encounter tickers.
+- [Dota 2 Competitive OBS Overlay & Starting Soon Timer](https://oscarinusz.github.io/streamcraft-studio/niches/dota-2-esports-obs-hud.html): Keep Dota 2 minimap, shop, and abilities untouched with compact Tactical Esports or Obsidian RPG overlays.
+- [Overwatch 2 Clean Esports OBS Webcam Frame & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/overwatch-2-obs-overlay.html): High-energy Tactical Esports webcam frames and rank progression goal bars built for Overwatch 2 streams.
+- [World of Warcraft Obsidian RPG OBS Overlay & Raid Timer](https://oscarinusz.github.io/streamcraft-studio/niches/world-of-warcraft-rpg-overlay.html): Antique gold borders, ember-lit Starting Soon screens, and raid-safe compact chat boxes for World of Warcraft & MMO streamers.
+- [Roblox Clean Minimal Glass OBS Overlay & Sub Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/roblox-stream-obs-overlay.html): Bright, crisp Minimal Glass OBS webcam frame, sub goal bar, and social rotator that fit any Roblox game cleanly.
+- [Indie Horror Stream Minimal Dark OBS Webcam Frame](https://oscarinusz.github.io/streamcraft-studio/niches/horror-game-obs-overlay.html): Keep dark horror atmospheres intact with subtle Minimal Glass or Obsidian borders and clean non-distracting overlays.
+- [Live DJ & Electronic Music Set Cyberpunk OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/dj-set-neon-obs-overlay.html): Club-ready Cyberpunk Neon grid scenes, track/BPM tickers, and glowing camera frames for Twitch & YouTube DJ sets.
+- [Live Market & Finance Stream OBS Broadcast Ticker](https://oscarinusz.github.io/streamcraft-studio/niches/trading-chart-ticker-obs.html): Professional financial broadcast lower-third ticker, session clock, and Minimal Glass webcam frame for trading & market analysis streams.
+- [D&D & Tabletop RPG Obsidian OBS Overlay Suite](https://oscarinusz.github.io/streamcraft-studio/niches/tabletop-dnd-rpg-obs-overlay.html): Antique gold Obsidian RPG frames for DM + party cams, Foundry/Roll20 scenes, and session recap tickers.
+- [Pixel Art Stream Retro CRT Arcade OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/pixel-art-crt-obs-overlay.html): Match Aseprite and pixel-art game streams with phosphor terminal green Retro CRT overlays, chat bubbles, and social rotators.
