@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Discord Server Banner &amp; Welcome Card Maker (960×540 PNG) | StreamCraft Studio</title>
+  <meta name="description" content="Generate clean 960x540 Discord server invite banners and welcome cards matching your Twitch &amp; OBS overlays. Free PNG download with zero watermark on Minimal Glass." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/tools/discord-server-banner-maker.html" />
+  <meta property="og:title" content="Free Discord Server Banner Maker — StreamCraft Studio" />
+  <meta property="og:description" content="Design crisp 960x540 Discord welcome cards and server banners in seconds." />
+  <meta property="og:image" content="https://oscarinusz.github.io/streamcraft-studio/assets/og-banner.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "StreamCraft Discord Server Banner Maker",
+    "url": "https://oscarinusz.github.io/streamcraft-studio/tools/discord-server-banner-maker.html",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Any Browser",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .tool-wrap { padding: 42px 0 64px; }
+    .tool-grid { display: grid; grid-template-columns: 390px 1fr; gap: 22px; align-items: start; }
+    .canvas-stage {
+      padding: 22px; border-radius: 14px; background: #05070d; border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+    }
+    #dc-canvas { max-width: 100%; height: auto; border-radius: 10px; box-shadow: 0 20px 50px rgba(0,0,0,0.65); }
+    .promo-strip {
+      margin-top: 22px; padding: 18px 22px; border-radius: 14px;
+      background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.32);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    @media (max-width: 960px) { .tool-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">StreamCraft <small>Tools</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html#studio">Widget Studio</a>
+        <a href="./index.html">8 Free Tools</a>
+        <a href="../niches/index.html">Niche Setups</a>
+        <a href="../index.html#pricing">Pricing</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get Pro — 19€</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="tool-wrap">
+    <div class="container">
+      <div class="section-head">
+        <div class="hero-pill">Free Browser Tool • 960×540 Discord Banner PNG</div>
+        <h1>Discord Server Banner &amp; Welcome Card Maker</h1>
+        <p>Give your creator community a unified Discord welcome &amp; invite banner (960×540 px) matching your OBS overlays and Twitch panels.</p>
+      </div>
+
+      <div class="tool-grid">
+        <aside class="card-panel">
+          <div class="control-block">
+            <div class="control-label">1. Server Details</div>
+            <div class="fields-stack">
+              <div class="field-group">
+                <label for="dc-badge">Community Tag</label>
+                <select id="dc-badge">
+                  <option value="CREATOR COMMUNITY">CREATOR COMMUNITY</option>
+                  <option value="GAMING HUB">GAMING HUB</option>
+                  <option value="STUDY &amp; FOCUS">STUDY &amp; FOCUS</option>
+                  <option value="SUBSCRIBER LOUNGE">SUBSCRIBER LOUNGE</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="dc-name">Server Name</label>
+                <input id="dc-name" type="text" value="STREAMCRAFT HQ" maxlength="26" />
+              </div>
+              <div class="field-group">
+                <label for="dc-tagline">Perks / Welcome Subtitle</label>
+                <input id="dc-tagline" type="text" value="Stream Alerts • Community Nights • Clips &amp; Giveaways" maxlength="56" />
+              </div>
+              <div class="field-group">
+                <label for="dc-invite">Invite Link</label>
+                <input id="dc-invite" type="text" value="discord.gg/streamcraft" maxlength="32" />
+              </div>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <div class="control-label">2. Visual Theme</div>
+            <div id="theme-picker" class="theme-grid"></div>
+          </div>
+        </aside>
+
+        <section class="card-panel">
+          <div class="preview-toolbar">
+            <div class="preview-meta">
+              <span id="dc-tier-badge" class="tier-badge">FREE</span>
+              <strong id="dc-title">Minimal Glass — 960 × 540 PNG</strong>
+            </div>
+            <span class="size-chip">16:9 Discord Spec</span>
+          </div>
+          <div class="canvas-stage">
+            <canvas id="dc-canvas" width="960" height="540"></canvas>
+          </div>
+          <div id="dc-actions" style="display:flex; flex-wrap:wrap; gap:10px; margin-top:16px;"></div>
+          <p id="dc-feedback" class="feedback-line" aria-live="polite"></p>
+
+          <div class="promo-strip">
+            <div>
+              <strong>Complete your creator ecosystem with 42 zero-lag OBS HTML widgets + 6 Chat CSS</strong>
+              <div style="color: var(--muted); font-size: 13.5px;">All 6 visual themes + commercial license for one 19€ payment via PayPal.</div>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Payhip (19€)</a>
+              <a href="https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">itch.io ($19)</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft Studio — <a href="./index.html">Browse All 8 Free Tools</a></span>
+      <a href="../index.html">Open OBS Widget Studio ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initDiscordBannerMaker() {
+      const THEMES = [
+        { id: 'minimal-glass', name: 'Minimal Glass', tier: 'free', bg1: '#070b14', bg2: '#13203b', primary: '#38bdf8', secondary: '#a5f3fc', text: '#f8fafc', muted: '#94a3b8', radius: 22 },
+        { id: 'cyberpunk-neon', name: 'Cyberpunk Neon', tier: 'pro', bg1: '#080415', bg2: '#23093d', primary: '#ff2a85', secondary: '#00f5d4', text: '#fdf4ff', muted: '#c4b5fd', radius: 12 },
+        { id: 'cozy-lofi', name: 'Cozy Lofi Café', tier: 'pro', bg1: '#1a1310', bg2: '#332219', primary: '#f59e0b', secondary: '#fb923c', text: '#fef3c7', muted: '#d6c2b2', radius: 26 },
+        { id: 'rpg-fantasy', name: 'Obsidian RPG', tier: 'pro', bg1: '#0c0b0e', bg2: '#241a12', primary: '#d4af37', secondary: '#f97316', text: '#faf3e0', muted: '#bba98b', radius: 8 },
+        { id: 'retro-crt', name: 'Retro CRT Arcade', tier: 'pro', bg1: '#031007', bg2: '#092814', primary: '#22c55e', secondary: '#facc15', text: '#dcfce7', muted: '#86efac', radius: 6 },
+        { id: 'tactical-esports', name: 'Tactical Esports', tier: 'pro', bg1: '#090b10', bg2: '#240f17', primary: '#ef4444', secondary: '#f8fafc', text: '#ffffff', muted: '#9ca3af', radius: 4 }
+      ];
+
+      const state = {
+        badge: 'CREATOR COMMUNITY',
+        name: 'STREAMCRAFT HQ',
+        tagline: 'Stream Alerts • Community Nights • Clips & Giveaways',
+        invite: 'discord.gg/streamcraft',
+        themeId: 'minimal-glass'
+      };
+
+      const canvas = document.getElementById('dc-canvas');
+      const ctx = canvas.getContext('2d');
+
+      function rr(c, x, y, w, h, r) {
+        c.beginPath();
+        c.moveTo(x + r, y); c.lineTo(x + w - r, y);
+        c.quadraticCurveTo(x + w, y, x + w, y + r); c.lineTo(x + w, y + h - r);
+        c.quadraticCurveTo(x + w, y + h, x + w - r, y + h); c.lineTo(x + r, y + h);
+        c.quadraticCurveTo(x, y + h, x, y + h - r); c.lineTo(x, y + r);
+        c.quadraticCurveTo(x, y, x + r, y); c.closePath();
+      }
+
+      function renderCanvas() {
+        const theme = THEMES.find((t) => t.id === state.themeId) || THEMES[0];
+        const W = 960;
+        const H = 540;
+        ctx.clearRect(0, 0, W, H);
+
+        const bg = ctx.createLinearGradient(0, 0, W, H);
+        bg.addColorStop(0, theme.bg1);
+        bg.addColorStop(1, theme.bg2);
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+
+        const g1 = ctx.createRadialGradient(W * 0.25, H * 0.3, 10, W * 0.25, H * 0.3, 420);
+        g1.addColorStop(0, theme.primary + '38');
+        g1.addColorStop(1, 'transparent');
+        ctx.fillStyle = g1;
+        ctx.fillRect(0, 0, W, H);
+
+        const g2 = ctx.createRadialGradient(W * 0.85, H * 0.78, 10, W * 0.85, H * 0.78, 360);
+        g2.addColorStop(0, theme.secondary + '28');
+        g2.addColorStop(1, 'transparent');
+        ctx.fillStyle = g2;
+        ctx.fillRect(0, 0, W, H);
+
+        rr(ctx, 28, 28, W - 56, H - 56, theme.radius);
+        ctx.fillStyle = 'rgba(8, 12, 22, 0.72)';
+        ctx.fill();
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = theme.primary;
+        ctx.stroke();
+
+        // Top tag pill
+        rr(ctx, 320, 88, 320, 42, 999);
+        ctx.fillStyle = 'rgba(255,255,255,0.06)';
+        ctx.fill();
+        ctx.lineWidth = 1.5;
+        ctx.strokeStyle = theme.secondary + '88';
+        ctx.stroke();
+
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillStyle = theme.secondary;
+        ctx.font = '800 16px "Segoe UI", system-ui, sans-serif';
+        ctx.fillText(state.badge, W / 2, 109);
+
+        // Server Name
+        ctx.fillStyle = theme.text;
+        ctx.font = '900 62px "Segoe UI", system-ui, sans-serif';
+        ctx.fillText((state.name || 'SERVER NAME').toUpperCase(), W / 2, 220, W - 140);
+
+        // Tagline
+        ctx.fillStyle = theme.muted;
+        ctx.font = '600 22px "Segoe UI", system-ui, sans-serif';
+        ctx.fillText(state.tagline || '', W / 2, 294, W - 160);
+
+        // Invite pill
+        rr(ctx, 270, 368, 420, 62, 999);
+        ctx.fillStyle = theme.primary;
+        ctx.fill();
+        ctx.fillStyle = '#050a14';
+        ctx.font = '900 24px "Consolas", monospace';
+        ctx.fillText(state.invite || 'discord.gg/stream', W / 2, 399, 380);
+
+        if (theme.tier === 'pro') {
+          ctx.save();
+          ctx.translate(W / 2, H / 2);
+          ctx.rotate(-0.22);
+          rr(ctx, -230, -32, 460, 64, 32);
+          ctx.fillStyle = 'rgba(8, 11, 18, 0.8)';
+          ctx.fill();
+          ctx.strokeStyle = 'rgba(245, 158, 11, 0.9)';
+          ctx.lineWidth = 3;
+          ctx.stroke();
+          ctx.fillStyle = '#fcd34d';
+          ctx.font = '900 22px "Segoe UI", system-ui, sans-serif';
+          ctx.fillText('PRO PREVIEW • STREAMCRAFT', 0, 0);
+          ctx.restore();
+        }
+      }
+
+      function renderControls() {
+        const theme = THEMES.find((t) => t.id === state.themeId) || THEMES[0];
+        const badge = document.getElementById('dc-tier-badge');
+        badge.textContent = theme.tier === 'free' ? 'FREE' : 'PRO';
+        badge.className = 'tier-badge ' + (theme.tier === 'pro' ? 'pro' : '');
+        document.getElementById('dc-title').textContent = theme.name + ' — 960 × 540 PNG';
+
+        const act = document.getElementById('dc-actions');
+        act.innerHTML = '';
+        if (theme.tier === 'free') {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'btn btn-primary';
+          btn.textContent = 'Download 960×540 PNG — Free';
+          btn.addEventListener('click', () => {
+            const a = document.createElement('a');
+            a.href = canvas.toDataURL('image/png');
+            a.download = 'streamcraft-discord-banner.png';
+            a.click();
+            document.getElementById('dc-feedback').textContent = 'Downloaded 960×540 Discord server banner!';
+          });
+          act.appendChild(btn);
+        } else {
+          const buy = document.createElement('a');
+          buy.href = 'https://payhip.com/b/7YU1j';
+          buy.target = '_blank';
+          buy.rel = 'noopener noreferrer';
+          buy.className = 'btn btn-pro';
+          buy.textContent = 'Unlock All 6 Themes + 42 OBS Widgets (19€)';
+          act.appendChild(buy);
+        }
+      }
+
+      function renderThemes() {
+        const host = document.getElementById('theme-picker');
+        host.innerHTML = '';
+        THEMES.forEach((th) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'theme-btn ' + (state.themeId === th.id ? 'active' : '');
+          b.innerHTML = '<div class="theme-top"><span class="swatch" style="background:linear-gradient(135deg,' + th.primary + ',' + th.secondary + ')"></span><span class="tier-tag ' + th.tier + '">' + th.tier.toUpperCase() + '</span></div><span class="theme-name">' + th.name + '</span>';
+          b.addEventListener('click', () => { state.themeId = th.id; renderThemes(); renderControls(); renderCanvas(); });
+          host.appendChild(b);
+        });
+      }
+
+      document.getElementById('dc-badge').addEventListener('change', (e) => { state.badge = e.target.value; renderCanvas(); });
+      document.getElementById('dc-name').addEventListener('input', (e) => { state.name = e.target.value; renderCanvas(); });
+      document.getElementById('dc-tagline').addEventListener('input', (e) => { state.tagline = e.target.value; renderCanvas(); });
+      document.getElementById('dc-invite').addEventListener('input', (e) => { state.invite = e.target.value; renderCanvas(); });
+
+      renderThemes();
+      renderControls();
+      renderCanvas();
+    })();
+  </script>
+</body>
+</html>

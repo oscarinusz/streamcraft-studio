@@ -1,27 +1,26 @@
-# StreamCraft Studio — Registro de Misión v3.0 (Motor Autónomo 24/7)
+# StreamCraft Studio — Registro de Misión v4.0 (GSC + Bing + IndexNow + 8 Herramientas + 100 Nichos)
 
-**Objetivo:** Maximizar las vías de captación hacia tus cobros **PayPal** (`19€` en Payhip y `$19` en itch.io) funcionando **24/7 en la nube gratis** (GitHub Pages + GitHub Actions), con **0 % de carga permanente en tu PC** y **sin tareas manuales diarias**.
+**Objetivo:** Maximizar la captación orgánica hacia tus cobros **PayPal** (`19€` Payhip y `$19` itch.io) **24/7 en la nube gratis** (GitHub Pages + GitHub Actions), con **0 % de CPU/RAM en tu ordenador** y **0 € de coste**.
 
 ---
 
-## Cambio Estratégico Día 2 (Red Multi-Nicho + Herramientas + Motor Cloud 24/7)
-En lugar de esperar tráfico con una sola página y subir archivos manualmente cada día, el sistema ahora opera como una **red multi-herramienta y multi-nicho automatizada**:
-
-1. **4 Herramientas Web Gratuitas de Alto Tráfico** (todas embudan al Pack Pro de Payhip/itch.io):
+## Inventario Desplegado en v4.0
+1. **Verificación Oficial de Buscadores + IndexNow Automático:**
+   - Meta tags exactos de **Google Search Console** (`p1nbQY4tmOKH95duHFPoKkrcL0loKmZ7M0CLS5Pd4CA`) y **Bing Webmaster Tools** (`D15DAE4F76613528EA2281BFBFBD9F89`) integrados en `docs/index.html`.
+   - Clave oficial **IndexNow** (`docs/sc8f4a29b7e14c6d92a5e3f018b4c7d2.txt`) + ping automático a `api.indexnow.org` en cada ejecución de `scripts/autonomous-publisher.mjs`.
+2. **8 Herramientas Interactivas Gratuitas en Navegador (`docs/tools/`):**
    - Estudio Live de **42 widgets OBS** (6 temas × 7 widgets + 6 CSS StreamElements).
-   - **Generador de Paneles Twitch/Kick (`640×200` PNG + ZIP de 6 paneles)** en `tools/twitch-panel-generator.html`.
-   - **Sintetizador de Sonidos de Alerta OBS (`.WAV` reales sin copyright)** en `tools/obs-alert-sound-generator.html`.
-   - **Suite de 4 Calculadoras para Streamers** (Bitrate OBS, Twitch vs Kick vs YouTube, Subathon y Tarifas Sponsor) en `tools/stream-calculators.html`.
-2. **Motor Programático Multi-Nicho (40 páginas activas + 24 en cola automática):**
-   - 40 guías OBS con tabla técnica, JSON-LD (`SoftwareApplication` + `FAQPage`) y enlace directo al Estudio en `docs/niches/`.
-   - 24 nichos adicionales en `data/expansion-queue.json` que se publican automáticamente (**2 nuevos al día**) sin intervención humana.
-3. **Expansión Internacional (EN + ES + PT) + Descubrimiento IA:**
-   - Hubs nativos en español (`docs/es/overlays-obs-gratis.html`) y portugués (`docs/pt/overlays-obs-gratis.html`).
-   - `docs/sitemap.xml`, `docs/feed.xml` (RSS) y `docs/llms.txt` (para indexación en buscadores IA como ChatGPT Search y Perplexity).
-4. **Motor Cloud 24/7 en GitHub Actions (`.github/workflows/autonomous-engine.yml`):**
-   - Se ejecuta cada 6 horas en servidores de GitHub (0 € y 0 % CPU local), publica nuevas páginas de nicho, regenera `sitemap.xml`/`feed.xml`/`llms.txt`, verifica endpoints y actualiza `docs/status.json`.
-
----
-
-## Único paso opcional recomendado (1 minuto, una sola vez)
-- Dar de alta `https://oscarinusz.github.io/streamcraft-studio/sitemap.xml` en **Google Search Console** y **Bing Webmaster Tools** para acelerar el rastreo de las 30+ URLs sin esperar semanas al descubrimiento pasivo.
+   - Generador de Paneles Twitch/Kick (`640×200` PNG + ZIP de 6 paneles).
+   - Sintetizador de Sonidos de Alerta OBS (`.WAV` reales 44.1 kHz).
+   - 4 Calculadoras para Streamers (Bitrate OBS, Twitch vs Kick vs YouTube, Subathon y Sponsor Rates).
+   - **Nuevo:** Creador de Horarios Semanales (`1920×1080` y `1080×1080` PNG).
+   - **Nuevo:** Creador de Iconos Elgato Stream Deck (`144×144` PNG + ZIP de 10 iconos).
+   - **Nuevo:** Generador de Banner Offline (`1920×1080`) y Marcos Miniatura YouTube (`1280×720`).
+   - **Nuevo:** Creador de Banners para Servidor Discord (`960×540` PNG).
+3. **100 Nichos Programáticos (64 activos hoy + 36 en cola automática):**
+   - **64 páginas de nicho activas** en `docs/niches/` con JSON-LD (`SoftwareApplication` + `FAQPage`), especificaciones técnicas OBS y enlaces directos al checkout.
+   - **36 nichos adicionales** en `data/expansion-queue.json` que se publican automáticamente (**2 al día**) mediante GitHub Actions.
+4. **5 Idiomas (EN + ES + PT + FR + DE):**
+   - Hubs nativos en español (`/es/`), portugués (`/pt/`), francés (`/fr/`) y alemán (`/de/`).
+5. **Motor Autónomo 24/7 (`.github/workflows/autonomous-engine.yml`):**
+   - Cada 6 horas en servidores de GitHub: gotea nuevos nichos, regenera `sitemap.xml` / `feed.xml` / `llms.txt`, envía ping a IndexNow y actualiza `docs/status.json`.

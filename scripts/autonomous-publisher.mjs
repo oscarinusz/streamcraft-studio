@@ -25,11 +25,54 @@ async function checkEndpoint(url) {
       method: 'GET',
       redirect: 'follow',
       signal: controller.signal,
-      headers: { 'User-Agent': 'StreamCraft-Autonomous-Monitor/3.0' },
+      headers: { 'User-Agent': 'StreamCraft-Autonomous-Monitor/4.0' },
     });
     return { url, status: res.status, reachable: res.status >= 200 && res.status < 500 };
   } catch (err) {
     return { url, status: 0, reachable: false, note: err?.name || 'NetworkError' };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function pingIndexNow(niches) {
+  const base = STUDIO_CONFIG.links.liveSiteUrl;
+  const key = STUDIO_CONFIG.indexNowKey;
+  const urlList = [
+    base,
+    `${base}tools/index.html`,
+    `${base}tools/twitch-panel-generator.html`,
+    `${base}tools/obs-alert-sound-generator.html`,
+    `${base}tools/stream-calculators.html`,
+    `${base}tools/stream-schedule-maker.html`,
+    `${base}tools/stream-deck-icon-maker.html`,
+    `${base}tools/youtube-thumbnail-frame-maker.html`,
+    `${base}tools/discord-server-banner-maker.html`,
+    `${base}es/overlays-obs-gratis.html`,
+    `${base}pt/overlays-obs-gratis.html`,
+    `${base}fr/overlays-obs-gratuits.html`,
+    `${base}de/kostenlose-obs-overlays.html`,
+    `${base}niches/index.html`,
+    ...niches.slice(-36).map((n) => `${base}niches/${n.slug}.html`),
+  ].slice(0, 50);
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 9000);
+  try {
+    const res = await fetch('https://api.indexnow.org/indexnow', {
+      method: 'POST',
+      signal: controller.signal,
+      headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      body: JSON.stringify({
+        host: 'oscarinusz.github.io',
+        key,
+        keyLocation: `${base}${key}.txt`,
+        urlList,
+      }),
+    });
+    return { status: res.status, submittedCount: urlList.length };
+  } catch (err) {
+    return { status: 0, submittedCount: urlList.length, note: err?.name || 'NetworkError' };
   } finally {
     clearTimeout(timer);
   }
@@ -90,6 +133,8 @@ async function main() {
         checkEndpoint(STUDIO_CONFIG.links.itchPro),
       ]);
 
+  const indexNow = dryRun ? { skipped: true } : await pingIndexNow(niches);
+
   const statusPayload = {
     brand: STUDIO_CONFIG.brandName,
     version: STUDIO_CONFIG.version,
@@ -97,7 +142,8 @@ async function main() {
     lastPublishDate: engineState.lastPublishDate,
     publishedNichesCount: niches.length,
     queuedNichesRemaining: queue.length,
-    totalStaticPages: niches.length + 12,
+    totalStaticPages: niches.length + 18,
+    indexNow,
     endpoints,
   };
 

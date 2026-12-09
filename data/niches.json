@@ -1238,5 +1238,749 @@
         "a": "Yes, standard HTML/CSS/JS works across Windows, macOS, and Linux OBS."
       }
     ]
+  },
+  {
+    "slug": "spanish-twitch-overlays-obs",
+    "title": "Overlays Gratis para Twitch en Español (OBS Studio Sin Lag)",
+    "h1": "Overlays Gratis para Twitch y Kick en Español (100% Locales)",
+    "metaDescription": "Personaliza en vivo pantallas Starting Soon, barras de seguidores, marcos de cámara y temporizadores Subathon en HTML para OBS sin suscripciones.",
+    "category": "Platform",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1920 × 1080"
+    },
+    "presetQuery": "?widget=scene-screen&theme=minimal-glass#studio",
+    "tips": [
+      "Cambia el estudio a español arriba a la derecha (botón ES / EN) para editar textos y descargar al instante.",
+      "Carga el archivo .html en OBS como Fuente Navegador -> Archivo local para tener cero lag.",
+      "Desbloquea los 6 temas completos y 42 archivos en Payhip (19€ pago único)."
+    ],
+    "faqs": [
+      {
+        "q": "¿Los textos del widget se pueden poner en español?",
+        "a": "Sí, edita título, subtítulo, meta y placas directamente en español desde el estudio web."
+      },
+      {
+        "q": "¿Sirve para Twitch, Kick y YouTube?",
+        "a": "Sí, funciona en cualquier plataforma compatible con OBS."
+      }
+    ]
+  },
+  {
+    "slug": "latam-kick-widgets-obs",
+    "title": "Widgets OBS para Kick LATAM y España (Barra de Metas y Chat)",
+    "h1": "Widgets OBS Gratis para Streamers de Kick en Español",
+    "metaDescription": "Configura barras de metas, marcos de cámara y paneles gratis para Kick sin depender de servidores externos.",
+    "category": "Platform",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "retro-crt",
+    "obsSpec": {
+      "resolution": "1920 × 1080 (720p60 si subida limitada)",
+      "fps": "60 FPS",
+      "bitrate": "4500–7500 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=retro-crt#studio",
+    "tips": [
+      "Si tu conexión de subida es menor a 10 Mbps, usa nuestra calculadora OBS para ajustar 720p60 sin pérdida de paquetes.",
+      "El tema Retro CRT combina perfecto con la estética verde de Kick.",
+      "Crea tus paneles de About Me y Horario gratis en el generador PNG."
+    ],
+    "faqs": [
+      {
+        "q": "¿Necesito cuenta de terceros?",
+        "a": "No, todo funciona en local dentro de OBS."
+      },
+      {
+        "q": "¿Acepta PayPal?",
+        "a": "Sí, Payhip e itch.io procesan pagos seguros con PayPal y tarjeta."
+      }
+    ]
+  },
+  {
+    "slug": "brazil-obs-overlay-gratis",
+    "title": "Overlay OBS Grátis Brasil — Widgets HTML Leves para Twitch e Kick",
+    "h1": "Overlay OBS Grátis para Streamers do Brasil (Zero Lag)",
+    "metaDescription": "Baixe overlays HTML leves para OBS Studio sem pagar mensalidade: barra de metas, moldura de webcam e timer de subathon.",
+    "category": "Platform",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=minimal-glass#studio",
+    "tips": [
+      "Widgets locais em HTML não consomem internet extra nem travam o jogo.",
+      "Personalize todos os textos em português direto no estúdio antes de baixar.",
+      "Acesse também o hub em português em /pt/overlays-obs-gratis.html."
+    ],
+    "faqs": [
+      {
+        "q": "Funciona no Streamlabs e OBS Studio?",
+        "a": "Sim, basta adicionar como Fonte de Navegador (Arquivo Local)."
+      },
+      {
+        "q": "Tem opção gratuita?",
+        "a": "Sim, o tema Minimal Glass é totalmente gratuito."
+      }
+    ]
+  },
+  {
+    "slug": "minimalist-mac-obs-widgets",
+    "title": "Lightweight OBS Widgets for macOS & Apple Silicon (M1/M2/M3)",
+    "h1": "Ultra-Light OBS HTML Widgets for macOS & Apple Silicon",
+    "metaDescription": "Skip heavy After Effects WebM loops that heat up MacBooks — run ultra-light local HTML/CSS OBS widgets on Apple Silicon.",
+    "category": "Platform",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "30 or 60 FPS",
+      "bitrate": "5000–6000 kbps (Apple VT Hardware)",
+      "sourceSize": "1920 × 1080"
+    },
+    "presetQuery": "?widget=scene-screen&theme=minimal-glass#studio",
+    "tips": [
+      "Use Apple VT H264 Hardware Encoder in macOS OBS alongside local HTML widgets to keep MacBook fans silent.",
+      "Clean CSS transforms avoid heavy video decoding overhead on M1/M2/M3 laptops.",
+      "Minimal Glass matches macOS frosted aesthetics out of the box."
+    ],
+    "faqs": [
+      {
+        "q": "Tested for macOS OBS Browser Source?",
+        "a": "Yes, uses standard WebKit/Chromium CSS & Canvas features."
+      },
+      {
+        "q": "No Windows-only .exe installers?",
+        "a": "None! Pure .html files work everywhere."
+      }
+    ]
+  },
+  {
+    "slug": "world-of-warcraft-classic-obs",
+    "title": "WoW Classic Hardcore Obsidian RPG OBS Overlay & Death Counter",
+    "h1": "WoW Classic Hardcore OBS Overlay & Level Goal Bar",
+    "metaDescription": "Antique gold Obsidian RPG overlay, level 60 progress bar, and clean chat box for WoW Classic Hardcore.",
+    "category": "Gaming",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=rpg-fantasy#studio",
+    "tips": [
+      "Track Level 1–60 Hardcore journey right at the top of your screen with the Goal Bar.",
+      "Use Obsidian RPG Chat CSS to hide trade-chat clutter or whispers.",
+      "Enable 2s keyframe interval on NVENC for clean spell particles."
+    ],
+    "faqs": [
+      {
+        "q": "Compatible with ElvUI?",
+        "a": "Yes, OBS Browser Source overlays sit cleanly above game capture."
+      },
+      {
+        "q": "Easy goal updates?",
+        "a": "Update ?current= anytime."
+      }
+    ]
+  },
+  {
+    "slug": "hearthstone-tactical-obs-overlay",
+    "title": "Hearthstone & Card Game OBS Overlay + Deck Tracker Layout",
+    "h1": "Hearthstone & Card Game OBS Overlay Suite",
+    "metaDescription": "Frame your webcam and social rotator cleanly beside Hearthstone Deck Tracker with zero board obstruction.",
+    "category": "Gaming",
+    "recommendedWidget": "social-rotator",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "4500–6000 kbps",
+      "sourceSize": "520 × 110"
+    },
+    "presetQuery": "?widget=social-rotator&theme=rpg-fantasy#studio",
+    "tips": [
+      "Keep left and right margins tidy so card history and deck trackers stay clear.",
+      "Use the Live Ticker to share deck codes automatically.",
+      "Obsidian RPG fits fantasy card games effortlessly."
+    ],
+    "faqs": [
+      {
+        "q": "Works with MTG Arena and Marvel Snap too?",
+        "a": "Yes, works on any card game."
+      },
+      {
+        "q": "Free starter available?",
+        "a": "Yes!"
+      }
+    ]
+  },
+  {
+    "slug": "rocket-league-esports-obs-hud",
+    "title": "Rocket League Esports OBS Webcam Frame & Rank Goal Bar",
+    "h1": "Rocket League Fast-Motion Esports OBS Overlay",
+    "metaDescription": "High-speed 60fps Tactical Esports OBS overlays that leave boost meter and scoreboard visible in Rocket League.",
+    "category": "Gaming",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "tactical-esports",
+    "obsSpec": {
+      "resolution": "1920 × 1080 (936p60)",
+      "fps": "60 FPS",
+      "bitrate": "6000–7500 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=tactical-esports#studio",
+    "tips": [
+      "Keep bottom-right clear for boost gauge and top-center clear for match clock.",
+      "Use 6000–7500 kbps NVENC for smooth aerial camera sweeps.",
+      "Show controller/camera settings in the Broadcast Live Ticker."
+    ],
+    "faqs": [
+      {
+        "q": "Any input lag?",
+        "a": "Zero — local HTML does not hook into DirectX."
+      },
+      {
+        "q": "Free option?",
+        "a": "Yes, Minimal Glass is free."
+      }
+    ]
+  },
+  {
+    "slug": "dead-by-daylight-horror-obs",
+    "title": "Dead by Daylight (DBD) Dark Minimal & Tactical OBS Overlay",
+    "h1": "Dead by Daylight Dark OBS Webcam Frame & Perk Space",
+    "metaDescription": "Leave DBD perk icons and generator count 100% clear with compact Minimal Glass or Tactical Esports OBS frames.",
+    "category": "Gaming",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "tactical-esports",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=tactical-esports#studio",
+    "tips": [
+      "Avoid bottom-right (perks) and bottom-left (items/survivor HUD); mount cam mid-left.",
+      "Show current Prestige or Win Streak in the Goal Bar.",
+      "Higher bitrate reduces compression artifacts on foggy DBD maps."
+    ],
+    "faqs": [
+      {
+        "q": "Can I cover survivor names easily?",
+        "a": "Pair with our Social Rotator pill sized cleanly over lobby names."
+      },
+      {
+        "q": "Works offline?",
+        "a": "Yes."
+      }
+    ]
+  },
+  {
+    "slug": "path-of-exile-rpg-obs-overlay",
+    "title": "Path of Exile 2 (PoE2) Obsidian RPG OBS Overlay & Build Ticker",
+    "h1": "Path of Exile & ARPG Obsidian OBS Overlay Suite",
+    "metaDescription": "Dark antique gold Obsidian RPG overlays designed for PoE2 league launches, subathon grinds, and build-guide tickers.",
+    "category": "Gaming",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000–7800 kbps",
+      "sourceSize": "1920 × 76"
+    },
+    "presetQuery": "?widget=live-ticker&theme=rpg-fantasy#studio",
+    "tips": [
+      "Put your PoB link and loot filter name inside the Broadcast Live Ticker so viewers stop asking every 2 minutes.",
+      "High monster density needs 6000+ kbps bitrate on Twitch.",
+      "Run the Subathon Timer for 24-hour league launch marathons."
+    ],
+    "faqs": [
+      {
+        "q": "Will overlays survive 12h league launch streams?",
+        "a": "Yes, zero memory leaks and zero external server crashes."
+      },
+      {
+        "q": "Includes Chat CSS?",
+        "a": "Included in the Pro Suite."
+      }
+    ]
+  },
+  {
+    "slug": "asmr-cozy-lofi-obs-overlay",
+    "title": "ASMR & Sleep Cozy Lofi OBS Overlay (Soft Low-Glare Theme)",
+    "h1": "ASMR & Late-Night Cozy Lofi OBS Overlay",
+    "metaDescription": "Low-glare warm espresso Cozy Lofi overlays and gentle bokeh screens crafted for relaxing ASMR streams.",
+    "category": "Aesthetic",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "cozy-lofi",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "30 or 60 FPS",
+      "bitrate": "4500 kbps + 320k Audio",
+      "sourceSize": "1920 × 1080"
+    },
+    "presetQuery": "?widget=scene-screen&theme=cozy-lofi#studio",
+    "tips": [
+      "Use 320 kbps stereo audio in OBS for crystal-clear ASMR triggers.",
+      "Warm dark Cozy Lofi colors avoid blinding late-night phone viewers.",
+      "Turn off flashy alerts or generate ultra-soft Cozy Bell sounds."
+    ],
+    "faqs": [
+      {
+        "q": "Are animations subtle and calm?",
+        "a": "Yes, Cozy Lofi uses gentle floating bokeh circles."
+      },
+      {
+        "q": "No loud popup sound?",
+        "a": "HTML widgets themselves produce zero unwanted audio."
+      }
+    ]
+  },
+  {
+    "slug": "fighting-game-fgc-obs-overlay",
+    "title": "Fighting Games (Street Fighter 6 / Tekken 8) Arcade OBS Frame",
+    "h1": "FGC & Arcade Fighting Game OBS Overlay Setup",
+    "metaDescription": "Retro CRT Arcade & Tactical Esports overlays that keep life bars, super meters, and input displays completely visible.",
+    "category": "Gaming",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "retro-crt",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=retro-crt#studio",
+    "tips": [
+      "Keep top and bottom 15% clean for health bars and super gauges; place compact cam mid-edge.",
+      "Always stream fighting games at 60 FPS so 1-frame links and parries stay fluid.",
+      "Display main character + rank + leverless setup in the Broadcast Ticker."
+    ],
+    "faqs": [
+      {
+        "q": "Works for local tournament brackets?",
+        "a": "Yes, Pro Commercial License covers local FGC tournament broadcasts!"
+      },
+      {
+        "q": "Zero lag?",
+        "a": "100% local HTML."
+      }
+    ]
+  },
+  {
+    "slug": "3d-blender-modeling-obs-overlay",
+    "title": "3D Modeling & Blender Live Stream Minimal Glass OBS Setup",
+    "h1": "Blender & 3D Artist Minimal Glass OBS Overlay",
+    "metaDescription": "Crisp Minimal Glass webcam frame, Pomodoro sprint clock, and portfolio social rotator built for Blender & Maya creators.",
+    "category": "Creator",
+    "recommendedWidget": "social-rotator",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "520 × 110"
+    },
+    "presetQuery": "?widget=social-rotator&theme=minimal-glass#studio",
+    "tips": [
+      "Keep Blender's outliner and properties panels clear by docking socials bottom-left.",
+      "Cycle ArtStation, YouTube, and Discord handles automatically.",
+      "Use lightweight HTML overlays so GPU VRAM stays free for Cycles/Eevee renders!"
+    ],
+    "faqs": [
+      {
+        "q": "Does this eat GPU VRAM needed for Blender?",
+        "a": "Almost zero VRAM compared to looping video overlays."
+      },
+      {
+        "q": "Free starter?",
+        "a": "Minimal Glass is 100% free."
+      }
+    ]
+  },
+  {
+    "slug": "call-of-duty-warzone-obs-hud",
+    "title": "Call of Duty Warzone Tactical Esports OBS Overlay & Kill Goal",
+    "h1": "Warzone Tactical Esports OBS Webcam Frame & HUD",
+    "metaDescription": "Crimson Tactical Esports webcam frame, nuke/win streak goal bar, and zero-drop 936p60 OBS bitrate settings.",
+    "category": "Gaming",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "tactical-esports",
+    "obsSpec": {
+      "resolution": "1920 × 1080 (936p60)",
+      "fps": "60 FPS",
+      "bitrate": "6000–7500 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=tactical-esports#studio",
+    "tips": [
+      "Avoid top-left (tac-map) and bottom-right (ammo/plates); place camera bottom-left above squad plates.",
+      "Put current loadout / sensitivity / PR in the Broadcast Live Ticker.",
+      "Stream at 936p60 or 720p60 if foliage causes encoder pixelation."
+    ],
+    "faqs": [
+      {
+        "q": "Safe with Ricochet anti-cheat?",
+        "a": "Yes, Browser Sources stay inside OBS and never touch game files."
+      },
+      {
+        "q": "Instant setup?",
+        "a": "Ready in 30 seconds."
+      }
+    ]
+  },
+  {
+    "slug": "cyberpunk-sci-fi-stream-pack",
+    "title": "Cyberpunk 2077 & Sci-Fi Neon OBS Overlay Suite (42 Files)",
+    "h1": "Cyberpunk Neon Sci-Fi OBS Overlay & Chat CSS Pack",
+    "metaDescription": "Electric magenta & cyan perspective-grid Starting Soon screen, neon Subathon clock, and glowing webcam frames for sci-fi games.",
+    "category": "Aesthetic",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1920 × 1080"
+    },
+    "presetQuery": "?widget=scene-screen&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Preview every Cyberpunk Neon widget live in the browser Studio before unlocking Pro.",
+      "Generate a matching Cyberpunk Glitch .WAV alert sound in our free Synth tool.",
+      "Match Twitch panels and StreamElements chat CSS across your whole channel."
+    ],
+    "faqs": [
+      {
+        "q": "How many Cyberpunk widgets are in Pro?",
+        "a": "All 7 widgets + Cyberpunk Chat CSS (plus 5 other complete themes)."
+      },
+      {
+        "q": "One-time price?",
+        "a": "Yes, 19€ via Payhip or $19 on itch.io."
+      }
+    ]
+  },
+  {
+    "slug": "sea-of-thieves-rpg-obs-overlay",
+    "title": "Sea of Thieves & Adventure RPG OBS Overlay & Gold Goal Bar",
+    "h1": "Adventure & Pirate RPG Obsidian OBS Overlay",
+    "metaDescription": "Antique gold Obsidian RPG webcam frames, gold/commendation goal bars, and ember Starting Soon screens.",
+    "category": "Gaming",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=rpg-fantasy#studio",
+    "tips": [
+      "Use the Goal Bar to track Hourglass streaks or Gold Hoarder targets.",
+      "Keep bottom-left clear when checking health/food/ammo.",
+      "Obsidian gold accents pair naturally with treasure-themed streams."
+    ],
+    "faqs": [
+      {
+        "q": "Works with Xbox PC / Steam captures?",
+        "a": "Yes."
+      },
+      {
+        "q": "Can I use it for YouTube VODs?",
+        "a": "Yes, works in local OBS recordings."
+      }
+    ]
+  },
+  {
+    "slug": "language-learning-study-obs",
+    "title": "Language Learning & Study Stream OBS Pomodoro & Goal Bar",
+    "h1": "Language Study Stream OBS Pomodoro Timer & Word Goal Bar",
+    "metaDescription": "Show Anki card goals, study sprint timers, and cozy minimal frames for language-learning Twitch & YouTube streams.",
+    "category": "Study & Focus",
+    "recommendedWidget": "subathon-timer",
+    "recommendedTheme": "cozy-lofi",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "30 FPS",
+      "bitrate": "4000 kbps",
+      "sourceSize": "640 × 180"
+    },
+    "presetQuery": "?widget=subathon-timer&theme=cozy-lofi#studio",
+    "tips": [
+      "Display your target language and current streak in the Broadcast Live Ticker.",
+      "Use Goal Bar to track daily Anki reviews (?label=Anki%20Cards&current=120&target=200).",
+      "Switch the Timer widget to Pomodoro for 50/10 study sprints."
+    ],
+    "faqs": [
+      {
+        "q": "Free timer included?",
+        "a": "Yes, Minimal Glass Pomodoro timer is 100% free."
+      },
+      {
+        "q": "Lightweight on laptops?",
+        "a": "Yes, designed to stay silent on MacBooks and ultrabooks."
+      }
+    ]
+  },
+  {
+    "slug": "terraria-retro-crt-obs-overlay",
+    "title": "Terraria Calamity & Modded OBS Overlay (Retro CRT / RPG)",
+    "h1": "Terraria & Modded Sandbox OBS Overlay Setup",
+    "metaDescription": "Keep Terraria's hotbar and boss health visible with clean Retro CRT or Obsidian RPG OBS widgets.",
+    "category": "Gaming",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "retro-crt",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=retro-crt#studio",
+    "tips": [
+      "Track boss progression or Calamity deaths right on screen with the Goal Bar.",
+      "Keep top-left clear for inventory/hotbar and top-right clear for HP hearts.",
+      "Use the Broadcast Ticker to share your current tModLoader modpack list."
+    ],
+    "faqs": [
+      {
+        "q": "Works with tModLoader?",
+        "a": "Yes, compatible with any OBS game/window capture."
+      },
+      {
+        "q": "Zero lag during bullet-hell bosses?",
+        "a": "Yes, minimal CPU/GPU impact."
+      }
+    ]
+  },
+  {
+    "slug": "educational-tutor-obs-overlay",
+    "title": "Online Teaching & Whiteboard OBS Overlay + Lower Third Ticker",
+    "h1": "Educator, Coding Bootcamp & Tutor OBS Overlay Suite",
+    "metaDescription": "Look like a broadcast studio during live classes and webinars with Minimal Glass lower-third tickers, countdowns, and webcam frames.",
+    "category": "Study & Focus",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "30 FPS",
+      "bitrate": "4500 kbps",
+      "sourceSize": "1920 × 76"
+    },
+    "presetQuery": "?widget=live-ticker&theme=minimal-glass#studio",
+    "tips": [
+      "Use OBS Virtual Camera to send your StreamCraft-framed webcam + ticker straight into Zoom, Google Meet, or Teams!",
+      "Show class agenda or downloadable slides link in the bottom Broadcast Ticker.",
+      "Use the Starting Soon timer before webinars start."
+    ],
+    "faqs": [
+      {
+        "q": "Does this work over Zoom and Google Meet via OBS Virtual Camera?",
+        "a": "Yes! Anything inside your OBS scene outputs directly through OBS Virtual Camera."
+      },
+      {
+        "q": "Commercial license for paid courses?",
+        "a": "Yes, Pro Suite covers commercial courses and webinars."
+      }
+    ]
+  },
+  {
+    "slug": "charity-marathon-obs-goal-bar",
+    "title": "Charity Stream OBS Donation Goal Bar & Subathon Timer (Zero Fees)",
+    "h1": "Charity Stream OBS Goal Bar, Milestone Ticker & Marathon Clock",
+    "metaDescription": "Highlight charity fundraising progress, sponsor shoutouts, and marathon timers inside OBS with zero monthly platform cut.",
+    "category": "Creator",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=minimal-glass#studio",
+    "tips": [
+      "Run Goal Bar with ?unit=€ or ?unit=$ and let the celebration pulse trigger when hitting your charity target.",
+      "Show donor shoutouts or charity link in the bottom Broadcast Live Ticker.",
+      "Keep Minimal Glass 100% free so every cent stays with your charity!"
+    ],
+    "faqs": [
+      {
+        "q": "Does StreamCraft take any cut of charity donations?",
+        "a": "Never! Minimal Glass is free and local."
+      },
+      {
+        "q": "Can I update totals live?",
+        "a": "Yes, update ?current= anytime."
+      }
+    ]
+  },
+  {
+    "slug": "splatoon-retro-arcade-obs",
+    "title": "Nintendo Switch Capture Card OBS Overlay (Retro CRT / Neon)",
+    "h1": "Nintendo Switch & Console Capture Card OBS Overlay",
+    "metaDescription": "Clean OBS overlays tuned for Elgato / AverMedia Switch & console captures at 1080p60.",
+    "category": "Gaming",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1920 × 1080"
+    },
+    "presetQuery": "?widget=scene-screen&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Add your Video Capture Device (Elgato/AverMedia) below the Webcam Frame and Goal Bar layers.",
+      "Use Be Right Back scenes safely whenever switching cartridges or checking Switch home menus.",
+      "Set Audio Monitoring to Monitor and Output if capturing console audio over HDMI."
+    ],
+    "faqs": [
+      {
+        "q": "Works with Elgato HD60 X and generic USB capture cards?",
+        "a": "Yes, overlays layer above any Video Capture Device in OBS."
+      },
+      {
+        "q": "Easy to customize?",
+        "a": "100% customizable in browser."
+      }
+    ]
+  },
+  {
+    "slug": "vr-vrchat-cyberpunk-obs-overlay",
+    "title": "VRChat & Beat Saber Cyberpunk Neon OBS Overlay",
+    "h1": "VRChat & Beat Saber Cyberpunk Neon OBS Overlay",
+    "metaDescription": "Frame mixed-reality VR feeds and Beat Saber runs with glowing Cyberpunk Neon webcam borders, chat boxes, and song tickers.",
+    "category": "Aesthetic",
+    "recommendedWidget": "chat-box-theme",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000–7500 kbps",
+      "sourceSize": "480 × 620"
+    },
+    "presetQuery": "?widget=chat-box-theme&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Avoid heavy GPU video overlays while running SteamVR/Beat Saber — local HTML keeps frame timing smooth.",
+      "Keep chat bubbles slim along the right edge so sabers and blocks remain centered.",
+      "Use Cyberpunk Neon Starting Soon while calibrating headset and full-body trackers."
+    ],
+    "faqs": [
+      {
+        "q": "Does this hurt SteamVR frame times?",
+        "a": "Local CSS/HTML widgets use minimal GPU resources."
+      },
+      {
+        "q": "Includes StreamElements Chat CSS?",
+        "a": "Yes, in the Pro Suite."
+      }
+    ]
+  },
+  {
+    "slug": "counter-strike-esports-tournament",
+    "title": "Amateur Esports Tournament & Cast OBS Broadcast Package",
+    "h1": "Esports Tournament & Community Cast OBS Broadcast Pack",
+    "metaDescription": "Run community tournaments on Twitch/YouTube with Tactical Esports Starting Soon countdowns, match tickers, and caster webcam frames.",
+    "category": "Creator",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "tactical-esports",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000–8000 kbps",
+      "sourceSize": "1920 × 76"
+    },
+    "presetQuery": "?widget=live-ticker&theme=tactical-esports#studio",
+    "tips": [
+      "Show upcoming bracket matches, prize pool, and tournament sponsors continuously in the Broadcast Ticker.",
+      "Use dual Webcam Frames for your caster desk with ?channel=Caster1 and ?channel=Caster2.",
+      "Pro Commercial License covers esports orgs and tournament organizers!"
+    ],
+    "faqs": [
+      {
+        "q": "Does Pro cover commercial tournament broadcasts?",
+        "a": "Yes, Commercial License is included."
+      },
+      {
+        "q": "No cloud crash risk mid-finals?",
+        "a": "Zero — runs locally inside OBS."
+      }
+    ]
+  },
+  {
+    "slug": "genshin-wuthering-anime-obs",
+    "title": "Action RPG Gacha Stream OBS Overlay (Cyberpunk / Obsidian RPG)",
+    "h1": "Action RPG & Gacha Stream OBS Pull Goal Bar & Overlay",
+    "metaDescription": "Track pull counts and pity goals cleanly with transparent OBS Goal Bars, Starting Soon timers, and sleek theme frames.",
+    "category": "Gaming",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Set Goal Bar to track pulls or pity count (?label=Banner%20Pity&current=68&target=90&unit=Pulls).",
+      "Keep bottom-left UID slightly covered or clear as preferred using our Social Rotator pill.",
+      "Pair with bright Cyberpunk Neon or Obsidian RPG depending on game aesthetic."
+    ],
+    "faqs": [
+      {
+        "q": "Can Goal Bar display Pulls or Wishes?",
+        "a": "Yes, customize the unit field to anything."
+      },
+      {
+        "q": "Free starter theme?",
+        "a": "Minimal Glass is free."
+      }
+    ]
+  },
+  {
+    "slug": "minimal-kick-youtube-multistream",
+    "title": "Multistreaming OBS Overlay (Twitch + YouTube + Kick) Zero Clutter",
+    "h1": "Multistream OBS Overlay & Unified Social Rotator",
+    "metaDescription": "Stream to Twitch, YouTube, and Kick at once without branding lock-in using clean Minimal Glass overlays and multi-platform social pills.",
+    "category": "Platform",
+    "recommendedWidget": "social-rotator",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps (Aitum / Multi-RTMP)",
+      "sourceSize": "520 × 110"
+    },
+    "presetQuery": "?widget=social-rotator&theme=minimal-glass#studio",
+    "tips": [
+      "Use our Social Handle Rotator to show your Twitch, YouTube, Kick/X, and Discord links cleanly in one compact slot.",
+      "Keep overlays neutral (Minimal Glass) so no single platform's logo feels out of place.",
+      "Combine with Aitum Multistream OBS plugin while widgets stay 100% plugin-free."
+    ],
+    "faqs": [
+      {
+        "q": "Works with OBS Multi-RTMP / Aitum Multistream?",
+        "a": "Yes, local HTML overlays render once in OBS and go out to every platform."
+      },
+      {
+        "q": "All 6 social icons included?",
+        "a": "Twitch, YouTube, X, Discord, TikTok & Instagram are built in."
+      }
+    ]
   }
 ]

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Weekly Stream Schedule Maker (1920×1080 &amp; 1080×1080 PNG) | StreamCraft Studio</title>
+  <meta name="description" content="Create a sleek weekly Twitch, Kick, or YouTube stream schedule graphic in seconds. Export crisp 1920x1080 landscape or 1080x1080 square PNGs free." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/tools/stream-schedule-maker.html" />
+  <meta property="og:title" content="Free Weekly Stream Schedule Card Generator — StreamCraft Studio" />
+  <meta property="og:description" content="Customize Monday–Sunday stream times, timezone, and themes, then export crisp PNG schedule graphics." />
+  <meta property="og:image" content="https://oscarinusz.github.io/streamcraft-studio/assets/og-banner.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "StreamCraft Weekly Stream Schedule Maker",
+    "url": "https://oscarinusz.github.io/streamcraft-studio/tools/stream-schedule-maker.html",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Any Browser",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .tool-wrap { padding: 42px 0 64px; }
+    .tool-grid { display: grid; grid-template-columns: 420px 1fr; gap: 22px; align-items: start; }
+    .day-row {
+      display: grid;
+      grid-template-columns: 24px 52px 92px 1fr;
+      gap: 8px;
+      align-items: center;
+      padding: 6px 8px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+    }
+    .day-row span { font-size: 12.5px; font-weight: 800; color: var(--accent); }
+    .day-row input[type="text"] {
+      width: 100%; padding: 6px 8px; border-radius: 7px; border: 1px solid var(--border);
+      background: rgba(5, 8, 16, 0.78); color: var(--text); font-size: 12.5px;
+    }
+    .canvas-stage {
+      padding: 20px; border-radius: 14px; background: #05070d; border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+    }
+    #sched-canvas { max-width: 100%; max-height: 460px; width: auto; height: auto; border-radius: 10px; box-shadow: 0 20px 50px rgba(0,0,0,0.65); }
+    .promo-strip {
+      margin-top: 22px; padding: 18px 22px; border-radius: 14px;
+      background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.32);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    @media (max-width: 980px) { .tool-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">StreamCraft <small>Tools</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html#studio">Widget Studio</a>
+        <a href="./index.html">8 Free Tools</a>
+        <a href="../niches/index.html">Niche Setups</a>
+        <a href="../index.html#pricing">Pricing</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get Pro — 19€</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="tool-wrap">
+    <div class="container">
+      <div class="section-head">
+        <div class="hero-pill">Free Browser Tool • 1920×1080 &amp; 1080×1080 PNG Export</div>
+        <h1>Weekly Stream Schedule Card Maker</h1>
+        <p>Design crisp Mon–Sun stream schedule cards for X/Twitter, Discord, and Instagram in seconds. Download Minimal Glass free or unlock all 6 matching themes.</p>
+      </div>
+
+      <div class="tool-grid">
+        <aside class="card-panel">
+          <div class="control-block">
+            <div class="control-label">1. Channel &amp; Export Format</div>
+            <div class="fields-stack">
+              <div class="field-row">
+                <div class="field-group">
+                  <label for="sched-channel">Channel Name</label>
+                  <input id="sched-channel" type="text" value="STREAMCRAFT" maxlength="24" />
+                </div>
+                <div class="field-group">
+                  <label for="sched-tz">Timezone</label>
+                  <select id="sched-tz">
+                    <option value="CET">CET</option>
+                    <option value="EST">EST</option>
+                    <option value="PST">PST</option>
+                    <option value="UTC">UTC</option>
+                    <option value="BRT">BRT</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field-group">
+                <label for="sched-format">Image Format</label>
+                <select id="sched-format">
+                  <option value="landscape">1920 × 1080 (X / YouTube / Twitch)</option>
+                  <option value="square">1080 × 1080 (Instagram / Discord)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <div class="control-label">2. Weekly Schedule (Mon – Sun)</div>
+            <div id="days-editor" class="fields-stack"></div>
+          </div>
+
+          <div class="control-block">
+            <div class="control-label">3. Visual Theme</div>
+            <div id="theme-picker" class="theme-grid"></div>
+          </div>
+        </aside>
+
+        <section class="card-panel">
+          <div class="preview-toolbar">
+            <div class="preview-meta">
+              <span id="sched-badge" class="tier-badge">FREE</span>
+              <strong id="sched-theme-title">Minimal Glass — 1920 × 1080 PNG</strong>
+            </div>
+          </div>
+          <div class="canvas-stage">
+            <canvas id="sched-canvas" width="1920" height="1080"></canvas>
+          </div>
+          <div id="sched-actions" style="display:flex; flex-wrap:wrap; gap:10px; margin-top:16px;"></div>
+          <p id="sched-feedback" class="feedback-line" aria-live="polite"></p>
+
+          <div class="promo-strip">
+            <div>
+              <strong>Match your Schedule Card with live animated OBS Scenes, Timers &amp; Chat CSS</strong>
+              <div style="color: var(--muted); font-size: 13.5px;">Grab all 42 zero-lag OBS HTML widgets + 6 Chat CSS packs for 19€ (PayPal instant download).</div>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Payhip (19€)</a>
+              <a href="https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">itch.io ($19)</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft Studio — <a href="./index.html">Browse All 8 Free Tools</a></span>
+      <a href="../index.html">Open OBS Widget Studio ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initScheduleMaker() {
+      const THEMES = [
+        { id: 'minimal-glass', name: 'Minimal Glass', tier: 'free', bg1: '#070b14', bg2: '#111c33', card: 'rgba(18,26,44,0.86)', primary: '#38bdf8', secondary: '#a5f3fc', text: '#f8fafc', muted: '#94a3b8', radius: 22 },
+        { id: 'cyberpunk-neon', name: 'Cyberpunk Neon', tier: 'pro', bg1: '#070312', bg2: '#1e0836', card: 'rgba(16,9,36,0.9)', primary: '#ff2a85', secondary: '#00f5d4', text: '#fdf4ff', muted: '#c4b5fd', radius: 12 },
+        { id: 'cozy-lofi', name: 'Cozy Lofi Café', tier: 'pro', bg1: '#1a1310', bg2: '#302119', card: 'rgba(42,30,24,0.9)', primary: '#f59e0b', secondary: '#fb923c', text: '#fef3c7', muted: '#d6c2b2', radius: 26 },
+        { id: 'rpg-fantasy', name: 'Obsidian RPG', tier: 'pro', bg1: '#0c0b0e', bg2: '#1f1711', card: 'rgba(22,18,20,0.92)', primary: '#d4af37', secondary: '#f97316', text: '#faf3e0', muted: '#bba98b', radius: 8 },
+        { id: 'retro-crt', name: 'Retro CRT Arcade', tier: 'pro', bg1: '#031007', bg2: '#082412', card: 'rgba(6,22,11,0.92)', primary: '#22c55e', secondary: '#facc15', text: '#dcfce7', muted: '#86efac', radius: 6 },
+        { id: 'tactical-esports', name: 'Tactical Esports', tier: 'pro', bg1: '#090b10', bg2: '#221017', card: 'rgba(17,20,28,0.92)', primary: '#ef4444', secondary: '#f8fafc', text: '#ffffff', muted: '#9ca3af', radius: 4 }
+      ];
+
+      const days = [
+        { day: 'MON', active: true, time: '19:00', game: 'Ranked Valorant & Chat' },
+        { day: 'TUE', active: false, time: 'OFF', game: 'Rest / Editing Day' },
+        { day: 'WED', active: true, time: '19:00', game: 'Cozy Minecraft SMP' },
+        { day: 'THU', active: true, time: '20:00', game: 'Community Games Night' },
+        { day: 'FRI', active: true, time: '21:00', game: 'Subathon / Special Event' },
+        { day: 'SAT', active: true, time: '18:00', game: 'RPG Story Playthrough' },
+        { day: 'SUN', active: false, time: 'OFF', game: 'Discord Movie Night' }
+      ];
+
+      const state = { channel: 'STREAMCRAFT', tz: 'CET', format: 'landscape', themeId: 'minimal-glass' };
+      const canvas = document.getElementById('sched-canvas');
+      const ctx = canvas.getContext('2d');
+
+      function rr(c, x, y, w, h, r) {
+        c.beginPath();
+        c.moveTo(x + r, y);
+        c.lineTo(x + w - r, y);
+        c.quadraticCurveTo(x + w, y, x + w, y + r);
+        c.lineTo(x + w, y + h - r);
+        c.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+        c.lineTo(x + r, y + h);
+        c.quadraticCurveTo(x, y + h, x, y + h - r);
+        c.lineTo(x, y + r);
+        c.quadraticCurveTo(x, y, x + r, y);
+        c.closePath();
+      }
+
+      function renderCanvas() {
+        const theme = THEMES.find((t) => t.id === state.themeId) || THEMES[0];
+        const isSquare = state.format === 'square';
+        const W = isSquare ? 1080 : 1920;
+        const H = 1080;
+        canvas.width = W;
+        canvas.height = H;
+
+        const bg = ctx.createLinearGradient(0, 0, W, H);
+        bg.addColorStop(0, theme.bg1);
+        bg.addColorStop(1, theme.bg2);
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+
+        // Ambient glow orbs
+        const g1 = ctx.createRadialGradient(W * 0.18, H * 0.2, 10, W * 0.18, H * 0.2, 520);
+        g1.addColorStop(0, theme.primary + '38');
+        g1.addColorStop(1, 'transparent');
+        ctx.fillStyle = g1;
+        ctx.fillRect(0, 0, W, H);
+
+        const g2 = ctx.createRadialGradient(W * 0.85, H * 0.8, 10, W * 0.85, H * 0.8, 520);
+        g2.addColorStop(0, theme.secondary + '28');
+        g2.addColorStop(1, 'transparent');
+        ctx.fillStyle = g2;
+        ctx.fillRect(0, 0, W, H);
+
+        // Header
+        const pad = isSquare ? 58 : 88;
+        ctx.fillStyle = theme.secondary;
+        ctx.font = '800 22px "Segoe UI", system-ui, sans-serif';
+        ctx.textAlign = 'left';
+        ctx.textBaseline = 'top';
+        ctx.fillText((state.channel || 'STREAMCRAFT').toUpperCase() + '  •  TIMEZONE: ' + state.tz, pad, 56);
+
+        ctx.fillStyle = theme.text;
+        ctx.font = '900 ' + (isSquare ? 58 : 72) + 'px "Segoe UI", system-ui, sans-serif';
+        ctx.fillText('WEEKLY STREAM SCHEDULE', pad, 92);
+
+        // Rows
+        const startY = isSquare ? 196 : 210;
+        const rowH = isSquare ? 104 : 96;
+        const gap = isSquare ? 14 : 16;
+
+        days.forEach((d, idx) => {
+          const y = startY + idx * (rowH + gap);
+          const w = W - pad * 2;
+          rr(ctx, pad, y, w, rowH, theme.radius);
+          ctx.fillStyle = theme.card;
+          ctx.fill();
+          ctx.lineWidth = d.active ? 2.5 : 1.5;
+          ctx.strokeStyle = d.active ? theme.primary : 'rgba(148,163,184,0.22)';
+          ctx.stroke();
+
+          // Day badge
+          rr(ctx, pad + 18, y + 18, 128, rowH - 36, Math.max(8, theme.radius - 6));
+          ctx.fillStyle = d.active ? theme.primary : 'rgba(255,255,255,0.06)';
+          ctx.fill();
+          ctx.fillStyle = d.active ? '#060a14' : theme.muted;
+          ctx.font = '900 26px "Segoe UI", system-ui, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(d.day, pad + 18 + 64, y + rowH / 2);
+
+          // Time
+          ctx.textAlign = 'left';
+          ctx.fillStyle = d.active ? theme.secondary : theme.muted;
+          ctx.font = '800 28px "Consolas", monospace';
+          ctx.fillText(d.active ? d.time + ' ' + state.tz : 'OFFLINE', pad + 174, y + rowH / 2);
+
+          // Activity
+          ctx.fillStyle = d.active ? theme.text : theme.muted;
+          ctx.font = '700 ' + (isSquare ? 26 : 32) + 'px "Segoe UI", system-ui, sans-serif';
+          ctx.fillText(d.game, pad + (isSquare ? 375 : 420), y + rowH / 2, w - (isSquare ? 400 : 450));
+        });
+
+        // Footer
+        ctx.textAlign = 'center';
+        ctx.fillStyle = theme.muted;
+        ctx.font = '600 20px "Segoe UI", system-ui, sans-serif';
+        ctx.fillText('Made with StreamCraft Studio • Turn notifications ON so you never miss a stream!', W / 2, H - 36);
+
+        if (theme.tier === 'pro') {
+          ctx.save();
+          ctx.translate(W / 2, H / 2);
+          ctx.rotate(-0.22);
+          rr(ctx, -320, -40, 640, 80, 40);
+          ctx.fillStyle = 'rgba(8, 11, 18, 0.78)';
+          ctx.fill();
+          ctx.strokeStyle = 'rgba(245, 158, 11, 0.9)';
+          ctx.lineWidth = 3;
+          ctx.stroke();
+          ctx.fillStyle = '#fcd34d';
+          ctx.font = '900 30px "Segoe UI", system-ui, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText('PRO PREVIEW • STREAMCRAFT', 0, 0);
+          ctx.restore();
+        }
+      }
+
+      function renderControls() {
+        const theme = THEMES.find((t) => t.id === state.themeId) || THEMES[0];
+        const badge = document.getElementById('sched-badge');
+        badge.textContent = theme.tier === 'free' ? 'FREE' : 'PRO';
+        badge.className = 'tier-badge ' + (theme.tier === 'pro' ? 'pro' : '');
+        const dim = state.format === 'square' ? '1080 × 1080' : '1920 × 1080';
+        document.getElementById('sched-theme-title').textContent = theme.name + ' — ' + dim + ' PNG';
+
+        const actHost = document.getElementById('sched-actions');
+        actHost.innerHTML = '';
+        if (theme.tier === 'free') {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'btn btn-primary';
+          btn.textContent = 'Download Schedule PNG — Free';
+          btn.addEventListener('click', () => {
+            const a = document.createElement('a');
+            a.href = canvas.toDataURL('image/png');
+            a.download = 'streamcraft-schedule-' + state.format + '.png';
+            a.click();
+            document.getElementById('sched-feedback').textContent = 'Downloaded ' + dim + ' PNG schedule card!';
+          });
+          actHost.appendChild(btn);
+        } else {
+          const buy = document.createElement('a');
+          buy.href = 'https://payhip.com/b/7YU1j';
+          buy.target = '_blank';
+          buy.rel = 'noopener noreferrer';
+          buy.className = 'btn btn-pro';
+          buy.textContent = 'Unlock All 6 Themes + 42 OBS Widgets (19€)';
+          actHost.appendChild(buy);
+        }
+      }
+
+      function renderDaysEditor() {
+        const host = document.getElementById('days-editor');
+        host.innerHTML = '';
+        days.forEach((d) => {
+          const row = document.createElement('div');
+          row.className = 'day-row';
+          const cb = document.createElement('input');
+          cb.type = 'checkbox';
+          cb.checked = d.active;
+          cb.addEventListener('change', () => { d.active = cb.checked; renderCanvas(); });
+
+          const lbl = document.createElement('span');
+          lbl.textContent = d.day;
+
+          const timeIn = document.createElement('input');
+          timeIn.type = 'text';
+          timeIn.value = d.time;
+          timeIn.addEventListener('input', () => { d.time = timeIn.value; renderCanvas(); });
+
+          const gameIn = document.createElement('input');
+          gameIn.type = 'text';
+          gameIn.value = d.game;
+          gameIn.addEventListener('input', () => { d.game = gameIn.value; renderCanvas(); });
+
+          row.appendChild(cb);
+          row.appendChild(lbl);
+          row.appendChild(timeIn);
+          row.appendChild(gameIn);
+          host.appendChild(row);
+        });
+      }
+
+      function renderThemes() {
+        const host = document.getElementById('theme-picker');
+        host.innerHTML = '';
+        THEMES.forEach((th) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'theme-btn ' + (state.themeId === th.id ? 'active' : '');
+          b.innerHTML = '<div class="theme-top"><span class="swatch" style="background:linear-gradient(135deg,' + th.primary + ',' + th.secondary + ')"></span><span class="tier-tag ' + th.tier + '">' + th.tier.toUpperCase() + '</span></div><span class="theme-name">' + th.name + '</span>';
+          b.addEventListener('click', () => {
+            state.themeId = th.id;
+            renderThemes();
+            renderControls();
+            renderCanvas();
+          });
+          host.appendChild(b);
+        });
+      }
+
+      document.getElementById('sched-channel').addEventListener('input', (e) => { state.channel = e.target.value; renderCanvas(); });
+      document.getElementById('sched-tz').addEventListener('change', (e) => { state.tz = e.target.value; renderCanvas(); });
+      document.getElementById('sched-format').addEventListener('change', (e) => { state.format = e.target.value; renderControls(); renderCanvas(); });
+
+      renderDaysEditor();
+      renderThemes();
+      renderControls();
+      renderCanvas();
+    })();
+  </script>
+</body>
+</html>

@@ -432,9 +432,11 @@ function renderNichesDirectory(niches) {
       </a>
       <nav class="nav-links">
         <a href="../index.html#studio">Widget Studio</a>
-        <a href="../tools/index.html">Free Tools</a>
+        <a href="../tools/index.html">8 Free Tools</a>
         <a href="../es/overlays-obs-gratis.html">ES</a>
         <a href="../pt/overlays-obs-gratis.html">PT</a>
+        <a href="../fr/overlays-obs-gratuits.html">FR</a>
+        <a href="../de/kostenlose-obs-overlays.html">DE</a>
       </nav>
       <div class="topbar-actions">
         <a href="${STUDIO_CONFIG.links.payhipPro}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get Pro — 19€</a>
@@ -597,8 +599,14 @@ function buildSitemapXml(niches) {
     `${base}tools/twitch-panel-generator.html`,
     `${base}tools/obs-alert-sound-generator.html`,
     `${base}tools/stream-calculators.html`,
+    `${base}tools/stream-schedule-maker.html`,
+    `${base}tools/stream-deck-icon-maker.html`,
+    `${base}tools/youtube-thumbnail-frame-maker.html`,
+    `${base}tools/discord-server-banner-maker.html`,
     `${base}es/overlays-obs-gratis.html`,
     `${base}pt/overlays-obs-gratis.html`,
+    `${base}fr/overlays-obs-gratuits.html`,
+    `${base}de/kostenlose-obs-overlays.html`,
     `${base}niches/index.html`,
     ...SEO_PAGES.map((p) => `${base}${p.filename}`),
     ...niches.map((n) => `${base}niches/${n.slug}.html`),
@@ -614,6 +622,26 @@ function buildRssFeedXml(niches) {
   const base = STUDIO_CONFIG.links.liveSiteUrl;
   const now = new Date().toUTCString();
   const items = [
+    {
+      title: 'Free Weekly Stream Schedule Card Maker (1920x1080 & 1080x1080 PNG)',
+      link: `${base}tools/stream-schedule-maker.html`,
+      desc: 'Create crisp weekly Mon-Sun stream schedule graphics for Twitch, Kick, Discord & X.',
+    },
+    {
+      title: 'Free Stream Deck & OBS Hotkey Icon Maker (144x144 PNG + ZIP)',
+      link: `${base}tools/stream-deck-icon-maker.html`,
+      desc: 'Generate matching 144x144 Stream Deck keys and download a 10-icon ZIP pack free.',
+    },
+    {
+      title: 'Free Offline Channel Banner & YouTube Thumbnail Frame Maker',
+      link: `${base}tools/youtube-thumbnail-frame-maker.html`,
+      desc: 'Build 1920x1080 Twitch/Kick offline screens and branded 1280x720 thumbnail frames.',
+    },
+    {
+      title: 'Free Discord Server Banner & Welcome Card Maker (960x540 PNG)',
+      link: `${base}tools/discord-server-banner-maker.html`,
+      desc: 'Create matching 960x540 Discord welcome and invite banners in seconds.',
+    },
     {
       title: 'Free Twitch & Kick Panel Banner Maker (640x200 PNG)',
       link: `${base}tools/twitch-panel-generator.html`,
@@ -641,7 +669,7 @@ function buildRssFeedXml(niches) {
   <channel>
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>${escapeXml(base)}</link>
-    <description>Zero-lag local HTML OBS widgets, free creator tools, and niche OBS setup guides.</description>
+    <description>Zero-lag local HTML OBS widgets, 8 free creator tools, and niche OBS setup guides.</description>
     <lastBuildDate>${escapeXml(now)}</lastBuildDate>
 ${items
   .map(
@@ -661,22 +689,28 @@ ${items
 function buildLlmsTxt(niches) {
   const base = STUDIO_CONFIG.links.liveSiteUrl;
   return `# StreamCraft Studio
-> Zero-lag, 100% local HTML Browser Source widgets & free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, and Kick streamers.
+> Zero-lag, 100% local HTML Browser Source widgets & 8 free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, and Kick streamers.
 
 ## Core Resources
 - [Live OBS Widget Studio (Free Minimal Glass + 6 Themes Preview)](${base}): Customize and download 7 widget types locally without cloud lag.
 - [Pro All-Access Suite on Payhip (19 EUR)](${STUDIO_CONFIG.links.payhipPro}): 42 OBS HTML widgets across 6 themes + 6 StreamElements Custom Chat CSS files + Commercial License.
 - [itch.io Bundle ($19 + Free Demo)](${STUDIO_CONFIG.links.itchPro})
 
-## Free Browser Tools
+## 8 Free Browser Tools
 - [Free Creator Tools Hub](${base}tools/index.html)
 - [Twitch & Kick Panel PNG Maker](${base}tools/twitch-panel-generator.html)
 - [OBS Alert Sound .WAV Synthesizer](${base}tools/obs-alert-sound-generator.html)
 - [OBS Bitrate, Earnings & Subathon Calculators](${base}tools/stream-calculators.html)
+- [Weekly Stream Schedule Card Maker](${base}tools/stream-schedule-maker.html)
+- [Stream Deck & OBS Key Icon Maker](${base}tools/stream-deck-icon-maker.html)
+- [Offline Banner & YouTube Thumbnail Frame Maker](${base}tools/youtube-thumbnail-frame-maker.html)
+- [Discord Server Banner Maker](${base}tools/discord-server-banner-maker.html)
 
-## Multilingual Hubs
+## Multilingual Hubs (5 Languages)
 - [Español: Overlays OBS Gratis y Widgets](${base}es/overlays-obs-gratis.html)
 - [Português: Overlays OBS Grátis e Widgets](${base}pt/overlays-obs-gratis.html)
+- [Français: Overlays OBS Gratuits et Widgets](${base}fr/overlays-obs-gratuits.html)
+- [Deutsch: Kostenlose OBS Overlays & Widgets](${base}de/kostenlose-obs-overlays.html)
 
 ## Niche OBS Setup Guides (${niches.length})
 - [Niche Setups Directory](${base}niches/index.html)
@@ -719,9 +753,11 @@ function build() {
     fs.writeFileSync(path.join(nichesDir, `${niche.slug}.html`), renderNichePage(niche, related), 'utf8');
   });
 
-  // Multilingual ES & PT hubs
+  // Multilingual ES, PT, FR & DE hubs
   fs.mkdirSync(path.join(DOCS_DIR, 'es'), { recursive: true });
   fs.mkdirSync(path.join(DOCS_DIR, 'pt'), { recursive: true });
+  fs.mkdirSync(path.join(DOCS_DIR, 'fr'), { recursive: true });
+  fs.mkdirSync(path.join(DOCS_DIR, 'de'), { recursive: true });
   fs.writeFileSync(
     path.join(DOCS_DIR, 'es', 'overlays-obs-gratis.html'),
     renderMultilingualHub({
@@ -784,7 +820,74 @@ function build() {
     'utf8'
   );
 
-  // SEO discovery files
+  fs.writeFileSync(
+    path.join(DOCS_DIR, 'fr', 'overlays-obs-gratuits.html'),
+    renderMultilingualHub({
+      lang: 'fr',
+      relPath: 'fr/overlays-obs-gratuits.html',
+      title: 'Overlays OBS Gratuits & Widgets HTML Sans Lag (Twitch, Kick, YouTube)',
+      description:
+        'Personnalisez gratuitement vos écrans Starting Soon, barres de followers, minuteurs Subathon et cadres webcam pour OBS Studio sans abonnement.',
+      badge: '100% Local dans OBS • Zéro Abonnement',
+      h1: 'Overlays et Widgets Gratuits pour OBS Studio en Français',
+      lead: 'Personnalisez 7 widgets animés en direct et téléchargez des fichiers .html locaux ultra-légers pour OBS Studio et Streamlabs sans latence cloud.',
+      studioQuery: '#studio',
+      navStudio: 'Studio Live',
+      navTools: '8 Outils Gratuits',
+      navNiches: 'Guides par Jeu',
+      ctaStudio: 'Ouvrir le Studio Gratuit',
+      ctaPro: 'Débloquer Pack Pro — 19€',
+      sec1Title: 'Inclus dans StreamCraft Studio',
+      bullets: [
+        '7 widgets OBS gratuits avec le thème Minimal Glass (Starting Soon, Barre de Goals, Timer Subathon/Pomodoro, Cadre Webcam 16:9 & 4:3, Réseaux, Ticker, Chat).',
+        'Suite Pro à paiement unique (19€ via PayPal sur Payhip ou $19 sur itch.io) : 42 widgets HTML en 6 thèmes + 6 CSS StreamElements + Licence Commerciale.',
+        'Aucune dépendance serveur et impact CPU/GPU quasi nul.',
+      ],
+      sec2Title: 'Autres outils gratuits pour créateurs',
+      toolPanel: 'Créateur Panneaux Twitch (PNG)',
+      toolSound: 'Synthétiseur Sons Alerte (.WAV)',
+      toolCalc: 'Calculateur Bitrate OBS & Subathon',
+    }),
+    'utf8'
+  );
+
+  fs.writeFileSync(
+    path.join(DOCS_DIR, 'de', 'kostenlose-obs-overlays.html'),
+    renderMultilingualHub({
+      lang: 'de',
+      relPath: 'de/kostenlose-obs-overlays.html',
+      title: 'Kostenlose OBS Overlays & HTML Widgets Ohne Abo (Twitch, Kick, YouTube)',
+      description:
+        'Erstelle animierte Starting-Soon-Screens, Goal-Bars, Subathon-Timer, Webcam-Rahmen und Twitch-Panels direkt im Browser als lokale HTML-Dateien.',
+      badge: '100% Lokal in OBS • Kein Monatsabo',
+      h1: 'Kostenlose OBS Studio Overlays & Widgets auf Deutsch',
+      lead: 'Passe 7 animierte Widgets live im Browser an und lade sie als ultraleichte lokale .html-Dateien für OBS & Streamlabs herunter.',
+      studioQuery: '#studio',
+      navStudio: 'Live-Studio',
+      navTools: '8 Gratis-Tools',
+      navNiches: 'Game-Guides',
+      ctaStudio: 'Kostenloses Studio Öffnen',
+      ctaPro: 'Pro-Suite Freischalten — 19€',
+      sec1Title: 'Was in StreamCraft Studio enthalten ist',
+      bullets: [
+        '7 kostenlose OBS-Widgets im Theme Minimal Glass (Starting Soon Timer, Goal-Bar, Subathon/Pomodoro Uhr, Webcam-Rahmen 16:9 & 4:3, Socials, Ticker, Chat).',
+        'Pro-Suite Einmalzahlung (19€ via PayPal auf Payhip oder $19 auf itch.io): 42 HTML-Widgets in 6 Themes + 6 StreamElements CSS + Kommerzielle Lizenz.',
+        'Null Cloud-Abhängigkeit, 60 FPS Performance auch offline.',
+      ],
+      sec2Title: 'Weitere kostenlose Streamer-Tools',
+      toolPanel: 'Twitch Panel Generator (PNG)',
+      toolSound: 'Alert Sound Synthesizer (.WAV)',
+      toolCalc: 'OBS Bitrate & Subathon Rechner',
+    }),
+    'utf8'
+  );
+
+  // SEO discovery & IndexNow verification files
+  fs.writeFileSync(
+    path.join(DOCS_DIR, `${STUDIO_CONFIG.indexNowKey}.txt`),
+    STUDIO_CONFIG.indexNowKey,
+    'utf8'
+  );
   fs.writeFileSync(
     path.join(DOCS_DIR, 'robots.txt'),
     `User-agent: *\nAllow: /\nSitemap: ${STUDIO_CONFIG.links.liveSiteUrl}sitemap.xml\n`,

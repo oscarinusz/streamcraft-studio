@@ -59,7 +59,25 @@ function verifyInlineScriptsInHtml(htmlPath) {
 
 function verifyDocsSiteToolsNichesAndSeo() {
   const niches = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'niches.json'), 'utf8'));
-  assert.ok(niches.length >= 20, `Expected at least 20 niches in data/niches.json, found ${niches.length}`);
+  const queue = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'expansion-queue.json'), 'utf8'));
+  assert.ok(niches.length >= 64, `Expected at least 64 niches in data/niches.json, found ${niches.length}`);
+
+  const allSlugs = new Set();
+  for (const item of [...niches, ...queue]) {
+    assert.match(item.slug, /^[a-z0-9-]+$/, `Invalid slug format: ${item.slug}`);
+    assert.ok(!allSlugs.has(item.slug), `Duplicate slug detected across niches/queue: ${item.slug}`);
+    allSlugs.add(item.slug);
+  }
+
+  const toolFiles = [
+    path.join(DOCS_DIR, 'tools', 'twitch-panel-generator.html'),
+    path.join(DOCS_DIR, 'tools', 'obs-alert-sound-generator.html'),
+    path.join(DOCS_DIR, 'tools', 'stream-calculators.html'),
+    path.join(DOCS_DIR, 'tools', 'stream-schedule-maker.html'),
+    path.join(DOCS_DIR, 'tools', 'stream-deck-icon-maker.html'),
+    path.join(DOCS_DIR, 'tools', 'youtube-thumbnail-frame-maker.html'),
+    path.join(DOCS_DIR, 'tools', 'discord-server-banner-maker.html'),
+  ];
 
   const requiredFiles = [
     path.join(DOCS_DIR, 'index.html'),
@@ -69,16 +87,17 @@ function verifyDocsSiteToolsNichesAndSeo() {
     path.join(DOCS_DIR, 'sitemap.xml'),
     path.join(DOCS_DIR, 'feed.xml'),
     path.join(DOCS_DIR, 'llms.txt'),
+    path.join(DOCS_DIR, `${STUDIO_CONFIG.indexNowKey}.txt`),
     path.join(DOCS_DIR, 'free-obs-countdown-timer.html'),
     path.join(DOCS_DIR, 'free-obs-goal-bar.html'),
     path.join(DOCS_DIR, 'free-obs-webcam-frame.html'),
     path.join(DOCS_DIR, 'obs-cyberpunk-lofi-overlays.html'),
     path.join(DOCS_DIR, 'tools', 'index.html'),
-    path.join(DOCS_DIR, 'tools', 'twitch-panel-generator.html'),
-    path.join(DOCS_DIR, 'tools', 'obs-alert-sound-generator.html'),
-    path.join(DOCS_DIR, 'tools', 'stream-calculators.html'),
+    ...toolFiles,
     path.join(DOCS_DIR, 'es', 'overlays-obs-gratis.html'),
     path.join(DOCS_DIR, 'pt', 'overlays-obs-gratis.html'),
+    path.join(DOCS_DIR, 'fr', 'overlays-obs-gratuits.html'),
+    path.join(DOCS_DIR, 'de', 'kostenlose-obs-overlays.html'),
     path.join(DOCS_DIR, 'niches', 'index.html'),
     path.join(DOCS_DIR, 'assets', 'og-banner.png'),
     path.join(DOCS_DIR, 'assets', 'shot-1-themes-grid.png'),
@@ -93,13 +112,11 @@ function verifyDocsSiteToolsNichesAndSeo() {
     }
   }
 
-  for (const toolFile of [
-    path.join(DOCS_DIR, 'tools', 'twitch-panel-generator.html'),
-    path.join(DOCS_DIR, 'tools', 'obs-alert-sound-generator.html'),
-    path.join(DOCS_DIR, 'tools', 'stream-calculators.html'),
-    path.join(DOCS_DIR, 'niches', 'index.html'),
-  ]) {
-    verifyInlineScriptsInHtml(toolFile);
+  const keyContent = fs.readFileSync(path.join(DOCS_DIR, `${STUDIO_CONFIG.indexNowKey}.txt`), 'utf8').trim();
+  assert.equal(keyContent, STUDIO_CONFIG.indexNowKey, 'IndexNow key file content mismatch');
+
+  for (const tf of [...toolFiles, path.join(DOCS_DIR, 'niches', 'index.html')]) {
+    verifyInlineScriptsInHtml(tf);
   }
 
   for (const niche of niches) {
@@ -110,12 +127,21 @@ function verifyDocsSiteToolsNichesAndSeo() {
   }
 
   const sitemap = fs.readFileSync(path.join(DOCS_DIR, 'sitemap.xml'), 'utf8');
-  assert.ok(sitemap.includes('tools/twitch-panel-generator.html'), 'sitemap missing tools');
-  assert.ok(sitemap.includes('es/overlays-obs-gratis.html'), 'sitemap missing ES hub');
-  assert.ok(sitemap.includes('pt/overlays-obs-gratis.html'), 'sitemap missing PT hub');
+  assert.ok(sitemap.includes('tools/stream-schedule-maker.html'), 'sitemap missing schedule maker');
+  assert.ok(sitemap.includes('tools/stream-deck-icon-maker.html'), 'sitemap missing stream deck maker');
+  assert.ok(sitemap.includes('fr/overlays-obs-gratuits.html'), 'sitemap missing FR hub');
+  assert.ok(sitemap.includes('de/kostenlose-obs-overlays.html'), 'sitemap missing DE hub');
   assert.ok(sitemap.includes(`niches/${niches[0].slug}.html`), 'sitemap missing niche pages');
 
   const indexHtml = fs.readFileSync(path.join(DOCS_DIR, 'index.html'), 'utf8');
+  assert.ok(
+    indexHtml.includes('<meta name="google-site-verification" content="p1nbQY4tmOKH95duHFPoKkrcL0loKmZ7M0CLS5Pd4CA" />'),
+    'Missing exact Google Search Console meta tag in docs/index.html'
+  );
+  assert.ok(
+    indexHtml.includes('<meta name="msvalidate.01" content="D15DAE4F76613528EA2281BFBFBD9F89" />'),
+    'Missing exact Bing Webmaster meta tag in docs/index.html'
+  );
   assert.ok(indexHtml.includes(STUDIO_CONFIG.links.payhipPro), 'index.html missing live Payhip URL');
   assert.ok(indexHtml.includes(STUDIO_CONFIG.links.itchPro), 'index.html missing live itch.io URL');
   assert.equal(STUDIO_CONFIG.links.checkoutReady, true, 'checkoutReady should be true');
@@ -132,7 +158,7 @@ function verifyDocsSiteToolsNichesAndSeo() {
   }
 
   console.log(
-    `[PASS] docs/, 4 interactive tools, ${niches.length} niche pages, ES/PT hubs, sitemap/RSS/llms.txt & ${jsFiles.length} ES modules verified.`
+    `[PASS] GSC+Bing tags, IndexNow, 8 tools, ${niches.length} niches (+${queue.length} queued), 4 ES/PT/FR/DE hubs, sitemap/RSS/llms.txt & ${jsFiles.length} ES modules verified.`
   );
 }
 
@@ -193,4 +219,4 @@ function verifyZipArchives() {
 verifyDocsSiteToolsNichesAndSeo();
 verifyAll42WidgetsAnd6Css();
 verifyZipArchives();
-console.log('ALL v3.0 VERIFICATION CHECKS PASSED.');
+console.log('ALL v4.0 VERIFICATION CHECKS PASSED.');

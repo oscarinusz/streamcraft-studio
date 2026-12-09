@@ -1,12 +1,13 @@
 /**
  * Central storefront & product configuration for StreamCraft Studio.
- * Wired with live GitHub Pages, Payhip, itch.io, and free creator tools URLs.
+ * Wired with live GitHub Pages, Payhip, itch.io, IndexNow, and 8 free creator tools.
  */
 export const STUDIO_CONFIG = {
   brandName: 'StreamCraft Studio',
-  taglineEn: 'Zero-lag animated OBS Browser Source widgets & free creator tools. Customize live, drop straight into OBS.',
-  taglineEs: 'Widgets animados para OBS sin lag y herramientas gratis para creadores. Personaliza en vivo y arrastra directo a OBS.',
-  version: '3.0.0',
+  taglineEn: 'Zero-lag animated OBS Browser Source widgets & 8 free creator tools. Customize live, drop straight into OBS.',
+  taglineEs: 'Widgets animados para OBS sin lag y 8 herramientas gratis para creadores. Personaliza en vivo y arrastra directo a OBS.',
+  version: '4.0.0',
+  indexNowKey: 'sc8f4a29b7e14c6d92a5e3f018b4c7d2',
   pricing: {
     freePrice: '0€',
     proBundlePrice: '19€',
@@ -25,9 +26,15 @@ export const STUDIO_CONFIG = {
     panelGenerator: './tools/twitch-panel-generator.html',
     soundGenerator: './tools/obs-alert-sound-generator.html',
     calculators: './tools/stream-calculators.html',
+    scheduleMaker: './tools/stream-schedule-maker.html',
+    streamDeckIcons: './tools/stream-deck-icon-maker.html',
+    thumbnailFrame: './tools/youtube-thumbnail-frame-maker.html',
+    discordBanner: './tools/discord-server-banner-maker.html',
     nichesHub: './niches/index.html',
     esHub: './es/overlays-obs-gratis.html',
     ptHub: './pt/overlays-obs-gratis.html',
+    frHub: './fr/overlays-obs-gratuits.html',
+    deHub: './de/kostenlose-obs-overlays.html',
   },
   affiliates: {
     enabled: false,

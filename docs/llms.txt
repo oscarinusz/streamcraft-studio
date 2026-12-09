@@ -1,22 +1,28 @@
 # StreamCraft Studio
-> Zero-lag, 100% local HTML Browser Source widgets & free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, and Kick streamers.
+> Zero-lag, 100% local HTML Browser Source widgets & 8 free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, and Kick streamers.
 
 ## Core Resources
 - [Live OBS Widget Studio (Free Minimal Glass + 6 Themes Preview)](https://oscarinusz.github.io/streamcraft-studio/): Customize and download 7 widget types locally without cloud lag.
 - [Pro All-Access Suite on Payhip (19 EUR)](https://payhip.com/b/7YU1j): 42 OBS HTML widgets across 6 themes + 6 StreamElements Custom Chat CSS files + Commercial License.
 - [itch.io Bundle ($19 + Free Demo)](https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets)
 
-## Free Browser Tools
+## 8 Free Browser Tools
 - [Free Creator Tools Hub](https://oscarinusz.github.io/streamcraft-studio/tools/index.html)
 - [Twitch & Kick Panel PNG Maker](https://oscarinusz.github.io/streamcraft-studio/tools/twitch-panel-generator.html)
 - [OBS Alert Sound .WAV Synthesizer](https://oscarinusz.github.io/streamcraft-studio/tools/obs-alert-sound-generator.html)
 - [OBS Bitrate, Earnings & Subathon Calculators](https://oscarinusz.github.io/streamcraft-studio/tools/stream-calculators.html)
+- [Weekly Stream Schedule Card Maker](https://oscarinusz.github.io/streamcraft-studio/tools/stream-schedule-maker.html)
+- [Stream Deck & OBS Key Icon Maker](https://oscarinusz.github.io/streamcraft-studio/tools/stream-deck-icon-maker.html)
+- [Offline Banner & YouTube Thumbnail Frame Maker](https://oscarinusz.github.io/streamcraft-studio/tools/youtube-thumbnail-frame-maker.html)
+- [Discord Server Banner Maker](https://oscarinusz.github.io/streamcraft-studio/tools/discord-server-banner-maker.html)
 
-## Multilingual Hubs
+## Multilingual Hubs (5 Languages)
 - [Español: Overlays OBS Gratis y Widgets](https://oscarinusz.github.io/streamcraft-studio/es/overlays-obs-gratis.html)
 - [Português: Overlays OBS Grátis e Widgets](https://oscarinusz.github.io/streamcraft-studio/pt/overlays-obs-gratis.html)
+- [Français: Overlays OBS Gratuits et Widgets](https://oscarinusz.github.io/streamcraft-studio/fr/overlays-obs-gratuits.html)
+- [Deutsch: Kostenlose OBS Overlays & Widgets](https://oscarinusz.github.io/streamcraft-studio/de/kostenlose-obs-overlays.html)
 
-## Niche OBS Setup Guides (40)
+## Niche OBS Setup Guides (64)
 - [Niche Setups Directory](https://oscarinusz.github.io/streamcraft-studio/niches/index.html)
 - [Zero-Lag Valorant OBS Overlay & Tactical Esports HUD](https://oscarinusz.github.io/streamcraft-studio/niches/valorant-obs-overlay.html): Run a sharp Tactical Esports webcam frame, goal bar, and Starting Soon timer in OBS for Valorant without dropping a single in-game frame.
 - [Minecraft OBS Stream Overlay, Subathon Clock & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/minecraft-stream-overlay.html): Build a distraction-free Minecraft OBS overlay with transparent webcam borders, SMP event tickers, and zero-lag Starting Soon screens.
@@ -58,3 +64,27 @@
 - [Live Market & Finance Stream OBS Broadcast Ticker](https://oscarinusz.github.io/streamcraft-studio/niches/trading-chart-ticker-obs.html): Professional financial broadcast lower-third ticker, session clock, and Minimal Glass webcam frame for trading & market analysis streams.
 - [D&D & Tabletop RPG Obsidian OBS Overlay Suite](https://oscarinusz.github.io/streamcraft-studio/niches/tabletop-dnd-rpg-obs-overlay.html): Antique gold Obsidian RPG frames for DM + party cams, Foundry/Roll20 scenes, and session recap tickers.
 - [Pixel Art Stream Retro CRT Arcade OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/pixel-art-crt-obs-overlay.html): Match Aseprite and pixel-art game streams with phosphor terminal green Retro CRT overlays, chat bubbles, and social rotators.
+- [Overlays Gratis para Twitch y Kick en Español (100% Locales)](https://oscarinusz.github.io/streamcraft-studio/niches/spanish-twitch-overlays-obs.html): Personaliza en vivo pantallas Starting Soon, barras de seguidores, marcos de cámara y temporizadores Subathon en HTML para OBS sin suscripciones.
+- [Widgets OBS Gratis para Streamers de Kick en Español](https://oscarinusz.github.io/streamcraft-studio/niches/latam-kick-widgets-obs.html): Configura barras de metas, marcos de cámara y paneles gratis para Kick sin depender de servidores externos.
+- [Overlay OBS Grátis para Streamers do Brasil (Zero Lag)](https://oscarinusz.github.io/streamcraft-studio/niches/brazil-obs-overlay-gratis.html): Baixe overlays HTML leves para OBS Studio sem pagar mensalidade: barra de metas, moldura de webcam e timer de subathon.
+- [Ultra-Light OBS HTML Widgets for macOS & Apple Silicon](https://oscarinusz.github.io/streamcraft-studio/niches/minimalist-mac-obs-widgets.html): Skip heavy After Effects WebM loops that heat up MacBooks — run ultra-light local HTML/CSS OBS widgets on Apple Silicon.
+- [WoW Classic Hardcore OBS Overlay & Level Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/world-of-warcraft-classic-obs.html): Antique gold Obsidian RPG overlay, level 60 progress bar, and clean chat box for WoW Classic Hardcore.
+- [Hearthstone & Card Game OBS Overlay Suite](https://oscarinusz.github.io/streamcraft-studio/niches/hearthstone-tactical-obs-overlay.html): Frame your webcam and social rotator cleanly beside Hearthstone Deck Tracker with zero board obstruction.
+- [Rocket League Fast-Motion Esports OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/rocket-league-esports-obs-hud.html): High-speed 60fps Tactical Esports OBS overlays that leave boost meter and scoreboard visible in Rocket League.
+- [Dead by Daylight Dark OBS Webcam Frame & Perk Space](https://oscarinusz.github.io/streamcraft-studio/niches/dead-by-daylight-horror-obs.html): Leave DBD perk icons and generator count 100% clear with compact Minimal Glass or Tactical Esports OBS frames.
+- [Path of Exile & ARPG Obsidian OBS Overlay Suite](https://oscarinusz.github.io/streamcraft-studio/niches/path-of-exile-rpg-obs-overlay.html): Dark antique gold Obsidian RPG overlays designed for PoE2 league launches, subathon grinds, and build-guide tickers.
+- [ASMR & Late-Night Cozy Lofi OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/asmr-cozy-lofi-obs-overlay.html): Low-glare warm espresso Cozy Lofi overlays and gentle bokeh screens crafted for relaxing ASMR streams.
+- [FGC & Arcade Fighting Game OBS Overlay Setup](https://oscarinusz.github.io/streamcraft-studio/niches/fighting-game-fgc-obs-overlay.html): Retro CRT Arcade & Tactical Esports overlays that keep life bars, super meters, and input displays completely visible.
+- [Blender & 3D Artist Minimal Glass OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/3d-blender-modeling-obs-overlay.html): Crisp Minimal Glass webcam frame, Pomodoro sprint clock, and portfolio social rotator built for Blender & Maya creators.
+- [Warzone Tactical Esports OBS Webcam Frame & HUD](https://oscarinusz.github.io/streamcraft-studio/niches/call-of-duty-warzone-obs-hud.html): Crimson Tactical Esports webcam frame, nuke/win streak goal bar, and zero-drop 936p60 OBS bitrate settings.
+- [Cyberpunk Neon Sci-Fi OBS Overlay & Chat CSS Pack](https://oscarinusz.github.io/streamcraft-studio/niches/cyberpunk-sci-fi-stream-pack.html): Electric magenta & cyan perspective-grid Starting Soon screen, neon Subathon clock, and glowing webcam frames for sci-fi games.
+- [Adventure & Pirate RPG Obsidian OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/sea-of-thieves-rpg-obs-overlay.html): Antique gold Obsidian RPG webcam frames, gold/commendation goal bars, and ember Starting Soon screens.
+- [Language Study Stream OBS Pomodoro Timer & Word Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/language-learning-study-obs.html): Show Anki card goals, study sprint timers, and cozy minimal frames for language-learning Twitch & YouTube streams.
+- [Terraria & Modded Sandbox OBS Overlay Setup](https://oscarinusz.github.io/streamcraft-studio/niches/terraria-retro-crt-obs-overlay.html): Keep Terraria's hotbar and boss health visible with clean Retro CRT or Obsidian RPG OBS widgets.
+- [Educator, Coding Bootcamp & Tutor OBS Overlay Suite](https://oscarinusz.github.io/streamcraft-studio/niches/educational-tutor-obs-overlay.html): Look like a broadcast studio during live classes and webinars with Minimal Glass lower-third tickers, countdowns, and webcam frames.
+- [Charity Stream OBS Goal Bar, Milestone Ticker & Marathon Clock](https://oscarinusz.github.io/streamcraft-studio/niches/charity-marathon-obs-goal-bar.html): Highlight charity fundraising progress, sponsor shoutouts, and marathon timers inside OBS with zero monthly platform cut.
+- [Nintendo Switch & Console Capture Card OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/splatoon-retro-arcade-obs.html): Clean OBS overlays tuned for Elgato / AverMedia Switch & console captures at 1080p60.
+- [VRChat & Beat Saber Cyberpunk Neon OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/vr-vrchat-cyberpunk-obs-overlay.html): Frame mixed-reality VR feeds and Beat Saber runs with glowing Cyberpunk Neon webcam borders, chat boxes, and song tickers.
+- [Esports Tournament & Community Cast OBS Broadcast Pack](https://oscarinusz.github.io/streamcraft-studio/niches/counter-strike-esports-tournament.html): Run community tournaments on Twitch/YouTube with Tactical Esports Starting Soon countdowns, match tickers, and caster webcam frames.
+- [Action RPG & Gacha Stream OBS Pull Goal Bar & Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/genshin-wuthering-anime-obs.html): Track pull counts and pity goals cleanly with transparent OBS Goal Bars, Starting Soon timers, and sleek theme frames.
+- [Multistream OBS Overlay & Unified Social Rotator](https://oscarinusz.github.io/streamcraft-studio/niches/minimal-kick-youtube-multistream.html): Stream to Twitch, YouTube, and Kick at once without branding lock-in using clean Minimal Glass overlays and multi-platform social pills.
