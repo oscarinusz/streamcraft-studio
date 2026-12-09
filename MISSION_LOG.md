@@ -12,8 +12,8 @@ En lugar de esperar tráfico con una sola página y subir archivos manualmente c
    - **Generador de Paneles Twitch/Kick (`640×200` PNG + ZIP de 6 paneles)** en `tools/twitch-panel-generator.html`.
    - **Sintetizador de Sonidos de Alerta OBS (`.WAV` reales sin copyright)** en `tools/obs-alert-sound-generator.html`.
    - **Suite de 4 Calculadoras para Streamers** (Bitrate OBS, Twitch vs Kick vs YouTube, Subathon y Tarifas Sponsor) en `tools/stream-calculators.html`.
-2. **Motor Programático Multi-Nicho (20 páginas activas + 24 en cola automática):**
-   - 20 guías OBS con tabla técnica, JSON-LD (`SoftwareApplication` + `FAQPage`) y enlace directo al Estudio en `docs/niches/`.
+2. **Motor Programático Multi-Nicho (40 páginas activas + 24 en cola automática):**
+   - 40 guías OBS con tabla técnica, JSON-LD (`SoftwareApplication` + `FAQPage`) y enlace directo al Estudio en `docs/niches/`.
    - 24 nichos adicionales en `data/expansion-queue.json` que se publican automáticamente (**2 nuevos al día**) sin intervención humana.
 3. **Expansión Internacional (EN + ES + PT) + Descubrimiento IA:**
    - Hubs nativos en español (`docs/es/overlays-obs-gratis.html`) y portugués (`docs/pt/overlays-obs-gratis.html`).

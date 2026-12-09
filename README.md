@@ -17,7 +17,7 @@
 4. **[4-in-1 Streamer Calculators](https://oscarinusz.github.io/streamcraft-studio/tools/stream-calculators.html)** — OBS Bitrate & Encoder calculator, Twitch vs. Kick vs. YouTube earnings estimator, Subathon runtime planner & Sponsorship rate card.
 
 ## Multi-Niche & Multilingual Hubs
-- **Game & Creator Niche OBS Guides:** https://oscarinusz.github.io/streamcraft-studio/niches/index.html (20+ niches, expanding automatically every day)
+- **Game & Creator Niche OBS Guides:** https://oscarinusz.github.io/streamcraft-studio/niches/index.html (40+ niches, expanding automatically every day)
 - **Español Hub:** https://oscarinusz.github.io/streamcraft-studio/es/overlays-obs-gratis.html
 - **Português Hub:** https://oscarinusz.github.io/streamcraft-studio/pt/overlays-obs-gratis.html
 - **AI Search & Syndication:** `sitemap.xml`, `feed.xml`, `llms.txt`, `status.json`
