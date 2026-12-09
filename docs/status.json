@@ -1,11 +1,11 @@
 {
   "brand": "StreamCraft Studio",
   "version": "3.0.0",
-  "lastCloudRunUtc": "2026-12-09T15:05:02.823Z",
+  "lastCloudRunUtc": "2026-12-09T15:05:59.026Z",
   "lastPublishDate": "2026-12-09",
-  "publishedNichesCount": 20,
+  "publishedNichesCount": 40,
   "queuedNichesRemaining": 24,
-  "totalStaticPages": 32,
+  "totalStaticPages": 52,
   "endpoints": [
     {
       "url": "https://oscarinusz.github.io/streamcraft-studio/",
