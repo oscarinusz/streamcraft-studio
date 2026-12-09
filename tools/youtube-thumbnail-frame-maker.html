@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Twitch Offline Banner (1920×1080) &amp; Thumbnail Frame Maker | StreamCraft Studio</title>
+  <meta name="description" content="Create a 1920x1080 Twitch/Kick Offline Banner or frame your 1280x720 YouTube thumbnails with glowing themes right in your browser. Free PNG export." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/tools/youtube-thumbnail-frame-maker.html" />
+  <meta property="og:title" content="Free Twitch Offline Banner &amp; Thumbnail Frame Maker — StreamCraft Studio" />
+  <meta property="og:description" content="Design 1920x1080 offline screens and framed 1280x720 video thumbnails in seconds." />
+  <meta property="og:image" content="https://oscarinusz.github.io/streamcraft-studio/assets/og-banner.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "StreamCraft Offline Banner & Thumbnail Frame Maker",
+    "url": "https://oscarinusz.github.io/streamcraft-studio/tools/youtube-thumbnail-frame-maker.html",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Any Browser",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .tool-wrap { padding: 42px 0 64px; }
+    .tool-grid { display: grid; grid-template-columns: 390px 1fr; gap: 22px; align-items: start; }
+    .canvas-stage {
+      padding: 20px; border-radius: 14px; background: #05070d; border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+    }
+    #frame-canvas { max-width: 100%; max-height: 440px; width: auto; height: auto; border-radius: 10px; box-shadow: 0 20px 50px rgba(0,0,0,0.65); }
+    .promo-strip {
+      margin-top: 22px; padding: 18px 22px; border-radius: 14px;
+      background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.32);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    @media (max-width: 960px) { .tool-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">StreamCraft <small>Tools</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html#studio">Widget Studio</a>
+        <a href="./index.html">8 Free Tools</a>
+        <a href="../niches/index.html">Niche Setups</a>
+        <a href="../index.html#pricing">Pricing</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get Pro — 19€</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="tool-wrap">
+    <div class="container">
+      <div class="section-head">
+        <div class="hero-pill">Free Browser Tool • 1920×1080 &amp; 1280×720 PNG</div>
+        <h1>Offline Channel Banner &amp; Thumbnail Frame Maker</h1>
+        <p>Create a matching Twitch/Kick Offline Banner (1920×1080) or drop any screenshot into a branded YouTube Thumbnail Frame (1280×720) — 100% locally.</p>
+      </div>
+
+      <div class="tool-grid">
+        <aside class="card-panel">
+          <div class="control-block">
+            <div class="control-label">1. Banner Mode</div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+              <button type="button" id="mode-offline" class="chip-btn active">Offline Banner (1920×1080)</button>
+              <button type="button" id="mode-thumb" class="chip-btn">YouTube Frame (1280×720)</button>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <div class="control-label">2. Text &amp; Optional Background</div>
+            <div class="fields-stack">
+              <div class="field-group">
+                <label for="f-channel">Channel / Badge Text</label>
+                <input id="f-channel" type="text" value="STREAMCRAFT" maxlength="26" />
+              </div>
+              <div class="field-group">
+                <label for="f-headline">Main Headline</label>
+                <input id="f-headline" type="text" value="CURRENTLY OFFLINE" maxlength="34" />
+              </div>
+              <div class="field-group">
+                <label for="f-sub">Schedule / Social Line</label>
+                <input id="f-sub" type="text" value="Live Mon • Wed • Fri at 19:00 CET — discord.gg/stream" maxlength="64" />
+              </div>
+              <div class="field-group">
+                <label for="f-upload">Optional Local Background Image (stays on your PC)</label>
+                <input id="f-upload" type="file" accept="image/*" style="color: var(--muted); font-size: 12.5px;" />
+              </div>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <div class="control-label">3. Visual Theme</div>
+            <div id="theme-picker" class="theme-grid"></div>
+          </div>
+        </aside>
+
+        <section class="card-panel">
+          <div class="preview-toolbar">
+            <div class="preview-meta">
+              <span id="frame-badge" class="tier-badge">FREE</span>
+              <strong id="frame-title">Minimal Glass — 1920 × 1080 Offline Banner</strong>
+            </div>
+          </div>
+          <div class="canvas-stage">
+            <canvas id="frame-canvas" width="1920" height="1080"></canvas>
+          </div>
+          <div id="frame-actions" style="display:flex; flex-wrap:wrap; gap:10px; margin-top:16px;"></div>
+          <p id="frame-feedback" class="feedback-line" aria-live="polite"></p>
+
+          <div class="promo-strip">
+            <div>
+              <strong>Complete your channel branding with 42 animated OBS widgets + 6 Chat CSS packs</strong>
+              <div style="color: var(--muted); font-size: 13.5px;">Starting Soon timers, Goal Bars, Webcam Frames &amp; Tickers matching every theme above (19€ one-time).</div>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Payhip (19€)</a>
+              <a href="https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">itch.io ($19)</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft Studio — <a href="./index.html">Browse All 8 Free Tools</a></span>
+      <a href="../index.html">Open OBS Widget Studio ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initThumbBannerMaker() {
+      const THEMES = [
+        { id: 'minimal-glass', name: 'Minimal Glass', tier: 'free', bg1: '#070b14', bg2: '#13203b', primary: '#38bdf8', secondary: '#a5f3fc', text: '#f8fafc', muted: '#94a3b8', radius: 28 },
+        { id: 'cyberpunk-neon', name: 'Cyberpunk Neon', tier: 'pro', bg1: '#080415', bg2: '#23093d', primary: '#ff2a85', secondary: '#00f5d4', text: '#fdf4ff', muted: '#c4b5fd', radius: 14 },
+        { id: 'cozy-lofi', name: 'Cozy Lofi Café', tier: 'pro', bg1: '#1a1310', bg2: '#332219', primary: '#f59e0b', secondary: '#fb923c', text: '#fef3c7', muted: '#d6c2b2', radius: 30 },
+        { id: 'rpg-fantasy', name: 'Obsidian RPG', tier: 'pro', bg1: '#0c0b0e', bg2: '#241a12', primary: '#d4af37', secondary: '#f97316', text: '#faf3e0', muted: '#bba98b', radius: 10 },
+        { id: 'retro-crt', name: 'Retro CRT Arcade', tier: 'pro', bg1: '#031007', bg2: '#092814', primary: '#22c55e', secondary: '#facc15', text: '#dcfce7', muted: '#86efac', radius: 8 },
+        { id: 'tactical-esports', name: 'Tactical Esports', tier: 'pro', bg1: '#090b10', bg2: '#240f17', primary: '#ef4444', secondary: '#f8fafc', text: '#ffffff', muted: '#9ca3af', radius: 4 }
+      ];
+
+      const state = {
+        mode: 'offline',
+        channel: 'STREAMCRAFT',
+        headline: 'CURRENTLY OFFLINE',
+        sub: 'Live Mon • Wed • Fri at 19:00 CET — discord.gg/stream',
+        themeId: 'minimal-glass',
+        uploadedImg: null
+      };
+
+      const canvas = document.getElementById('frame-canvas');
+      const ctx = canvas.getContext('2d');
+
+      function rr(c, x, y, w, h, r) {
+        c.beginPath();
+        c.moveTo(x + r, y); c.lineTo(x + w - r, y);
+        c.quadraticCurveTo(x + w, y, x + w, y + r); c.lineTo(x + w, y + h - r);
+        c.quadraticCurveTo(x + w, y + h, x + w - r, y + h); c.lineTo(x + r, y + h);
+        c.quadraticCurveTo(x, y + h, x, y + h - r); c.lineTo(x, y + r);
+        c.quadraticCurveTo(x, y, x + r, y); c.closePath();
+      }
+
+      function renderCanvas() {
+        const theme = THEMES.find((t) => t.id === state.themeId) || THEMES[0];
+        const W = state.mode === 'offline' ? 1920 : 1280;
+        const H = state.mode === 'offline' ? 1080 : 720;
+        canvas.width = W;
+        canvas.height = H;
+
+        const bg = ctx.createLinearGradient(0, 0, W, H);
+        bg.addColorStop(0, theme.bg1);
+        bg.addColorStop(1, theme.bg2);
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+
+        if (state.uploadedImg) {
+          const img = state.uploadedImg;
+          const scale = Math.max(W / img.width, H / img.height);
+          const dw = img.width * scale;
+          const dh = img.height * scale;
+          ctx.drawImage(img, (W - dw) / 2, (H - dh) / 2, dw, dh);
+          ctx.fillStyle = state.mode === 'offline' ? 'rgba(6, 9, 18, 0.72)' : 'rgba(6, 9, 18, 0.25)';
+          ctx.fillRect(0, 0, W, H);
+        } else {
+          const g1 = ctx.createRadialGradient(W * 0.5, H * 0.45, 20, W * 0.5, H * 0.5, W * 0.55);
+          g1.addColorStop(0, theme.primary + '36');
+          g1.addColorStop(1, 'transparent');
+          ctx.fillStyle = g1;
+          ctx.fillRect(0, 0, W, H);
+        }
+
+        // Outer glowing frame border
+        const pad = state.mode === 'offline' ? 42 : 22;
+        rr(ctx, pad, pad, W - pad * 2, H - pad * 2, theme.radius);
+        ctx.lineWidth = state.mode === 'offline' ? 6 : 8;
+        ctx.strokeStyle = theme.primary;
+        ctx.stroke();
+
+        if (state.mode === 'offline') {
+          // Centered frosted panel
+          const cw = 1240;
+          const ch = 460;
+          const cx = (W - cw) / 2;
+          const cy = (H - ch) / 2;
+          rr(ctx, cx, cy, cw, ch, theme.radius);
+          ctx.fillStyle = 'rgba(8, 12, 22, 0.78)';
+          ctx.fill();
+          ctx.lineWidth = 2;
+          ctx.strokeStyle = theme.secondary + '88';
+          ctx.stroke();
+
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillStyle = theme.secondary;
+          ctx.font = '800 28px "Segoe UI", system-ui, sans-serif';
+          ctx.fillText((state.channel || 'STREAMCRAFT').toUpperCase(), W / 2, cy + 92);
+
+          ctx.fillStyle = theme.text;
+          ctx.font = '900 88px "Segoe UI", system-ui, sans-serif';
+          ctx.fillText((state.headline || 'CURRENTLY OFFLINE').toUpperCase(), W / 2, cy + 220, cw - 100);
+
+          ctx.fillStyle = theme.muted;
+          ctx.font = '600 32px "Segoe UI", system-ui, sans-serif';
+          ctx.fillText(state.sub || '', W / 2, cy + 344, cw - 120);
+        } else {
+          // Thumbnail corner badge + bottom subtle strip
+          rr(ctx, 48, 44, 340, 56, 999);
+          ctx.fillStyle = theme.primary;
+          ctx.fill();
+          ctx.fillStyle = '#050a14';
+          ctx.font = '900 24px "Segoe UI", system-ui, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText((state.channel || 'NEW VIDEO').toUpperCase(), 218, 72, 300);
+
+          if (state.headline.trim()) {
+            const stripH = 116;
+            const gradStrip = ctx.createLinearGradient(0, H - stripH - 22, 0, H - 22);
+            gradStrip.addColorStop(0, 'transparent');
+            gradStrip.addColorStop(1, 'rgba(5, 8, 16, 0.9)');
+            ctx.fillStyle = gradStrip;
+            ctx.fillRect(26, H - stripH - 22, W - 52, stripH);
+
+            ctx.textAlign = 'left';
+            ctx.fillStyle = theme.text;
+            ctx.font = '900 54px "Segoe UI", system-ui, sans-serif';
+            ctx.fillText(state.headline.toUpperCase(), 54, H - 72, W - 110);
+          }
+        }
+
+        if (theme.tier === 'pro') {
+          ctx.save();
+          ctx.translate(W / 2, H / 2);
+          ctx.rotate(-0.22);
+          const bw = state.mode === 'offline' ? 620 : 460;
+          const bh = state.mode === 'offline' ? 78 : 60;
+          rr(ctx, -bw / 2, -bh / 2, bw, bh, 40);
+          ctx.fillStyle = 'rgba(8, 11, 18, 0.8)';
+          ctx.fill();
+          ctx.strokeStyle = 'rgba(245, 158, 11, 0.9)';
+          ctx.lineWidth = 3;
+          ctx.stroke();
+          ctx.fillStyle = '#fcd34d';
+          ctx.font = '900 ' + (state.mode === 'offline' ? 30 : 22) + 'px "Segoe UI", system-ui, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText('PRO PREVIEW • STREAMCRAFT', 0, 0);
+          ctx.restore();
+        }
+      }
+
+      function renderControls() {
+        const theme = THEMES.find((t) => t.id === state.themeId) || THEMES[0];
+        const badge = document.getElementById('frame-badge');
+        badge.textContent = theme.tier === 'free' ? 'FREE' : 'PRO';
+        badge.className = 'tier-badge ' + (theme.tier === 'pro' ? 'pro' : '');
+        const desc = state.mode === 'offline' ? '1920 × 1080 Offline Banner' : '1280 × 720 Thumbnail Frame';
+        document.getElementById('frame-title').textContent = theme.name + ' — ' + desc;
+
+        const act = document.getElementById('frame-actions');
+        act.innerHTML = '';
+        if (theme.tier === 'free') {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'btn btn-primary';
+          btn.textContent = 'Download PNG — Free';
+          btn.addEventListener('click', () => {
+            const a = document.createElement('a');
+            a.href = canvas.toDataURL('image/png');
+            a.download = 'streamcraft-' + state.mode + '.png';
+            a.click();
+            document.getElementById('frame-feedback').textContent = 'Downloaded ' + desc + ' PNG!';
+          });
+          act.appendChild(btn);
+        } else {
+          const buy = document.createElement('a');
+          buy.href = 'https://payhip.com/b/7YU1j';
+          buy.target = '_blank';
+          buy.rel = 'noopener noreferrer';
+          buy.className = 'btn btn-pro';
+          buy.textContent = 'Unlock All 6 Themes + 42 OBS Widgets (19€)';
+          act.appendChild(buy);
+        }
+      }
+
+      function renderThemes() {
+        const host = document.getElementById('theme-picker');
+        host.innerHTML = '';
+        THEMES.forEach((th) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'theme-btn ' + (state.themeId === th.id ? 'active' : '');
+          b.innerHTML = '<div class="theme-top"><span class="swatch" style="background:linear-gradient(135deg,' + th.primary + ',' + th.secondary + ')"></span><span class="tier-tag ' + th.tier + '">' + th.tier.toUpperCase() + '</span></div><span class="theme-name">' + th.name + '</span>';
+          b.addEventListener('click', () => { state.themeId = th.id; renderThemes(); renderControls(); renderCanvas(); });
+          host.appendChild(b);
+        });
+      }
+
+      const offBtn = document.getElementById('mode-offline');
+      const thBtn = document.getElementById('mode-thumb');
+      offBtn.addEventListener('click', () => {
+        state.mode = 'offline';
+        offBtn.classList.add('active'); thBtn.classList.remove('active');
+        if (state.headline === 'EPIC CLUTCH MOMENT') {
+          state.headline = 'CURRENTLY OFFLINE';
+          document.getElementById('f-headline').value = state.headline;
+        }
+        renderControls(); renderCanvas();
+      });
+      thBtn.addEventListener('click', () => {
+        state.mode = 'thumbnail';
+        thBtn.classList.add('active'); offBtn.classList.remove('active');
+        if (state.headline === 'CURRENTLY OFFLINE') {
+          state.headline = 'EPIC CLUTCH MOMENT';
+          document.getElementById('f-headline').value = state.headline;
+        }
+        renderControls(); renderCanvas();
+      });
+
+      document.getElementById('f-channel').addEventListener('input', (e) => { state.channel = e.target.value; renderCanvas(); });
+      document.getElementById('f-headline').addEventListener('input', (e) => { state.headline = e.target.value; renderCanvas(); });
+      document.getElementById('f-sub').addEventListener('input', (e) => { state.sub = e.target.value; renderCanvas(); });
+      document.getElementById('f-upload').addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          const im = new Image();
+          im.onload = () => { state.uploadedImg = im; renderCanvas(); };
+          im.src = reader.result;
+        };
+        reader.readAsDataURL(file);
+      });
+
+      renderThemes();
+      renderControls();
+      renderCanvas();
+    })();
+  </script>
+</body>
+</html>

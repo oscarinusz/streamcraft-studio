@@ -149,8 +149,10 @@ async function main() {
 
   if (!dryRun) {
     fs.mkdirSync(DOCS_DIR, { recursive: true });
-    fs.writeFileSync(STATUS_FILE, JSON.stringify(statusPayload, null, 2) + '\n', 'utf8');
-    console.log(`[Engine] Heartbeat written to ${STATUS_FILE}`);
+    const serialized = JSON.stringify(statusPayload, null, 2) + '\n';
+    fs.writeFileSync(STATUS_FILE, serialized, 'utf8');
+    fs.writeFileSync(path.join(ROOT, 'status.json'), serialized, 'utf8');
+    console.log(`[Engine] Heartbeat written to ${STATUS_FILE} and root status.json`);
   } else {
     console.log('[Engine] Dry-run complete. No files modified.');
   }

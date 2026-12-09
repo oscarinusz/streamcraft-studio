@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OBS Bitrate, Twitch/Kick Earnings, Subathon &amp; Sponsorship Calculators | StreamCraft Studio</title>
+  <meta name="description" content="Free 4-in-1 streamer calculator suite: OBS Bitrate &amp; Encoder calculator, Twitch vs Kick vs YouTube revenue estimator, Subathon runtime calculator, and Sponsorship rate card." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/tools/stream-calculators.html" />
+  <meta property="og:title" content="4-in-1 Streamer &amp; OBS Calculators — StreamCraft Studio" />
+  <meta property="og:description" content="Calculate optimal OBS bitrate, platform revenue splits, subathon hours, and sponsor rates instantly." />
+  <meta property="og:image" content="https://oscarinusz.github.io/streamcraft-studio/assets/og-banner.png" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .tool-wrap { padding: 42px 0 64px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 24px; }
+    .tab-btn {
+      padding: 10px 18px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--muted);
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .tab-btn.active {
+      background: rgba(56, 189, 248, 0.16);
+      border-color: var(--accent);
+      color: var(--text);
+    }
+    .calc-panel { display: none; max-width: 960px; margin: 0 auto; }
+    .calc-panel.active { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .result-box {
+      padding: 20px;
+      border-radius: 14px;
+      background: #060912;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .big-num { font-size: 36px; font-weight: 900; color: var(--accent); line-height: 1.1; }
+    .kv-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+      font-size: 14px;
+    }
+    .kv-row span { color: var(--muted); }
+    .promo-strip {
+      max-width: 960px;
+      margin: 28px auto 0;
+      padding: 20px 24px;
+      border-radius: 14px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    @media (max-width: 860px) { .calc-panel.active { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">StreamCraft <small>Tools</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html#studio">Widget Studio</a>
+        <a href="./index.html">Free Tools</a>
+        <a href="../niches/index.html">Niche Setups</a>
+        <a href="../index.html#pricing">Pricing</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get Pro — 19€</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="tool-wrap">
+    <div class="container">
+      <div class="section-head">
+        <div class="hero-pill">4 Free Browser Calculators • Zero Sign-Up</div>
+        <h1>Streamer &amp; OBS Calculators Suite</h1>
+        <p>Dial in zero-drop OBS encoder settings, compare platform payouts, plan your Subathon clock, and price sponsorships accurately.</p>
+      </div>
+
+      <div class="tabs" id="calc-tabs">
+        <button type="button" class="tab-btn active" data-tab="obs">1. OBS Bitrate &amp; Encoder</button>
+        <button type="button" class="tab-btn" data-tab="earnings">2. Twitch vs. Kick vs. YouTube</button>
+        <button type="button" class="tab-btn" data-tab="subathon">3. Subathon Duration</button>
+        <button type="button" class="tab-btn" data-tab="sponsor">4. Sponsorship Rate Card</button>
+      </div>
+
+      <!-- Tab 1: OBS Bitrate -->
+      <section id="tab-obs" class="card-panel calc-panel active">
+        <div class="fields-stack">
+          <div class="field-group">
+            <label for="obs-upload">Upload Speed (Mbps)</label>
+            <input id="obs-upload" type="number" min="1" max="1000" value="20" />
+          </div>
+          <div class="field-row">
+            <div class="field-group">
+              <label for="obs-platform">Platform</label>
+              <select id="obs-platform">
+                <option value="twitch">Twitch (Max ~8000 kbps)</option>
+                <option value="youtube">YouTube Live</option>
+                <option value="kick">Kick</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="obs-res">Output Resolution</label>
+              <select id="obs-res">
+                <option value="720">1280 × 720 (720p)</option>
+                <option value="936">1664 × 936 (936p)</option>
+                <option value="1080" selected>1920 × 1080 (1080p)</option>
+                <option value="1440">2560 × 1440 (1440p)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field-group">
+              <label for="obs-fps">Frame Rate</label>
+              <select id="obs-fps">
+                <option value="30">30 FPS</option>
+                <option value="60" selected>60 FPS</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="obs-gpu">Encoder Hardware</label>
+              <select id="obs-gpu">
+                <option value="nvenc">NVIDIA NVENC H.264</option>
+                <option value="amd">AMD AMF HW</option>
+                <option value="x264">CPU x264</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="result-box">
+          <div style="font-size:12px; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted);">Recommended OBS Video Bitrate</div>
+          <div id="obs-bitrate-out" class="big-num">6000 kbps</div>
+          <div class="kv-row"><span>Rate Control</span><strong id="obs-rc-out">CBR</strong></div>
+          <div class="kv-row"><span>Keyframe Interval</span><strong id="obs-kf-out">2 s</strong></div>
+          <div class="kv-row"><span>Preset / Profile</span><strong id="obs-preset-out">P5 Slow (Good Quality) • High</strong></div>
+          <div class="kv-row"><span>Audio Bitrate</span><strong id="obs-audio-out">160 kbps</strong></div>
+          <p id="obs-note-out" style="color:var(--muted); font-size:13px; margin-top:4px;"></p>
+        </div>
+      </section>
+
+      <!-- Tab 2: Earnings -->
+      <section id="tab-earnings" class="card-panel calc-panel">
+        <div class="fields-stack">
+          <div class="field-row">
+            <div class="field-group">
+              <label for="earn-subs">Monthly Paid Subs</label>
+              <input id="earn-subs" type="number" min="0" max="100000" value="120" />
+            </div>
+            <div class="field-group">
+              <label for="earn-ccv">Avg Concurrent Viewers</label>
+              <input id="earn-ccv" type="number" min="0" max="500000" value="45" />
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field-group">
+              <label for="earn-tips">Monthly Tips / Bits / Superchats ($)</label>
+              <input id="earn-tips" type="number" min="0" max="100000" value="180" />
+            </div>
+            <div class="field-group">
+              <label for="earn-hours">Hours Streamed / Month</label>
+              <input id="earn-hours" type="number" min="1" max="744" value="60" />
+            </div>
+          </div>
+          <p style="color:var(--muted); font-size:12.5px;">Estimates assume standard $4.99 Tier-1 sub pricing (~50/50 Twitch Affiliate, ~95/5 Kick, ~70/30 YouTube) plus approximate ad RPM ranges. Actual payouts vary by region and Partner tier.</p>
+        </div>
+        <div class="result-box">
+          <div style="font-size:12px; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted);">Estimated Net Monthly Creator Payout</div>
+          <div class="kv-row"><span>Twitch (50/50 + Ads + Tips)</span><strong id="out-twitch" style="color:#c084fc;">$0</strong></div>
+          <div class="kv-row"><span>Kick (95/5 Sub Split + Tips)</span><strong id="out-kick" style="color:#4ade80;">$0</strong></div>
+          <div class="kv-row"><span>YouTube Live (70/30 + Ads + Tips)</span><strong id="out-yt" style="color:#f87171;">$0</strong></div>
+          <div style="margin-top:8px; padding-top:10px; border-top:1px solid var(--border); font-size:13px; color:var(--muted);">
+            Tip: Boost average donations &amp; subs visibly with our <a href="../index.html?widget=goal-bar#studio" style="color:var(--accent);">Free Transparent Goal Bar</a>.
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab 3: Subathon -->
+      <section id="tab-subathon" class="card-panel calc-panel">
+        <div class="fields-stack">
+          <div class="field-row">
+            <div class="field-group">
+              <label for="sub-start">Starting Hours</label>
+              <input id="sub-start" type="number" min="0" max="200" value="4" />
+            </div>
+            <div class="field-group">
+              <label for="sub-mins">Minutes Added per Sub</label>
+              <input id="sub-mins" type="number" min="1" max="120" value="5" />
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field-group">
+              <label for="sub-count">Expected Total Subs</label>
+              <input id="sub-count" type="number" min="0" max="50000" value="80" />
+            </div>
+            <div class="field-group">
+              <label for="sub-cap">Max Hard Cap (Hours, 0 = none)</label>
+              <input id="sub-cap" type="number" min="0" max="1000" value="24" />
+            </div>
+          </div>
+        </div>
+        <div class="result-box">
+          <div style="font-size:12px; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted);">Projected Subathon Runtime</div>
+          <div id="sub-total-out" class="big-num">10h 40m</div>
+          <div class="kv-row"><span>Added Sub Time</span><strong id="sub-added-out">+6h 40m</strong></div>
+          <div class="kv-row"><span>Estimated Gross Sub Value</span><strong id="sub-rev-out">$400</strong></div>
+          <a id="launch-subathon-btn" href="../index.html?widget=subathon-timer&theme=minimal-glass#studio" class="btn btn-primary btn-sm" style="margin-top:8px;">Open Subathon Timer Widget →</a>
+        </div>
+      </section>
+
+      <!-- Tab 4: Sponsorship -->
+      <section id="tab-sponsor" class="card-panel calc-panel">
+        <div class="fields-stack">
+          <div class="field-row">
+            <div class="field-group">
+              <label for="sp-ccv">Average Live Viewers (CCV)</label>
+              <input id="sp-ccv" type="number" min="5" max="200000" value="75" />
+            </div>
+            <div class="field-group">
+              <label for="sp-vod">Avg 30-Day VOD / Clip Views</label>
+              <input id="sp-vod" type="number" min="0" max="5000000" value="2500" />
+            </div>
+          </div>
+          <div class="field-group">
+            <label for="sp-niche">Content Category</label>
+            <select id="sp-niche">
+              <option value="1.0">Gaming / Variety (1.0×)</option>
+              <option value="1.35">Tech / Dev / Hardware (1.35×)</option>
+              <option value="1.5">Finance / SaaS / Productivity (1.5×)</option>
+              <option value="0.9">IRL / Just Chatting (0.9×)</option>
+            </select>
+          </div>
+        </div>
+        <div class="result-box">
+          <div style="font-size:12px; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted);">Suggested Creator Rate Card</div>
+          <div id="sp-hourly-out" class="big-num">$75 – $130 / hr</div>
+          <div class="kv-row"><span>60-Sec Stream Shoutout + Link</span><strong id="sp-shout-out">$60 – $110</strong></div>
+          <div class="kv-row"><span>2-Hour Sponsored Integration</span><strong id="sp-full-out">$150 – $260</strong></div>
+          <p style="color:var(--muted); font-size:12.5px;">Present sponsors cleanly using our <a href="../index.html?widget=live-ticker#studio" style="color:var(--accent);">Broadcast Live Ticker</a> or Twitch Panel banners.</p>
+        </div>
+      </section>
+
+      <div class="promo-strip">
+        <div>
+          <strong>Look like a top-1% partner before pitching sponsors</strong>
+          <div style="color: var(--muted); font-size: 13.5px;">Grab all 42 animated OBS HTML widgets + 6 StreamElements Chat CSS packs in 6 matching themes for 19€.</div>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Payhip (19€)</a>
+          <a href="https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">itch.io ($19)</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft Studio — <a href="./index.html">More Free Creator Tools</a></span>
+      <a href="../index.html">Open OBS Widget Studio ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initCalculators() {
+      // Tab switching
+      document.querySelectorAll('#calc-tabs .tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#calc-tabs .tab-btn').forEach((b) => b.classList.remove('active'));
+          document.querySelectorAll('.calc-panel').forEach((p) => p.classList.remove('active'));
+          btn.classList.add('active');
+          document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+        });
+      });
+
+      function updateObs() {
+        const uploadMbps = Math.max(1, Number(document.getElementById('obs-upload').value) || 10);
+        const platform = document.getElementById('obs-platform').value;
+        const res = Number(document.getElementById('obs-res').value);
+        const fps = Number(document.getElementById('obs-fps').value);
+        const gpu = document.getElementById('obs-gpu').value;
+
+        const targetTable = {
+          '720_30': 3000, '720_60': 4500,
+          '936_30': 4500, '936_60': 6000,
+          '1080_30': 4500, '1080_60': 6000,
+          '1440_30': 9000, '1440_60': 13500
+        };
+        let target = targetTable[res + '_' + fps] || 6000;
+        if (platform === 'twitch') target = Math.min(target, 7800);
+        if (platform === 'kick') target = Math.min(target, 8000);
+
+        const safeMaxKbps = Math.floor(uploadMbps * 1000 * 0.72);
+        const finalBitrate = Math.max(1500, Math.min(target, safeMaxKbps));
+
+        document.getElementById('obs-bitrate-out').textContent = finalBitrate + ' kbps';
+        document.getElementById('obs-preset-out').textContent =
+          gpu === 'nvenc' ? 'P5 Slow (Good Quality) • High' : gpu === 'amd' ? 'Quality • High' : 'veryfast / faster • High';
+        document.getElementById('obs-audio-out').textContent = finalBitrate >= 4500 ? '160 kbps (AAC)' : '128 kbps (AAC)';
+
+        let note = 'Safe headroom left for game ping (' + uploadMbps + ' Mbps upload).';
+        if (finalBitrate < target) {
+          note = 'Capped by upload speed. Consider 720p60 or 936p60 for crisper motion.';
+        } else if (platform === 'twitch' && res === 1440) {
+          note = 'Twitch caps H.264 ingest near 8000 kbps; 936p60 or 1080p60 looks sharpest.';
+        }
+        document.getElementById('obs-note-out').textContent = note;
+      }
+
+      function updateEarnings() {
+        const subs = Math.max(0, Number(document.getElementById('earn-subs').value) || 0);
+        const ccv = Math.max(0, Number(document.getElementById('earn-ccv').value) || 0);
+        const tips = Math.max(0, Number(document.getElementById('earn-tips').value) || 0);
+        const hrs = Math.max(1, Number(document.getElementById('earn-hours').value) || 1);
+
+        const adImpressions = ccv * hrs * 2;
+        const twitchAds = (adImpressions / 1000) * 3.5;
+        const ytAds = (adImpressions / 1000) * 4.5;
+
+        const twitchTotal = Math.round(subs * 2.49 + tips + twitchAds);
+        const kickTotal = Math.round(subs * 4.74 + tips);
+        const ytTotal = Math.round(subs * 3.49 + tips + ytAds);
+
+        document.getElementById('out-twitch').textContent = '$' + twitchTotal.toLocaleString();
+        document.getElementById('out-kick').textContent = '$' + kickTotal.toLocaleString();
+        document.getElementById('out-yt').textContent = '$' + ytTotal.toLocaleString();
+      }
+
+      function updateSubathon() {
+        const startH = Math.max(0, Number(document.getElementById('sub-start').value) || 0);
+        const minsPerSub = Math.max(1, Number(document.getElementById('sub-mins').value) || 1);
+        const subs = Math.max(0, Number(document.getElementById('sub-count').value) || 0);
+        const capH = Math.max(0, Number(document.getElementById('sub-cap').value) || 0);
+
+        const addedMins = subs * minsPerSub;
+        let totalMins = startH * 60 + addedMins;
+        if (capH > 0) totalMins = Math.min(totalMins, capH * 60);
+
+        const th = Math.floor(totalMins / 60);
+        const tm = Math.round(totalMins % 60);
+        const ah = Math.floor(addedMins / 60);
+        const am = Math.round(addedMins % 60);
+
+        document.getElementById('sub-total-out').textContent = th + 'h ' + tm + 'm';
+        document.getElementById('sub-added-out').textContent = '+' + ah + 'h ' + am + 'm';
+        document.getElementById('sub-rev-out').textContent = '$' + Math.round(subs * 4.99).toLocaleString();
+      }
+
+      function updateSponsor() {
+        const ccv = Math.max(1, Number(document.getElementById('sp-ccv').value) || 1);
+        const vod = Math.max(0, Number(document.getElementById('sp-vod').value) || 0);
+        const mult = Number(document.getElementById('sp-niche').value) || 1;
+
+        const baseLow = Math.max(25, Math.round((ccv * 0.85 + vod * 0.008) * mult));
+        const baseHigh = Math.max(45, Math.round(baseLow * 1.65));
+
+        document.getElementById('sp-hourly-out').textContent = '$' + baseLow + ' – $' + baseHigh + ' / hr';
+        document.getElementById('sp-shout-out').textContent = '$' + Math.round(baseLow * 0.8) + ' – $' + Math.round(baseHigh * 0.85);
+        document.getElementById('sp-full-out').textContent = '$' + (baseLow * 2) + ' – $' + (baseHigh * 2);
+      }
+
+      ['obs-upload', 'obs-platform', 'obs-res', 'obs-fps', 'obs-gpu'].forEach((id) => {
+        document.getElementById(id).addEventListener('input', updateObs);
+        document.getElementById(id).addEventListener('change', updateObs);
+      });
+      ['earn-subs', 'earn-ccv', 'earn-tips', 'earn-hours'].forEach((id) => {
+        document.getElementById(id).addEventListener('input', updateEarnings);
+      });
+      ['sub-start', 'sub-mins', 'sub-count', 'sub-cap'].forEach((id) => {
+        document.getElementById(id).addEventListener('input', updateSubathon);
+      });
+      ['sp-ccv', 'sp-vod', 'sp-niche'].forEach((id) => {
+        document.getElementById(id).addEventListener('input', updateSponsor);
+        document.getElementById(id).addEventListener('change', updateSponsor);
+      });
+
+      updateObs();
+      updateEarnings();
+      updateSubathon();
+      updateSponsor();
+    })();
+  </script>
+</body>
+</html>

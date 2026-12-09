@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
+    <link>https://oscarinusz.github.io/streamcraft-studio/</link>
+    <description>Zero-lag local HTML OBS widgets, 8 free creator tools, and niche OBS setup guides.</description>
+    <lastBuildDate>Wed, 09 Dec 2026 15:28:13 GMT</lastBuildDate>
+    <item>
+      <title>Free Weekly Stream Schedule Card Maker (1920x1080 &amp; 1080x1080 PNG)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/stream-schedule-maker.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/stream-schedule-maker.html</guid>
+      <description>Create crisp weekly Mon-Sun stream schedule graphics for Twitch, Kick, Discord &amp; X.</description>
+    </item>
+    <item>
+      <title>Free Stream Deck &amp; OBS Hotkey Icon Maker (144x144 PNG + ZIP)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/stream-deck-icon-maker.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/stream-deck-icon-maker.html</guid>
+      <description>Generate matching 144x144 Stream Deck keys and download a 10-icon ZIP pack free.</description>
+    </item>
+    <item>
+      <title>Free Offline Channel Banner &amp; YouTube Thumbnail Frame Maker</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/youtube-thumbnail-frame-maker.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/youtube-thumbnail-frame-maker.html</guid>
+      <description>Build 1920x1080 Twitch/Kick offline screens and branded 1280x720 thumbnail frames.</description>
+    </item>
+    <item>
+      <title>Free Discord Server Banner &amp; Welcome Card Maker (960x540 PNG)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/discord-server-banner-maker.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/discord-server-banner-maker.html</guid>
+      <description>Create matching 960x540 Discord welcome and invite banners in seconds.</description>
+    </item>
+    <item>
+      <title>Free Twitch &amp; Kick Panel Banner Maker (640x200 PNG)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/twitch-panel-generator.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/twitch-panel-generator.html</guid>
+      <description>Create crisp matching profile panels in 6 themes and download PNGs or a 6-panel ZIP.</description>
+    </item>
+    <item>
+      <title>Free OBS Alert Sound Synthesizer (.WAV)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/obs-alert-sound-generator.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/obs-alert-sound-generator.html</guid>
+      <description>Synthesize royalty-free follower, sub, donation, raid &amp; 8-bit .WAV alerts in your browser.</description>
+    </item>
+    <item>
+      <title>4-in-1 OBS Bitrate, Earnings &amp; Subathon Calculators</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/stream-calculators.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/stream-calculators.html</guid>
+      <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
+    </item>
+    <item>
+      <title>Multistreaming OBS Overlay (Twitch + YouTube + Kick) Zero Clutter</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/minimal-kick-youtube-multistream.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/minimal-kick-youtube-multistream.html</guid>
+      <description>Stream to Twitch, YouTube, and Kick at once without branding lock-in using clean Minimal Glass overlays and multi-platform social pills.</description>
+    </item>
+    <item>
+      <title>Action RPG Gacha Stream OBS Overlay (Cyberpunk / Obsidian RPG)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/genshin-wuthering-anime-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/genshin-wuthering-anime-obs.html</guid>
+      <description>Track pull counts and pity goals cleanly with transparent OBS Goal Bars, Starting Soon timers, and sleek theme frames.</description>
+    </item>
+    <item>
+      <title>Amateur Esports Tournament &amp; Cast OBS Broadcast Package</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/counter-strike-esports-tournament.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/counter-strike-esports-tournament.html</guid>
+      <description>Run community tournaments on Twitch/YouTube with Tactical Esports Starting Soon countdowns, match tickers, and caster webcam frames.</description>
+    </item>
+    <item>
+      <title>VRChat &amp; Beat Saber Cyberpunk Neon OBS Overlay</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/vr-vrchat-cyberpunk-obs-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/vr-vrchat-cyberpunk-obs-overlay.html</guid>
+      <description>Frame mixed-reality VR feeds and Beat Saber runs with glowing Cyberpunk Neon webcam borders, chat boxes, and song tickers.</description>
+    </item>
+    <item>
+      <title>Nintendo Switch Capture Card OBS Overlay (Retro CRT / Neon)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/splatoon-retro-arcade-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/splatoon-retro-arcade-obs.html</guid>
+      <description>Clean OBS overlays tuned for Elgato / AverMedia Switch &amp; console captures at 1080p60.</description>
+    </item>
+    <item>
+      <title>Charity Stream OBS Donation Goal Bar &amp; Subathon Timer (Zero Fees)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/charity-marathon-obs-goal-bar.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/charity-marathon-obs-goal-bar.html</guid>
+      <description>Highlight charity fundraising progress, sponsor shoutouts, and marathon timers inside OBS with zero monthly platform cut.</description>
+    </item>
+    <item>
+      <title>Online Teaching &amp; Whiteboard OBS Overlay + Lower Third Ticker</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/educational-tutor-obs-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/educational-tutor-obs-overlay.html</guid>
+      <description>Look like a broadcast studio during live classes and webinars with Minimal Glass lower-third tickers, countdowns, and webcam frames.</description>
+    </item>
+    <item>
+      <title>Terraria Calamity &amp; Modded OBS Overlay (Retro CRT / RPG)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/terraria-retro-crt-obs-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/terraria-retro-crt-obs-overlay.html</guid>
+      <description>Keep Terraria&apos;s hotbar and boss health visible with clean Retro CRT or Obsidian RPG OBS widgets.</description>
+    </item>
+    <item>
+      <title>Language Learning &amp; Study Stream OBS Pomodoro &amp; Goal Bar</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/language-learning-study-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/language-learning-study-obs.html</guid>
+      <description>Show Anki card goals, study sprint timers, and cozy minimal frames for language-learning Twitch &amp; YouTube streams.</description>
+    </item>
+    <item>
+      <title>Sea of Thieves &amp; Adventure RPG OBS Overlay &amp; Gold Goal Bar</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/sea-of-thieves-rpg-obs-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/sea-of-thieves-rpg-obs-overlay.html</guid>
+      <description>Antique gold Obsidian RPG webcam frames, gold/commendation goal bars, and ember Starting Soon screens.</description>
+    </item>
+  </channel>
+</rss>

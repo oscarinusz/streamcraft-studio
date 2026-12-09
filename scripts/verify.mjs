@@ -82,6 +82,8 @@ function verifyDocsSiteToolsNichesAndSeo() {
   const requiredFiles = [
     path.join(DOCS_DIR, 'index.html'),
     path.join(DOCS_DIR, 'styles.css'),
+    path.join(DOCS_DIR, 'BingSiteAuth.xml'),
+    path.join(DOCS_DIR, 'googleabbc17fff21951fb.html'),
     path.join(DOCS_DIR, '.nojekyll'),
     path.join(DOCS_DIR, 'robots.txt'),
     path.join(DOCS_DIR, 'sitemap.xml'),
@@ -114,6 +116,33 @@ function verifyDocsSiteToolsNichesAndSeo() {
 
   const keyContent = fs.readFileSync(path.join(DOCS_DIR, `${STUDIO_CONFIG.indexNowKey}.txt`), 'utf8').trim();
   assert.equal(keyContent, STUDIO_CONFIG.indexNowKey, 'IndexNow key file content mismatch');
+
+  // Verify exact root mirrors so GitHub Pages from / works identically to /docs
+  const rootMirrorFiles = [
+    '.nojekyll',
+    'index.html',
+    'styles.css',
+    'BingSiteAuth.xml',
+    'googleabbc17fff21951fb.html',
+    `${STUDIO_CONFIG.indexNowKey}.txt`,
+    'sitemap.xml',
+    path.join('tools', 'index.html'),
+    path.join('niches', 'index.html'),
+  ];
+  for (const rel of rootMirrorFiles) {
+    const docsPath = path.join(DOCS_DIR, rel);
+    const rootPath = path.join(ROOT, rel);
+    assert.ok(fs.existsSync(rootPath), `Missing root mirror file: ${rootPath}`);
+    assert.equal(
+      fs.readFileSync(rootPath, 'utf8'),
+      fs.readFileSync(docsPath, 'utf8'),
+      `Root mirror differs from docs/: ${rel}`
+    );
+  }
+  const bingContent = fs.readFileSync(path.join(ROOT, 'BingSiteAuth.xml'), 'utf8');
+  assert.ok(bingContent.includes('D15DAE4F76613528EA2281BFBFBD9F89'), 'BingSiteAuth.xml missing code');
+  const gscFileContent = fs.readFileSync(path.join(ROOT, 'googleabbc17fff21951fb.html'), 'utf8');
+  assert.ok(gscFileContent.includes('googleabbc17fff21951fb.html'), 'googleabbc17fff21951fb.html invalid');
 
   for (const tf of [...toolFiles, path.join(DOCS_DIR, 'niches', 'index.html')]) {
     verifyInlineScriptsInHtml(tf);

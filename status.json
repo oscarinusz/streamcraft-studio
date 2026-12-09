@@ -1,0 +1,30 @@
+{
+  "brand": "StreamCraft Studio",
+  "version": "4.0.0",
+  "lastCloudRunUtc": "2026-12-09T15:28:18.019Z",
+  "lastPublishDate": "2026-12-09",
+  "publishedNichesCount": 64,
+  "queuedNichesRemaining": 36,
+  "totalStaticPages": 82,
+  "indexNow": {
+    "status": 202,
+    "submittedCount": 50
+  },
+  "endpoints": [
+    {
+      "url": "https://oscarinusz.github.io/streamcraft-studio/",
+      "status": 200,
+      "reachable": true
+    },
+    {
+      "url": "https://payhip.com/b/7YU1j",
+      "status": 403,
+      "reachable": true
+    },
+    {
+      "url": "https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets",
+      "status": 200,
+      "reachable": true
+    }
+  ]
+}

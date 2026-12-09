@@ -732,10 +732,12 @@ function compressFolderToZip(sourceDir, zipPath) {
 function build() {
   const niches = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'niches.json'), 'utf8'));
 
-  console.log('1/5 Building GitHub Pages site, tools, niches, multilingual hubs & SEO in docs/...');
+  console.log('1/5 Building GitHub Pages site, tools, niches, multilingual hubs & SEO in docs/ + root...');
   cleanDocsKeepingAssets();
   fs.copyFileSync(path.join(SITE_DIR, 'index.html'), path.join(DOCS_DIR, 'index.html'));
   fs.copyFileSync(path.join(SITE_DIR, 'styles.css'), path.join(DOCS_DIR, 'styles.css'));
+  fs.copyFileSync(path.join(SITE_DIR, 'BingSiteAuth.xml'), path.join(DOCS_DIR, 'BingSiteAuth.xml'));
+  fs.copyFileSync(path.join(SITE_DIR, 'googleabbc17fff21951fb.html'), path.join(DOCS_DIR, 'googleabbc17fff21951fb.html'));
   copyRecursive(SRC_DIR, path.join(DOCS_DIR, 'src'));
   copyRecursive(path.join(SITE_DIR, 'tools'), path.join(DOCS_DIR, 'tools'));
   fs.writeFileSync(path.join(DOCS_DIR, '.nojekyll'), '');
@@ -905,6 +907,36 @@ function build() {
         fs.copyFileSync(srcAsset, path.join(DOCS_DIR, 'assets', assetName));
       }
     }
+  }
+
+  // Sync generated public web artifacts to repo root too so GitHub Pages works from either / or /docs
+  const rootFiles = [
+    '.nojekyll',
+    'index.html',
+    'styles.css',
+    'BingSiteAuth.xml',
+    'googleabbc17fff21951fb.html',
+    `${STUDIO_CONFIG.indexNowKey}.txt`,
+    'robots.txt',
+    'sitemap.xml',
+    'feed.xml',
+    'llms.txt',
+    ...SEO_PAGES.map((p) => p.filename),
+  ];
+  for (const fileName of rootFiles) {
+    const srcFile = path.join(DOCS_DIR, fileName);
+    if (fs.existsSync(srcFile)) {
+      fs.copyFileSync(srcFile, path.join(ROOT, fileName));
+    }
+  }
+  if (fs.existsSync(path.join(DOCS_DIR, 'status.json'))) {
+    fs.copyFileSync(path.join(DOCS_DIR, 'status.json'), path.join(ROOT, 'status.json'));
+  }
+  for (const dirName of ['assets', 'tools', 'niches', 'es', 'pt', 'fr', 'de']) {
+    const srcSub = path.join(DOCS_DIR, dirName);
+    const destSub = path.join(ROOT, dirName);
+    fs.rmSync(destSub, { recursive: true, force: true });
+    copyRecursive(srcSub, destSub);
   }
 
   if (skipZips) {
