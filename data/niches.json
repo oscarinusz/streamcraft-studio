@@ -1982,5 +1982,67 @@
         "a": "Twitch, YouTube, X, Discord, TikTok & Instagram are built in."
       }
     ]
+  },
+  {
+    "slug": "overlays-obs-twitch-fr",
+    "title": "Overlays OBS Gratuits en Français — Widgets HTML Sans Lag",
+    "h1": "Overlays & Widgets OBS Gratuits en Français (Twitch, Kick, YouTube)",
+    "metaDescription": "Créez gratuitement vos écrans Starting Soon, barres d'objectifs, minuteurs Subathon et cadres webcam en HTML local pour OBS Studio.",
+    "category": "Platform",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1920 × 1080"
+    },
+    "presetQuery": "?widget=scene-screen&theme=minimal-glass#studio",
+    "tips": [
+      "Ajoutez votre fichier .html dans OBS via Source Navigateur -> Fichier local pour zéro latence.",
+      "Personnalisez vos textes en français directement dans le Studio avant téléchargement.",
+      "Débloquez les 6 thèmes complets (42 widgets + 6 CSS Chat) pour 19€ en paiement unique."
+    ],
+    "faqs": [
+      {
+        "q": "Est-ce compatible Twitch, Kick et YouTube ?",
+        "a": "Oui, tous nos widgets fonctionnent localement dans OBS Studio et Streamlabs."
+      },
+      {
+        "q": "Y a-t-il une version gratuite ?",
+        "a": "Oui, le thème Minimal Glass complet est 100% gratuit sans filigrane."
+      }
+    ]
+  },
+  {
+    "slug": "kostenlose-obs-overlays-deutsch",
+    "title": "Kostenlose OBS Overlays & Widgets (Deutsch, Ohne Abo)",
+    "h1": "Kostenlose OBS Studio Overlays & Widgets auf Deutsch",
+    "metaDescription": "Erstelle animierte Starting-Soon-Screens, Goal-Bars, Subathon-Timer und Webcam-Rahmen als lokale HTML-Dateien für OBS ohne monatliche Kosten.",
+    "category": "Platform",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=minimal-glass#studio",
+    "tips": [
+      "Lade die .html-Datei direkt als Lokale Datei in der OBS Browser-Quelle — ohne Cloud-Ausfälle.",
+      "Nutze unseren kostenlosen OBS-Bitrate-Rechner für ruckelfreie 1080p60-Streams.",
+      "Hol dir alle 6 Themes (42 HTML-Widgets + 6 StreamElements CSS) einmalig für 19€."
+    ],
+    "faqs": [
+      {
+        "q": "Brauche ich ein monatliches Abo?",
+        "a": "Nein, Minimal Glass ist kostenlos und Pro ist eine einmalige Zahlung von 19€."
+      },
+      {
+        "q": "Funktioniert es mit Streamlabs und OBS Studio?",
+        "a": "Ja, 100% kompatibel."
+      }
+    ]
   }
 ]

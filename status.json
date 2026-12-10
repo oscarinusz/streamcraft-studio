@@ -1,13 +1,13 @@
 {
   "brand": "StreamCraft Studio",
   "version": "4.0.0",
-  "lastCloudRunUtc": "2026-12-09T15:28:18.019Z",
-  "lastPublishDate": "2026-12-09",
-  "publishedNichesCount": 64,
-  "queuedNichesRemaining": 36,
-  "totalStaticPages": 82,
+  "lastCloudRunUtc": "2026-12-10T07:25:37.782Z",
+  "lastPublishDate": "2026-12-10",
+  "publishedNichesCount": 66,
+  "queuedNichesRemaining": 34,
+  "totalStaticPages": 84,
   "indexNow": {
-    "status": 202,
+    "status": 403,
     "submittedCount": 50
   },
   "endpoints": [

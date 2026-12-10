@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 8 free creator tools, and niche OBS setup guides.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 15:28:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:25:36 GMT</lastBuildDate>
     <item>
       <title>Free Weekly Stream Schedule Card Maker (1920x1080 &amp; 1080x1080 PNG)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/stream-schedule-maker.html</link>
@@ -46,6 +46,18 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/stream-calculators.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/tools/stream-calculators.html</guid>
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
+    </item>
+    <item>
+      <title>Kostenlose OBS Overlays &amp; Widgets (Deutsch, Ohne Abo)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/kostenlose-obs-overlays-deutsch.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/kostenlose-obs-overlays-deutsch.html</guid>
+      <description>Erstelle animierte Starting-Soon-Screens, Goal-Bars, Subathon-Timer und Webcam-Rahmen als lokale HTML-Dateien für OBS ohne monatliche Kosten.</description>
+    </item>
+    <item>
+      <title>Overlays OBS Gratuits en Français — Widgets HTML Sans Lag</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/overlays-obs-twitch-fr.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/overlays-obs-twitch-fr.html</guid>
+      <description>Créez gratuitement vos écrans Starting Soon, barres d&apos;objectifs, minuteurs Subathon et cadres webcam en HTML local pour OBS Studio.</description>
     </item>
     <item>
       <title>Multistreaming OBS Overlay (Twitch + YouTube + Kick) Zero Clutter</title>
@@ -94,18 +106,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/terraria-retro-crt-obs-overlay.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/terraria-retro-crt-obs-overlay.html</guid>
       <description>Keep Terraria&apos;s hotbar and boss health visible with clean Retro CRT or Obsidian RPG OBS widgets.</description>
-    </item>
-    <item>
-      <title>Language Learning &amp; Study Stream OBS Pomodoro &amp; Goal Bar</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/language-learning-study-obs.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/language-learning-study-obs.html</guid>
-      <description>Show Anki card goals, study sprint timers, and cozy minimal frames for language-learning Twitch &amp; YouTube streams.</description>
-    </item>
-    <item>
-      <title>Sea of Thieves &amp; Adventure RPG OBS Overlay &amp; Gold Goal Bar</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/sea-of-thieves-rpg-obs-overlay.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/sea-of-thieves-rpg-obs-overlay.html</guid>
-      <description>Antique gold Obsidian RPG webcam frames, gold/commendation goal bars, and ember Starting Soon screens.</description>
     </item>
   </channel>
 </rss>

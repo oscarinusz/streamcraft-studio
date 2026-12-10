@@ -22,7 +22,7 @@
 - [Français: Overlays OBS Gratuits et Widgets](https://oscarinusz.github.io/streamcraft-studio/fr/overlays-obs-gratuits.html)
 - [Deutsch: Kostenlose OBS Overlays & Widgets](https://oscarinusz.github.io/streamcraft-studio/de/kostenlose-obs-overlays.html)
 
-## Niche OBS Setup Guides (64)
+## Niche OBS Setup Guides (66)
 - [Niche Setups Directory](https://oscarinusz.github.io/streamcraft-studio/niches/index.html)
 - [Zero-Lag Valorant OBS Overlay & Tactical Esports HUD](https://oscarinusz.github.io/streamcraft-studio/niches/valorant-obs-overlay.html): Run a sharp Tactical Esports webcam frame, goal bar, and Starting Soon timer in OBS for Valorant without dropping a single in-game frame.
 - [Minecraft OBS Stream Overlay, Subathon Clock & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/minecraft-stream-overlay.html): Build a distraction-free Minecraft OBS overlay with transparent webcam borders, SMP event tickers, and zero-lag Starting Soon screens.
@@ -88,3 +88,5 @@
 - [Esports Tournament & Community Cast OBS Broadcast Pack](https://oscarinusz.github.io/streamcraft-studio/niches/counter-strike-esports-tournament.html): Run community tournaments on Twitch/YouTube with Tactical Esports Starting Soon countdowns, match tickers, and caster webcam frames.
 - [Action RPG & Gacha Stream OBS Pull Goal Bar & Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/genshin-wuthering-anime-obs.html): Track pull counts and pity goals cleanly with transparent OBS Goal Bars, Starting Soon timers, and sleek theme frames.
 - [Multistream OBS Overlay & Unified Social Rotator](https://oscarinusz.github.io/streamcraft-studio/niches/minimal-kick-youtube-multistream.html): Stream to Twitch, YouTube, and Kick at once without branding lock-in using clean Minimal Glass overlays and multi-platform social pills.
+- [Overlays & Widgets OBS Gratuits en Français (Twitch, Kick, YouTube)](https://oscarinusz.github.io/streamcraft-studio/niches/overlays-obs-twitch-fr.html): Créez gratuitement vos écrans Starting Soon, barres d'objectifs, minuteurs Subathon et cadres webcam en HTML local pour OBS Studio.
+- [Kostenlose OBS Studio Overlays & Widgets auf Deutsch](https://oscarinusz.github.io/streamcraft-studio/niches/kostenlose-obs-overlays-deutsch.html): Erstelle animierte Starting-Soon-Screens, Goal-Bars, Subathon-Timer und Webcam-Rahmen als lokale HTML-Dateien für OBS ohne monatliche Kosten.
