@@ -17,6 +17,8 @@ export const STUDIO_CONFIG = {
   links: {
     payhipPro: 'https://payhip.com/b/7YU1j',
     itchPro: 'https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets',
+    gameforgePayhip: 'https://payhip.com/b/ZMULl',
+    gameforgeItch: 'https://streamcraftstudio.itch.io/gameforge-kit-sfx-ui-pack',
     githubRepo: 'https://github.com/oscarinusz/streamcraft-studio',
     liveSiteUrl: 'https://oscarinusz.github.io/streamcraft-studio/',
     checkoutReady: true,
