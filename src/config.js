@@ -1,13 +1,13 @@
 /**
  * Central storefront & product configuration for StreamCraft Studio.
- * Wired with live GitHub Pages, Payhip, itch.io, IndexNow, and 8 free creator tools.
+ * Wired with live GitHub Pages, Payhip, itch.io, pure-hex IndexNow, 10 free tools, and GameForge Kit.
  */
 export const STUDIO_CONFIG = {
   brandName: 'StreamCraft Studio',
-  taglineEn: 'Zero-lag animated OBS Browser Source widgets & 8 free creator tools. Customize live, drop straight into OBS.',
-  taglineEs: 'Widgets animados para OBS sin lag y 8 herramientas gratis para creadores. Personaliza en vivo y arrastra directo a OBS.',
-  version: '4.0.0',
-  indexNowKey: 'sc8f4a29b7e14c6d92a5e3f018b4c7d2',
+  taglineEn: 'Zero-lag animated OBS Browser Source widgets & 10 free creator tools. Customize live, drop straight into OBS.',
+  taglineEs: 'Widgets animados para OBS sin lag y 10 herramientas gratis para creadores. Personaliza en vivo y arrastra directo a OBS.',
+  version: '5.0.0',
+  indexNowKey: 'a4f8c2e19b7d4063851a2e9c7f0b3d64',
   pricing: {
     freePrice: '0€',
     proBundlePrice: '19€',
@@ -30,6 +30,9 @@ export const STUDIO_CONFIG = {
     streamDeckIcons: './tools/stream-deck-icon-maker.html',
     thumbnailFrame: './tools/youtube-thumbnail-frame-maker.html',
     discordBanner: './tools/discord-server-banner-maker.html',
+    commandGenerator: './tools/twitch-command-generator.html',
+    titleTagGenerator: './tools/youtube-title-tag-generator.html',
+    gameforgeHub: './gameforge/index.html',
     nichesHub: './niches/index.html',
     esHub: './es/overlays-obs-gratis.html',
     ptHub: './pt/overlays-obs-gratis.html',

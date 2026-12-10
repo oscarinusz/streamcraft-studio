@@ -77,6 +77,8 @@ function verifyDocsSiteToolsNichesAndSeo() {
     path.join(DOCS_DIR, 'tools', 'stream-deck-icon-maker.html'),
     path.join(DOCS_DIR, 'tools', 'youtube-thumbnail-frame-maker.html'),
     path.join(DOCS_DIR, 'tools', 'discord-server-banner-maker.html'),
+    path.join(DOCS_DIR, 'tools', 'twitch-command-generator.html'),
+    path.join(DOCS_DIR, 'tools', 'youtube-title-tag-generator.html'),
   ];
 
   const requiredFiles = [
@@ -96,6 +98,8 @@ function verifyDocsSiteToolsNichesAndSeo() {
     path.join(DOCS_DIR, 'obs-cyberpunk-lofi-overlays.html'),
     path.join(DOCS_DIR, 'tools', 'index.html'),
     ...toolFiles,
+    path.join(DOCS_DIR, 'gameforge', 'index.html'),
+    path.join(DOCS_DIR, 'gameforge', 'ui-showcase.png'),
     path.join(DOCS_DIR, 'es', 'overlays-obs-gratis.html'),
     path.join(DOCS_DIR, 'pt', 'overlays-obs-gratis.html'),
     path.join(DOCS_DIR, 'fr', 'overlays-obs-gratuits.html'),
@@ -114,6 +118,8 @@ function verifyDocsSiteToolsNichesAndSeo() {
     }
   }
 
+  assert.match(STUDIO_CONFIG.indexNowKey, /^[a-f0-9]{32}$/, 'IndexNow key must be 32-char lowercase hex');
+  assert.ok(!fs.existsSync(path.join(ROOT, 'sc8f4a29b7e14c6d92a5e3f018b4c7d2.txt')), 'Stale IndexNow key still at root');
   const keyContent = fs.readFileSync(path.join(DOCS_DIR, `${STUDIO_CONFIG.indexNowKey}.txt`), 'utf8').trim();
   assert.equal(keyContent, STUDIO_CONFIG.indexNowKey, 'IndexNow key file content mismatch');
 
@@ -127,6 +133,7 @@ function verifyDocsSiteToolsNichesAndSeo() {
     `${STUDIO_CONFIG.indexNowKey}.txt`,
     'sitemap.xml',
     path.join('tools', 'index.html'),
+    path.join('gameforge', 'index.html'),
     path.join('niches', 'index.html'),
   ];
   for (const rel of rootMirrorFiles) {
@@ -144,7 +151,7 @@ function verifyDocsSiteToolsNichesAndSeo() {
   const gscFileContent = fs.readFileSync(path.join(ROOT, 'googleabbc17fff21951fb.html'), 'utf8');
   assert.ok(gscFileContent.includes('googleabbc17fff21951fb.html'), 'googleabbc17fff21951fb.html invalid');
 
-  for (const tf of [...toolFiles, path.join(DOCS_DIR, 'niches', 'index.html')]) {
+  for (const tf of [...toolFiles, path.join(DOCS_DIR, 'gameforge', 'index.html'), path.join(DOCS_DIR, 'niches', 'index.html')]) {
     verifyInlineScriptsInHtml(tf);
   }
 
@@ -158,6 +165,9 @@ function verifyDocsSiteToolsNichesAndSeo() {
   const sitemap = fs.readFileSync(path.join(DOCS_DIR, 'sitemap.xml'), 'utf8');
   assert.ok(sitemap.includes('tools/stream-schedule-maker.html'), 'sitemap missing schedule maker');
   assert.ok(sitemap.includes('tools/stream-deck-icon-maker.html'), 'sitemap missing stream deck maker');
+  assert.ok(sitemap.includes('tools/twitch-command-generator.html'), 'sitemap missing command generator');
+  assert.ok(sitemap.includes('tools/youtube-title-tag-generator.html'), 'sitemap missing title/tag generator');
+  assert.ok(sitemap.includes('gameforge/index.html'), 'sitemap missing gameforge showcase');
   assert.ok(sitemap.includes('fr/overlays-obs-gratuits.html'), 'sitemap missing FR hub');
   assert.ok(sitemap.includes('de/kostenlose-obs-overlays.html'), 'sitemap missing DE hub');
   assert.ok(sitemap.includes(`niches/${niches[0].slug}.html`), 'sitemap missing niche pages');
@@ -187,7 +197,7 @@ function verifyDocsSiteToolsNichesAndSeo() {
   }
 
   console.log(
-    `[PASS] GSC+Bing tags, IndexNow, 8 tools, ${niches.length} niches (+${queue.length} queued), 4 ES/PT/FR/DE hubs, sitemap/RSS/llms.txt & ${jsFiles.length} ES modules verified.`
+    `[PASS] GSC+Bing tags, IndexNow, 10 tools, GameForge, ${niches.length} niches (+${queue.length} queued), 4 ES/PT/FR/DE hubs, sitemap/RSS/llms.txt & ${jsFiles.length} ES modules verified.`
   );
 }
 

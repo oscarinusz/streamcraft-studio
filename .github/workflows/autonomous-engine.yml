@@ -24,6 +24,7 @@ jobs:
         run: node scripts/autonomous-publisher.mjs --skip-zips
 
       - name: Commit & Push Updated Pages / Heartbeat
+        id: push_step
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -31,6 +32,14 @@ jobs:
           if ! git diff --staged --quiet; then
             git commit -m "chore(auto): drip niche pages & refresh sitemap/status"
             git push
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
           else
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
             echo "No changes to push."
           fi
+
+      - name: Post-Deploy IndexNow Ping
+        if: steps.push_step.outputs.pushed == 'true'
+        run: |
+          sleep 55
+          node scripts/ping-indexnow.mjs || true

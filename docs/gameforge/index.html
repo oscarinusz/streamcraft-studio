@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GameForge Kit — 100 Game SFX (.WAV) + 60 HUD/UI Sprites (Free + $9 Pro)</title>
+  <meta name="description" content="Audition 18 real synthesized game SFX in your browser and download sample .WAV files free. Full GameForge Kit includes 100 44.1kHz WAV SFX + 60 transparent UI PNGs for Godot, Unity &amp; HTML5." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/gameforge/index.html" />
+  <meta property="og:title" content="GameForge Kit — 100 Game SFX (.WAV) + 60 UI Sprites (.PNG)" />
+  <meta property="og:description" content="Interactive HTML5 SFX auditioner + 3 cohesive Game UI themes (Sci-Fi Neon, Fantasy RPG Gold, Retro Arcade)." />
+  <meta property="og:image" content="https://oscarinusz.github.io/streamcraft-studio/gameforge/ui-showcase.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "GameForge Kit — 100 Game SFX + 60 UI Sprites",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Godot, Unity, Unreal, GameMaker, HTML5",
+    "offers": [
+      { "@type": "Offer", "price": "0", "priceCurrency": "USD", "name": "Free Starter (25 SFX + 15 UI PNG)" },
+      { "@type": "Offer", "price": "9", "priceCurrency": "USD", "name": "Pro Commercial Kit (100 SFX + 60 UI PNG)" }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #070a11;
+      --panel: rgba(16, 23, 39, 0.88);
+      --border: rgba(148, 163, 184, 0.2);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent2: #818cf8;
+      --green: #22c55e;
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 15% 10%, rgba(56, 189, 248, 0.14), transparent 40%), var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      line-height: 1.55;
+    }
+    .container { width: min(1180px, 92vw); margin: 0 auto; }
+    .topbar {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(7, 10, 17, 0.88); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 14px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 800; font-size: 18px; }
+    .mark { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 9px; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #05101e; font-weight: 900; font-size: 13px; }
+    .nav { display: flex; gap: 18px; }
+    .nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .nav a:hover { color: var(--text); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 10px 18px; border-radius: 10px; border: 1px solid transparent;
+      font-weight: 700; cursor: pointer; text-decoration: none; font-family: inherit; font-size: 14px;
+    }
+    .btn-sm { padding: 7px 12px; font-size: 12.5px; }
+    .btn-primary { background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #05101e; }
+    .btn-secondary { background: rgba(255,255,255,0.06); border-color: var(--border); color: var(--text); }
+    .btn-secondary:hover { border-color: var(--accent); }
+    .hero { padding: 52px 0 32px; text-align: center; }
+    .pill {
+      display: inline-block; padding: 5px 14px; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.34);
+      color: var(--accent); font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(30px, 4.6vw, 48px); line-height: 1.1; margin-bottom: 12px; }
+    .sub { max-width: 720px; margin: 0 auto 24px; color: var(--muted); font-size: 16px; }
+    .panel {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+      padding: 24px; margin-bottom: 28px;
+    }
+    .sfx-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
+    .sfx-card {
+      padding: 14px; border-radius: 12px; background: #050810; border: 1px solid var(--border);
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .sfx-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .cat-tag { font-size: 10.5px; font-weight: 800; color: var(--accent); text-transform: uppercase; letter-spacing: 0.08em; }
+    .sfx-name { font-weight: 700; font-size: 14.5px; }
+    .sfx-btns { display: flex; gap: 8px; }
+    .ui-img { width: 100%; border-radius: 12px; border: 1px solid var(--border); display: block; margin-top: 14px; }
+    .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 16px; }
+    .tier-box { padding: 22px; border-radius: 14px; background: rgba(255,255,255,0.03); border: 1px solid var(--border); }
+    .tier-box.pro { border-color: rgba(56, 189, 248, 0.5); }
+    .tier-box h3 { font-size: 20px; margin-bottom: 6px; }
+    .tier-box ul { padding-left: 18px; color: var(--muted); font-size: 14px; margin: 12px 0; }
+    .tier-box li { margin-bottom: 6px; }
+    .footer { border-top: 1px solid var(--border); padding: 22px 0; color: var(--muted); font-size: 13px; margin-top: 24px; }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .footer a { color: var(--accent); text-decoration: none; }
+    @media (max-width: 900px) { .sfx-grid { grid-template-columns: 1fr 1fr; } .compare-grid { grid-template-columns: 1fr; } .nav { display: none; } }
+    @media (max-width: 580px) { .sfx-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand">
+        <span class="mark">GF</span>
+        <span>GameForge <span style="color:var(--accent)">Kit</span></span>
+      </a>
+      <nav class="nav">
+        <a href="#sfx-player">Audition SFX</a>
+        <a href="#ui-preview">60 UI Sprites</a>
+        <a href="../tools/index.html">10 Streamer Tools</a>
+        <a href="../index.html">StreamCraft OBS</a>
+      </nav>
+      <a href="https://streamcraftstudio.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Creator Page on itch.io</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="pill">Godot • Unity • Unreal • GameMaker • HTML5</div>
+      <h1>GameForge Kit: 100 Game SFX + 60 UI Sprites</h1>
+      <p class="sub">
+        Audition 18 live browser-synthesized samples across all 6 SFX categories and download free .WAV samples below — zero login, zero royalties.
+      </p>
+      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px;">
+        <a href="#sfx-player" class="btn btn-primary">▶ Audition 18 Live SFX Samples</a>
+        <a href="#ui-preview" class="btn btn-secondary">Inspect 60 UI/HUD Sprites</a>
+      </div>
+    </section>
+
+    <section id="sfx-player" class="panel">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+        <div>
+          <h2 style="font-size:22px;">Interactive Game SFX Auditioner (44.1 kHz .WAV)</h2>
+          <p style="color:var(--muted); font-size:14px;">Click Play to preview or Download .WAV to drop a clean 16-bit PCM sample straight into Godot/Unity.</p>
+        </div>
+        <span id="sfx-feedback" style="color:#86efac; font-size:13px; font-weight:600;"></span>
+      </div>
+      <div id="sfx-grid" class="sfx-grid"></div>
+    </section>
+
+    <section id="ui-preview" class="panel">
+      <h2 style="font-size:22px; margin-bottom:6px;">60 Transparent RGBA HUD &amp; UI Elements (3 Complete Themes)</h2>
+      <p style="color:var(--muted); font-size:14px;">Health, Mana, XP &amp; Boss bars, 9-slice dialogue panels, inventory slots, 4 button states, transparent-center minimap frames, and 5 HUD icons in Sci-Fi Neon, Fantasy RPG Gold &amp; Retro Arcade.</p>
+      <img src="./ui-showcase.png" alt="GameForge Kit 60 UI Sprites across 3 themes" class="ui-img" />
+    </section>
+
+    <section class="panel">
+      <h2 style="font-size:22px;">Free Starter vs. Pro Commercial Kit</h2>
+      <div class="compare-grid">
+        <div class="tier-box">
+          <span class="cat-tag" style="color:#86efac;">CC0 PUBLIC DOMAIN — FREE</span>
+          <h3>GameForge Free Starter (40 Assets)</h3>
+          <ul>
+            <li>25 × 44.1 kHz 16-bit PCM .WAV SFX across all 6 categories</li>
+            <li>15 × Transparent RGBA UI PNGs (5 per theme)</li>
+            <li>CC0 license — safe for game jams &amp; commercial releases</li>
+          </ul>
+          <a href="#sfx-player" class="btn btn-secondary btn-sm">Download Free .WAV Samples Above ↑</a>
+        </div>
+        <div class="tier-box pro">
+          <span class="cat-tag" style="color:#fcd34d;">COMMERCIAL LICENSE — $9 / 9€</span>
+          <h3>GameForge Pro Complete Kit (160 Assets)</h3>
+          <ul>
+            <li>All 100 × 44.1 kHz .WAV SFX (UI, Coins, Combat, Movement, Sci-Fi, RPG)</li>
+            <li>All 60 × Transparent RGBA UI Sprites across 3 cohesive themes</li>
+            <li>Full royalty-free commercial license for unlimited games &amp; clients</li>
+          </ul>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <a href="https://streamcraftstudio.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Available on itch.io ($9)</a>
+            <a href="../index.html#studio" class="btn btn-secondary btn-sm">Explore StreamCraft OBS →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft &amp; GameForge Studio</span>
+      <a href="../tools/index.html">Browse 10 Free Creator Tools ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initGameForgeDemo() {
+      const SAMPLES = [
+        { id: 'ui-click', cat: '01 UI Clicks', name: 'Soft Menu Click', kind: 'sweep', dur: 0.07, f0: 920, f1: 480, w: 'sine', dec: 9 },
+        { id: 'ui-confirm', cat: '01 UI Clicks', name: 'Menu Confirm Chime', kind: 'notes', notes: [523.25, 783.99], seg: 0.08, w: 'sine' },
+        { id: 'ui-error', cat: '01 UI Clicks', name: 'Error Buzz', kind: 'notes', notes: [220, 165], seg: 0.09, w: 'square' },
+
+        { id: 'coin-classic', cat: '02 Coins & Pickups', name: 'Classic Coin', kind: 'notes', notes: [987.77, 1318.51], seg: 0.08, w: 'sine' },
+        { id: 'gem-sparkle', cat: '02 Coins & Pickups', name: 'Gem Sparkle', kind: 'notes', notes: [1046.5, 1318.51, 1567.98], seg: 0.065, w: 'triangle' },
+        { id: 'powerup-8bit', cat: '02 Coins & Pickups', name: '8-Bit Powerup', kind: 'notes', notes: [392, 523.25, 659.25, 783.99, 1046.5], seg: 0.065, w: 'square' },
+
+        { id: 'laser-light', cat: '03 Combat', name: 'Sci-Fi Laser Shot', kind: 'sweep', dur: 0.16, f0: 1350, f1: 220, w: 'sawtooth', dec: 5.5 },
+        { id: 'sword-slash', cat: '03 Combat', name: 'Sword Slash', kind: 'impact', dur: 0.18, f0: 820, nm: 0.58 },
+        { id: 'explosion', cat: '03 Combat', name: 'Retro Explosion', kind: 'impact', dur: 0.45, f0: 120, nm: 0.85 },
+
+        { id: 'jump', cat: '04 Movement', name: 'Platformer Jump', kind: 'sweep', dur: 0.17, f0: 260, f1: 720, w: 'sine', dec: 5 },
+        { id: 'double-jump', cat: '04 Movement', name: 'Double Jump Boost', kind: 'sweep', dur: 0.16, f0: 480, f1: 1080, w: 'triangle', dec: 5.5 },
+        { id: 'dash', cat: '04 Movement', name: 'Air Dash Whoosh', kind: 'impact', dur: 0.20, f0: 640, nm: 0.72 },
+
+        { id: 'radar-ping', cat: '05 Sci-Fi Alerts', name: 'Radar Ping', kind: 'notes', notes: [1318.51], seg: 0.22, w: 'sine' },
+        { id: 'door-unlock', cat: '05 Sci-Fi Alerts', name: 'Airlock Unlock', kind: 'notes', notes: [392, 587.33, 783.99], seg: 0.09, w: 'triangle' },
+        { id: 'warp-charge', cat: '05 Sci-Fi Alerts', name: 'Warp Charge', kind: 'sweep', dur: 0.5, f0: 180, f1: 1420, w: 'sawtooth', dec: 2.3 },
+
+        { id: 'level-up', cat: '06 RPG Magic', name: 'RPG Level Up', kind: 'notes', notes: [523.25, 659.25, 783.99, 1046.5], seg: 0.10, w: 'triangle' },
+        { id: 'heal-chime', cat: '06 RPG Magic', name: 'Heal Aura Chime', kind: 'notes', notes: [587.33, 739.99, 880, 1174.66], seg: 0.09, w: 'sine' },
+        { id: 'fireball', cat: '06 RPG Magic', name: 'Fireball Cast', kind: 'impact', dur: 0.36, f0: 380, nm: 0.72 }
+      ];
+
+      let actx = null;
+      const sr = 44100;
+
+      function oscVal(w, phase) {
+        if (w === 'triangle') return (2 / Math.PI) * Math.asin(Math.sin(phase));
+        if (w === 'square') return Math.sin(phase) >= 0 ? 1 : -1;
+        if (w === 'sawtooth') {
+          const t = (phase / (2 * Math.PI)) % 1;
+          return 2 * t - 1;
+        }
+        return Math.sin(phase);
+      }
+
+      function synth(spec) {
+        let out = [];
+        if (spec.kind === 'sweep') {
+          const n = Math.floor(sr * spec.dur);
+          let ph = 0;
+          for (let i = 0; i < n; i++) {
+            const t = i / n;
+            const freq = spec.f0 * Math.pow(spec.f1 / spec.f0, t);
+            ph += (2 * Math.PI * freq) / sr;
+            out.push(oscVal(spec.w, ph) * Math.exp(-t * spec.dec));
+          }
+        } else if (spec.kind === 'notes') {
+          const segN = Math.floor(sr * spec.seg);
+          spec.notes.forEach((freq) => {
+            let ph = 0;
+            for (let i = 0; i < segN; i++) {
+              const t = i / segN;
+              ph += (2 * Math.PI * freq) / sr;
+              const env = Math.min(1, t * 20) * Math.exp(-t * 3.8);
+              out.push((oscVal(spec.w, ph) + 0.2 * Math.sin(ph * 2)) * env);
+            }
+          });
+        } else {
+          const n = Math.floor(sr * spec.dur);
+          let ph = 0;
+          let lp = 0;
+          for (let i = 0; i < n; i++) {
+            const t = i / n;
+            const freq = Math.max(30, spec.f0 * Math.exp(-t * 4.5));
+            ph += (2 * Math.PI * freq) / sr;
+            const body = Math.sin(ph) * Math.exp(-t * 5.2);
+            lp = lp * 0.72 + (Math.random() * 2 - 1) * 0.28;
+            const burst = lp * Math.exp(-t * 4.2);
+            out.push(body * (1 - spec.nm) + burst * spec.nm);
+          }
+        }
+        const f32 = new Float32Array(out.length);
+        let peak = 0;
+        for (let i = 0; i < out.length; i++) peak = Math.max(peak, Math.abs(out[i]));
+        const g = peak > 1e-6 ? 0.88 / peak : 1;
+        for (let i = 0; i < out.length; i++) f32[i] = Math.max(-0.98, Math.min(0.98, out[i] * g));
+        return f32;
+      }
+
+      function playSpec(spec) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (!Ctx) return;
+        if (!actx) actx = new Ctx();
+        if (actx.state === 'suspended') actx.resume();
+        const samples = synth(spec);
+        const ab = actx.createBuffer(1, samples.length, sr);
+        ab.getChannelData(0).set(samples);
+        const src = actx.createBufferSource();
+        src.buffer = ab;
+        src.connect(actx.destination);
+        src.start();
+      }
+
+      function encodeWav(samples) {
+        const buf = new ArrayBuffer(44 + samples.length * 2);
+        const v = new DataView(buf);
+        function ws(o, s) { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); }
+        ws(0, 'RIFF'); v.setUint32(4, 36 + samples.length * 2, true);
+        ws(8, 'WAVE'); ws(12, 'fmt '); v.setUint32(16, 16, true);
+        v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+        v.setUint32(24, sr, true); v.setUint32(28, sr * 2, true);
+        v.setUint16(32, 2, true); v.setUint16(34, 16, true);
+        ws(36, 'data'); v.setUint32(40, samples.length * 2, true);
+        let off = 44;
+        for (let i = 0; i < samples.length; i++) {
+          const s = Math.max(-1, Math.min(1, samples[i]));
+          v.setInt16(off, s < 0 ? s * 0x8000 : s * 0x7fff, true);
+          off += 2;
+        }
+        return new Blob([buf], { type: 'audio/wav' });
+      }
+
+      const host = document.getElementById('sfx-grid');
+      SAMPLES.forEach((sp) => {
+        const card = document.createElement('div');
+        card.className = 'sfx-card';
+
+        const top = document.createElement('div');
+        top.className = 'sfx-top';
+        top.innerHTML = '<span class="cat-tag">' + sp.cat + '</span>';
+
+        const title = document.createElement('div');
+        title.className = 'sfx-name';
+        title.textContent = sp.name;
+
+        const btns = document.createElement('div');
+        btns.className = 'sfx-btns';
+
+        const pBtn = document.createElement('button');
+        pBtn.type = 'button';
+        pBtn.className = 'btn btn-secondary btn-sm';
+        pBtn.textContent = '▶ Play';
+        pBtn.addEventListener('click', () => {
+          playSpec(sp);
+          document.getElementById('sfx-feedback').textContent = 'Playing: ' + sp.name;
+        });
+
+        const dBtn = document.createElement('button');
+        dBtn.type = 'button';
+        dBtn.className = 'btn btn-primary btn-sm';
+        dBtn.textContent = 'DL .WAV';
+        dBtn.addEventListener('click', () => {
+          const blob = encodeWav(synth(sp));
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'gameforge-' + sp.id + '.wav';
+          a.click();
+          URL.revokeObjectURL(url);
+          document.getElementById('sfx-feedback').textContent = 'Downloaded gameforge-' + sp.id + '.wav';
+        });
+
+        btns.appendChild(pBtn);
+        btns.appendChild(dBtn);
+        card.appendChild(top);
+        card.appendChild(title);
+        card.appendChild(btns);
+        host.appendChild(card);
+      });
+    })();
+  </script>
+</body>
+</html>

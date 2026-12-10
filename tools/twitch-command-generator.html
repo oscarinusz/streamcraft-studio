@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Twitch, Nightbot &amp; StreamElements Command Generator | StreamCraft Studio</title>
+  <meta name="description" content="Generate 10 ready-to-paste Twitch chat commands (!socials, !discord, !lurk, !uptime, !schedule, !specs, !so, !subathon) for Nightbot, StreamElements &amp; Fossabot in 1 click." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/tools/twitch-command-generator.html" />
+  <meta property="og:title" content="Free Twitch &amp; Nightbot Chat Command Generator — StreamCraft Studio" />
+  <meta property="og:description" content="Instant Nightbot &amp; StreamElements !addcom command generator with 1-click Copy All." />
+  <meta property="og:image" content="https://oscarinusz.github.io/streamcraft-studio/assets/og-banner.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "StreamCraft Twitch Chat Command Generator",
+    "url": "https://oscarinusz.github.io/streamcraft-studio/tools/twitch-command-generator.html",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any Browser",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .tool-wrap { padding: 42px 0 64px; }
+    .tool-grid { display: grid; grid-template-columns: 380px 1fr; gap: 22px; align-items: start; }
+    .cmd-list { display: flex; flex-direction: column; gap: 10px; }
+    .cmd-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 11px 14px; border-radius: 11px; background: #050810; border: 1px solid var(--border);
+    }
+    .cmd-code {
+      font-family: 'Cascadia Mono', 'Consolas', monospace;
+      font-size: 12.5px; color: #7dd3fc; word-break: break-word; flex: 1;
+    }
+    .promo-strip {
+      margin-top: 22px; padding: 18px 22px; border-radius: 14px;
+      background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.32);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    @media (max-width: 960px) { .tool-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">StreamCraft <small>Tools</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html#studio">Widget Studio</a>
+        <a href="./index.html">10 Free Tools</a>
+        <a href="../gameforge/index.html">GameForge Kit</a>
+        <a href="../niches/index.html">Niche Setups</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get Pro — 19€</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="tool-wrap">
+    <div class="container">
+      <div class="section-head">
+        <div class="hero-pill">Free Browser Tool • Nightbot &amp; StreamElements Syntax</div>
+        <h1>Twitch &amp; Kick Chat Command Pack Generator</h1>
+        <p>Fill in your links once and generate 10 essential Nightbot / StreamElements / Fossabot chat commands ready to paste straight into your stream chat.</p>
+      </div>
+
+      <div class="tool-grid">
+        <aside class="card-panel">
+          <div class="control-block">
+            <div class="control-label">1. Select Chat Bot</div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+              <button type="button" id="bot-nightbot" class="chip-btn active">Nightbot (!addcom)</button>
+              <button type="button" id="bot-se" class="chip-btn">StreamElements (!command add)</button>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <div class="control-label">2. Your Channel Details</div>
+            <div class="fields-stack">
+              <div class="field-group">
+                <label for="c-channel">Channel Name</label>
+                <input id="c-channel" type="text" value="StreamCraft" />
+              </div>
+              <div class="field-group">
+                <label for="c-discord">Discord Invite</label>
+                <input id="c-discord" type="text" value="discord.gg/streamcraft" />
+              </div>
+              <div class="field-group">
+                <label for="c-youtube">YouTube URL / Handle</label>
+                <input id="c-youtube" type="text" value="youtube.com/@StreamCraft" />
+              </div>
+              <div class="field-group">
+                <label for="c-x">X / Twitter Handle</label>
+                <input id="c-x" type="text" value="@streamcraft" />
+              </div>
+              <div class="field-group">
+                <label for="c-schedule">Stream Schedule</label>
+                <input id="c-schedule" type="text" value="Mon, Wed, Fri at 19:00 CET" />
+              </div>
+              <div class="field-group">
+                <label for="c-specs">PC / Gear Specs</label>
+                <input id="c-specs" type="text" value="RTX 4070 • Ryzen 7 7800X3D • Shure SM7B" />
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <section class="card-panel">
+          <div class="preview-toolbar">
+            <div class="preview-meta">
+              <span class="tier-badge">10 COMMANDS</span>
+              <strong id="bot-label">Nightbot Ready-to-Paste Commands</strong>
+            </div>
+            <button type="button" id="copy-all-btn" class="btn btn-primary btn-sm">Copy All 10 Commands</button>
+          </div>
+
+          <div id="cmd-list" class="cmd-list"></div>
+          <p id="cmd-feedback" class="feedback-line" aria-live="polite"></p>
+
+          <div class="promo-strip">
+            <div>
+              <strong>Want animated Social Rotators, Chat CSS &amp; Subathon Clocks inside OBS?</strong>
+              <div style="color: var(--muted); font-size: 13.5px;">Unlock 42 zero-lag OBS HTML widgets + 6 StreamElements Chat CSS themes for 19€ (PayPal instant download).</div>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Payhip (19€)</a>
+              <a href="../index.html#studio" class="btn btn-secondary btn-sm">Try Free Widgets</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft Studio — <a href="./index.html">Browse All 10 Free Tools</a></span>
+      <a href="../index.html">Open OBS Widget Studio ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initCommandGen() {
+      let bot = 'nightbot';
+
+      function getVals() {
+        return {
+          channel: document.getElementById('c-channel').value.trim() || 'Streamer',
+          discord: document.getElementById('c-discord').value.trim() || 'discord.gg/invite',
+          youtube: document.getElementById('c-youtube').value.trim() || 'youtube.com/@channel',
+          x: document.getElementById('c-x').value.trim() || '@channel',
+          schedule: document.getElementById('c-schedule').value.trim() || 'Mon-Fri 19:00',
+          specs: document.getElementById('c-specs').value.trim() || 'Dual PC NVENC Setup'
+        };
+      }
+
+      function buildCommands() {
+        const v = getVals();
+        const isNb = bot === 'nightbot';
+        const prefix = isNb ? '!addcom ' : '!command add ';
+        const userVar = isNb ? '$(user)' : '${user}';
+        const targetVar = isNb ? '$(touser)' : '${touser}';
+        const uptimeVar = isNb ? '$(twitch $(channel) "{{uptimeLength}}")' : '${uptime}';
+        const followVar = isNb ? '$(urlfetch https://decapi.me/twitch/followage/$(channel)/$(user))' : '${followage}';
+        const gameVar = isNb ? '$(twitch $(touser) "{{game}}")' : '${game}';
+
+        const defs = [
+          ['!socials', 'Follow ' + v.channel + ' everywhere -> YouTube: ' + v.youtube + ' | X: ' + v.x + ' | Discord: ' + v.discord],
+          ['!discord', 'Join our community Discord server: ' + v.discord],
+          ['!lurk', 'Thank you for the lurk, ' + userVar + '! Enjoy the cozy vibes!'],
+          ['!schedule', v.channel + ' goes live: ' + v.schedule + ' — turn notifications ON!'],
+          ['!specs', v.channel + ' Setup: ' + v.specs],
+          ['!uptime', v.channel + ' has been live for ' + uptimeVar + '!'],
+          ['!followage', userVar + ' has been following for ' + followVar],
+          ['!so', 'Go check out ' + targetVar + ' over at twitch.tv/' + targetVar + ' — last seen playing ' + gameVar + '!'],
+          ['!clip', 'Type !clip or hit Alt+X to save funny moments — share best clips in ' + v.discord + '!'],
+          ['!subathon', 'Subathon rules: Every Tier-1 sub adds +5 mins! Use !socials to share the stream!']
+        ];
+
+        return defs.map((d) => ({ trigger: d[0], full: prefix + d[0] + ' ' + d[1] }));
+      }
+
+      function render() {
+        const cmds = buildCommands();
+        const host = document.getElementById('cmd-list');
+        host.innerHTML = '';
+        cmds.forEach((c) => {
+          const row = document.createElement('div');
+          row.className = 'cmd-row';
+
+          const code = document.createElement('code');
+          code.className = 'cmd-code';
+          code.textContent = c.full;
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'btn btn-secondary btn-sm';
+          btn.textContent = 'Copy';
+          btn.addEventListener('click', async () => {
+            try {
+              await navigator.clipboard.writeText(c.full);
+              document.getElementById('cmd-feedback').textContent = 'Copied ' + c.trigger + ' command!';
+            } catch {
+              document.getElementById('cmd-feedback').textContent = c.full;
+            }
+          });
+
+          row.appendChild(code);
+          row.appendChild(btn);
+          host.appendChild(row);
+        });
+      }
+
+      const nbBtn = document.getElementById('bot-nightbot');
+      const seBtn = document.getElementById('bot-se');
+      nbBtn.addEventListener('click', () => {
+        bot = 'nightbot';
+        nbBtn.classList.add('active'); seBtn.classList.remove('active');
+        document.getElementById('bot-label').textContent = 'Nightbot Ready-to-Paste Commands';
+        render();
+      });
+      seBtn.addEventListener('click', () => {
+        bot = 'se';
+        seBtn.classList.add('active'); nbBtn.classList.remove('active');
+        document.getElementById('bot-label').textContent = 'StreamElements Ready-to-Paste Commands';
+        render();
+      });
+
+      document.getElementById('copy-all-btn').addEventListener('click', async () => {
+        const all = buildCommands().map((c) => c.full).join('\n');
+        try {
+          await navigator.clipboard.writeText(all);
+          document.getElementById('cmd-feedback').textContent = 'Copied all 10 commands to clipboard!';
+        } catch {
+          document.getElementById('cmd-feedback').textContent = 'Select commands above to copy.';
+        }
+      });
+
+      ['c-channel', 'c-discord', 'c-youtube', 'c-x', 'c-schedule', 'c-specs'].forEach((id) => {
+        document.getElementById(id).addEventListener('input', render);
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

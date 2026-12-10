@@ -1,15 +1,13 @@
 {
   "brand": "StreamCraft Studio",
-  "version": "4.0.0",
-  "lastCloudRunUtc": "2026-12-10T07:25:37.782Z",
+  "version": "5.0.0",
+  "lastCloudRunUtc": "2026-12-10T13:54:55.617Z",
   "lastPublishDate": "2026-12-10",
   "publishedNichesCount": 66,
   "queuedNichesRemaining": 34,
-  "totalStaticPages": 84,
-  "indexNow": {
-    "status": 403,
-    "submittedCount": 50
-  },
+  "totalStaticPages": 87,
+  "indexNowKey": "a4f8c2e19b7d4063851a2e9c7f0b3d64",
+  "indexNowPostDeployStep": "Runs after git push via scripts/ping-indexnow.mjs",
   "endpoints": [
     {
       "url": "https://oscarinusz.github.io/streamcraft-studio/",

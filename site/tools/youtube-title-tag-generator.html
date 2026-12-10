@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free YouTube &amp; Twitch Title, Chapters &amp; SEO Tag Generator | StreamCraft Studio</title>
+  <meta name="description" content="Build clickable YouTube &amp; Twitch titles, properly formatted 00:00 video chapters, full social descriptions, and 15 SEO hashtags/tags in seconds." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/tools/youtube-title-tag-generator.html" />
+  <meta property="og:title" content="Free YouTube Title, Chapters &amp; SEO Tag Builder — StreamCraft Studio" />
+  <meta property="og:description" content="Format YouTube 00:00 chapters, catchy stream titles, descriptions &amp; tags instantly." />
+  <meta property="og:image" content="https://oscarinusz.github.io/streamcraft-studio/assets/og-banner.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "StreamCraft YouTube Title, Chapters & SEO Tag Builder",
+    "url": "https://oscarinusz.github.io/streamcraft-studio/tools/youtube-title-tag-generator.html",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any Browser",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .tool-wrap { padding: 42px 0 64px; }
+    .tool-grid { display: grid; grid-template-columns: 400px 1fr; gap: 22px; align-items: start; }
+    .chap-row { display: grid; grid-template-columns: 82px 1fr; gap: 8px; }
+    .chap-row input {
+      width: 100%; padding: 7px 9px; border-radius: 8px; border: 1px solid var(--border);
+      background: rgba(5,8,16,0.8); color: var(--text); font-size: 13px;
+    }
+    .out-area {
+      width: 100%; min-height: 230px; padding: 14px; border-radius: 12px;
+      background: #050810; border: 1px solid var(--border); color: #e2e8f0;
+      font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 12.5px; line-height: 1.5; resize: vertical;
+    }
+    .title-pill {
+      padding: 10px 12px; border-radius: 10px; background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border); font-size: 13.5px; font-weight: 700; margin-bottom: 8px;
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    }
+    .promo-strip {
+      margin-top: 22px; padding: 18px 22px; border-radius: 14px;
+      background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.32);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    @media (max-width: 960px) { .tool-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">StreamCraft <small>Tools</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html#studio">Widget Studio</a>
+        <a href="./index.html">10 Free Tools</a>
+        <a href="../gameforge/index.html">GameForge Kit</a>
+        <a href="../niches/index.html">Niche Setups</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get Pro — 19€</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="tool-wrap">
+    <div class="container">
+      <div class="section-head">
+        <div class="hero-pill">Free Browser Tool • YouTube Chapters + Stream Titles + Tags</div>
+        <h1>YouTube &amp; Twitch Title, Chapters &amp; SEO Builder</h1>
+        <p>Generate high-CTR title ideas, YouTube-compliant 00:00 chapter timestamps, full descriptions, and 15 niche SEO tags ready to copy in 1 click.</p>
+      </div>
+
+      <div class="tool-grid">
+        <aside class="card-panel">
+          <div class="control-block">
+            <div class="control-label">1. Video / Stream Details</div>
+            <div class="fields-stack">
+              <div class="field-group">
+                <label for="yt-niche">Content Niche</label>
+                <select id="yt-niche">
+                  <option value="gaming">Gaming / Gameplay</option>
+                  <option value="tutorial">Tutorial / How-To Guide</option>
+                  <option value="dev">Game Dev / Coding</option>
+                  <option value="study">Study / Co-Working / Lofi</option>
+                  <option value="podcast">Podcast / Talk Show</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="yt-topic">Core Topic / Game</label>
+                <input id="yt-topic" type="text" value="Valorant Ranked Climb to Immortal" />
+              </div>
+              <div class="field-group">
+                <label for="yt-channel">Channel / Socials Link</label>
+                <input id="yt-channel" type="text" value="twitch.tv/streamcraft | discord.gg/stream" />
+              </div>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <div class="control-label">2. Video Chapters (Starts at 00:00)</div>
+            <div id="chap-editor" class="fields-stack"></div>
+          </div>
+        </aside>
+
+        <section class="card-panel">
+          <div class="control-label">Title Ideas</div>
+          <div id="title-ideas"></div>
+
+          <div class="preview-toolbar" style="margin-top:16px;">
+            <strong style="font-size:14px;">Ready-to-Paste YouTube Description &amp; Tags</strong>
+            <button type="button" id="copy-desc-btn" class="btn btn-primary btn-sm">Copy Full Description</button>
+          </div>
+          <textarea id="desc-output" class="out-area" readonly></textarea>
+          <p id="yt-feedback" class="feedback-line" aria-live="polite"></p>
+
+          <div class="promo-strip">
+            <div>
+              <strong>Need matching YouTube Thumbnail Frames &amp; OBS Broadcast Tickers?</strong>
+              <div style="color: var(--muted); font-size: 13.5px;">Try our Free Thumbnail Frame Maker or unlock all 42 OBS HTML widgets + 6 Chat CSS packs (19€).</div>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="./youtube-thumbnail-frame-maker.html" class="btn btn-secondary btn-sm">Thumbnail Frame Maker</a>
+              <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Payhip (19€)</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft Studio — <a href="./index.html">Browse All 10 Free Tools</a></span>
+      <a href="../index.html">Open OBS Widget Studio ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initYtBuilder() {
+      const NICHE_TAGS = {
+        gaming: ['gaming', 'gameplay', 'live stream', 'twitch highlights', 'obs setup', 'ranked', 'pro tips', 'walkthrough', 'pc gaming', 'stream highlights', 'esports', 'clutch moments', 'funny moments', 'guide', '2026'],
+        tutorial: ['tutorial', 'how to', 'step by step', 'guide', 'obs studio', 'beginner guide', 'tips and tricks', 'workflow', 'free tools', 'creator tips', 'streaming setup', '2026 guide', 'explained', 'fast tutorial', 'setup'],
+        dev: ['gamedev', 'indie dev', 'coding stream', 'programming', 'godot', 'unity', 'devlog', 'software engineering', 'web dev', 'build in public', 'game audio', 'pixel art', 'ui design', 'javascript', 'python'],
+        study: ['study with me', 'pomodoro', 'deep work', 'focus session', 'lofi beats', 'cozy study', 'productivity', 'no talking study', 'med school', 'coding focus', 'study timer', 'chill vibes', 'work with me', 'motivation', 'routine'],
+        podcast: ['podcast', 'video podcast', 'interview', 'creator economy', 'discussion', 'live show', 'clips', 'commentary', 'deep dive', 'roundtable', 'streaming', 'q&a', 'behind the scenes', 'highlights', 'episode']
+      };
+
+      const chapters = [
+        { time: '00:00', title: 'Intro & Setup Overview' },
+        { time: '02:15', title: 'Main Session Begins' },
+        { time: '14:40', title: 'Key Turning Point / Tips' },
+        { time: '28:10', title: 'Final Recap & Next Stream' }
+      ];
+
+      function renderChapters() {
+        const host = document.getElementById('chap-editor');
+        host.innerHTML = '';
+        chapters.forEach((ch, idx) => {
+          const row = document.createElement('div');
+          row.className = 'chap-row';
+          const tIn = document.createElement('input');
+          tIn.type = 'text';
+          tIn.value = ch.time;
+          if (idx === 0) tIn.readOnly = true;
+          tIn.addEventListener('input', () => { ch.time = tIn.value; renderOutput(); });
+
+          const nIn = document.createElement('input');
+          nIn.type = 'text';
+          nIn.value = ch.title;
+          nIn.addEventListener('input', () => { ch.title = nIn.value; renderOutput(); });
+
+          row.appendChild(tIn);
+          row.appendChild(nIn);
+          host.appendChild(row);
+        });
+      }
+
+      function renderOutput() {
+        const niche = document.getElementById('yt-niche').value;
+        const topic = document.getElementById('yt-topic').value.trim() || 'My Stream Topic';
+        const socials = document.getElementById('yt-channel').value.trim() || 'twitch.tv/channel';
+
+        const ideas = [
+          topic + ' — Full Guide & Live Highlights',
+          'How I Mastered ' + topic + ' (Zero Fluff)',
+          '[LIVE] ' + topic + ' | Chill Chat & Q&A'
+        ];
+
+        const ideasHost = document.getElementById('title-ideas');
+        ideasHost.innerHTML = '';
+        ideas.forEach((txt) => {
+          const d = document.createElement('div');
+          d.className = 'title-pill';
+          const sp = document.createElement('span');
+          sp.textContent = txt;
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'btn btn-secondary btn-sm';
+          b.textContent = 'Copy';
+          b.addEventListener('click', async () => {
+            try {
+              await navigator.clipboard.writeText(txt);
+              document.getElementById('yt-feedback').textContent = 'Copied title idea!';
+            } catch {
+              document.getElementById('yt-feedback').textContent = txt;
+            }
+          });
+          d.appendChild(sp);
+          d.appendChild(b);
+          ideasHost.appendChild(d);
+        });
+
+        const tags = [topic.toLowerCase(), ...(NICHE_TAGS[niche] || NICHE_TAGS.gaming)].slice(0, 15);
+        const chapBlock = chapters.map((c) => (c.time.trim() || '00:00') + ' ' + (c.title.trim() || 'Section')).join('\n');
+        const hashtags = tags.slice(0, 3).map((t) => '#' + t.replace(/[^a-z0-9]/g, '')).join(' ');
+
+        const fullDesc =
+          topic + ' — watch live or catch the full breakdown below!\n\n' +
+          'CONNECT & LIVE STREAMS:\n' + socials + '\n\n' +
+          'CHAPTERS:\n' + chapBlock + '\n\n' +
+          'SEO TAGS:\n' + tags.join(', ') + '\n\n' +
+          hashtags;
+
+        document.getElementById('desc-output').value = fullDesc;
+      }
+
+      document.getElementById('copy-desc-btn').addEventListener('click', async () => {
+        const val = document.getElementById('desc-output').value;
+        try {
+          await navigator.clipboard.writeText(val);
+          document.getElementById('yt-feedback').textContent = 'Copied full YouTube description, chapters & tags!';
+        } catch {
+          document.getElementById('yt-feedback').textContent = 'Select text in box to copy.';
+        }
+      });
+
+      document.getElementById('yt-niche').addEventListener('change', renderOutput);
+      document.getElementById('yt-topic').addEventListener('input', renderOutput);
+      document.getElementById('yt-channel').addEventListener('input', renderOutput);
+
+      renderChapters();
+      renderOutput();
+    })();
+  </script>
+</body>
+</html>

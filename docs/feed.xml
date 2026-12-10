@@ -3,8 +3,26 @@
   <channel>
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
-    <description>Zero-lag local HTML OBS widgets, 8 free creator tools, and niche OBS setup guides.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 07:25:36 GMT</lastBuildDate>
+    <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
+    <lastBuildDate>Thu, 10 Dec 2026 13:54:49 GMT</lastBuildDate>
+    <item>
+      <title>GameForge Kit — 100 Game SFX (.WAV) + 60 UI Sprites (.PNG)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/gameforge/index.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/gameforge/index.html</guid>
+      <description>Audition 18 live browser-synthesized SFX samples and grab 160 royalty-free Godot/Unity assets.</description>
+    </item>
+    <item>
+      <title>Free Twitch &amp; Nightbot Chat Command Pack Generator</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/twitch-command-generator.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/twitch-command-generator.html</guid>
+      <description>Generate 10 ready-to-paste !addcom and StreamElements commands in 1 click.</description>
+    </item>
+    <item>
+      <title>Free YouTube &amp; Twitch Title, 00:00 Chapters &amp; SEO Tag Builder</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/youtube-title-tag-generator.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/youtube-title-tag-generator.html</guid>
+      <description>Build high-CTR stream/video titles, compliant chapters &amp; 15 SEO tags instantly.</description>
+    </item>
     <item>
       <title>Free Weekly Stream Schedule Card Maker (1920x1080 &amp; 1080x1080 PNG)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/stream-schedule-maker.html</link>

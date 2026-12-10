@@ -1,26 +1,24 @@
-# StreamCraft Studio — Registro de Misión v4.0 (GSC + Bing + IndexNow + 8 Herramientas + 100 Nichos)
+# StreamCraft Studio — Registro de Misión v5.0 (2 Líneas de Producto + IndexNow Reparado + 10 Herramientas)
 
-**Objetivo:** Maximizar la captación orgánica hacia tus cobros **PayPal** (`19€` Payhip y `$19` itch.io) **24/7 en la nube gratis** (GitHub Pages + GitHub Actions), con **0 % de CPU/RAM en tu ordenador** y **0 € de coste**.
+**Objetivo:** Maximizar la captación hacia **PayPal** (`19€`/`$19` StreamCraft + `$9`/`9€` GameForge Kit) operando **24/7 en la nube gratis** con **0 % CPU/RAM en tu PC**.
 
 ---
 
-## Inventario Desplegado en v4.0
-1. **Verificación Oficial de Buscadores + IndexNow Automático:**
-   - Meta tags exactos de **Google Search Console** (`p1nbQY4tmOKH95duHFPoKkrcL0loKmZ7M0CLS5Pd4CA`) y **Bing Webmaster Tools** (`D15DAE4F76613528EA2281BFBFBD9F89`) integrados en `docs/index.html`.
-   - Clave oficial **IndexNow** (`docs/sc8f4a29b7e14c6d92a5e3f018b4c7d2.txt`) + ping automático a `api.indexnow.org` en cada ejecución de `scripts/autonomous-publisher.mjs`.
-2. **8 Herramientas Interactivas Gratuitas en Navegador (`docs/tools/`):**
-   - Estudio Live de **42 widgets OBS** (6 temas × 7 widgets + 6 CSS StreamElements).
-   - Generador de Paneles Twitch/Kick (`640×200` PNG + ZIP de 6 paneles).
-   - Sintetizador de Sonidos de Alerta OBS (`.WAV` reales 44.1 kHz).
-   - 4 Calculadoras para Streamers (Bitrate OBS, Twitch vs Kick vs YouTube, Subathon y Sponsor Rates).
-   - **Nuevo:** Creador de Horarios Semanales (`1920×1080` y `1080×1080` PNG).
-   - **Nuevo:** Creador de Iconos Elgato Stream Deck (`144×144` PNG + ZIP de 10 iconos).
-   - **Nuevo:** Generador de Banner Offline (`1920×1080`) y Marcos Miniatura YouTube (`1280×720`).
-   - **Nuevo:** Creador de Banners para Servidor Discord (`960×540` PNG).
-3. **100 Nichos Programáticos (64 activos hoy + 36 en cola automática):**
-   - **64 páginas de nicho activas** en `docs/niches/` con JSON-LD (`SoftwareApplication` + `FAQPage`), especificaciones técnicas OBS y enlaces directos al checkout.
-   - **36 nichos adicionales** en `data/expansion-queue.json` que se publican automáticamente (**2 al día**) mediante GitHub Actions.
-4. **5 Idiomas (EN + ES + PT + FR + DE):**
-   - Hubs nativos en español (`/es/`), portugués (`/pt/`), francés (`/fr/`) y alemán (`/de/`).
-5. **Motor Autónomo 24/7 (`.github/workflows/autonomous-engine.yml`):**
-   - Cada 6 horas en servidores de GitHub: gotea nuevos nichos, regenera `sitemap.xml` / `feed.xml` / `llms.txt`, envía ping a IndexNow y actualiza `docs/status.json`.
+## Avances Día 3 (v5.0)
+1. **Sincronizado con el motor cloud (`faf34a8`):**
+   - El workflow nocturno publicó automáticamente 2 nichos nuevos (`66` activos + `34` en cola automática).
+2. **Reparación permanente de IndexNow (`403` → `200/202`):**
+   - Clave hexadecimal limpia (`a4f8c2e19b7d4063851a2e9c7f0b3d64.txt`) publicada en raíz + `/docs`.
+   - Nuevo script post-despliegue `scripts/ping-indexnow.mjs` ejecutado en `.github/workflows/autonomous-engine.yml` 55 segundos después de cada push automático.
+3. **10 Herramientas Interactivas Gratuitas (`docs/tools/`):**
+   - Añadidas 2 herramientas de altísima búsqueda:
+     - **Generador de Comandos Twitch / Nightbot / StreamElements** (`twitch-command-generator.html`).
+     - **Generador de Títulos, Capítulos `00:00` y Etiquetas SEO YouTube/Twitch** (`youtube-title-tag-generator.html`).
+4. **Línea de Producto #2 construida y verificada (`C:\Users\oscar\.gemini\antigravity\scratch\gameforge-kit`):**
+   - **100 efectos de sonido reales `.WAV`** (44.1 kHz 16-bit PCM a `-1 dBFS`) en 6 categorías (`UI Clicks`, `Coins`, `Combat`, `Movement`, `Sci-Fi`, `RPG`).
+   - **60 sprites UI/HUD transparentes `.PNG`** en 3 estilos (`Sci-Fi Neon`, `Fantasy RPG Gold`, `Retro Arcade`).
+   - **Packs listos en `gameforge-kit/dist/`:**
+     - `GameForge-Free-Starter-25SFX-15UI.zip` (42 archivos — gancho gratis / demo en itch.io).
+     - `GameForge-Pro-100SFX-60UI-Commercial.zip` (162 archivos — **$9 / 9€** compra impulsiva).
+     - `GameForge-HTML5-Demo.zip` (player interactivo embebible en itch.io).
+   - **Demo Web HTML5 publicada en vivo:** `https://oscarinusz.github.io/streamcraft-studio/gameforge/index.html` (reproduce 18 SFX en navegador y descarga muestras `.WAV` gratis).

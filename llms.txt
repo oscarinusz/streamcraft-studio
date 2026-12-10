@@ -6,7 +6,7 @@
 - [Pro All-Access Suite on Payhip (19 EUR)](https://payhip.com/b/7YU1j): 42 OBS HTML widgets across 6 themes + 6 StreamElements Custom Chat CSS files + Commercial License.
 - [itch.io Bundle ($19 + Free Demo)](https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets)
 
-## 8 Free Browser Tools
+## 10 Free Browser Tools
 - [Free Creator Tools Hub](https://oscarinusz.github.io/streamcraft-studio/tools/index.html)
 - [Twitch & Kick Panel PNG Maker](https://oscarinusz.github.io/streamcraft-studio/tools/twitch-panel-generator.html)
 - [OBS Alert Sound .WAV Synthesizer](https://oscarinusz.github.io/streamcraft-studio/tools/obs-alert-sound-generator.html)
@@ -15,6 +15,11 @@
 - [Stream Deck & OBS Key Icon Maker](https://oscarinusz.github.io/streamcraft-studio/tools/stream-deck-icon-maker.html)
 - [Offline Banner & YouTube Thumbnail Frame Maker](https://oscarinusz.github.io/streamcraft-studio/tools/youtube-thumbnail-frame-maker.html)
 - [Discord Server Banner Maker](https://oscarinusz.github.io/streamcraft-studio/tools/discord-server-banner-maker.html)
+- [Twitch & Nightbot Chat Command Generator](https://oscarinusz.github.io/streamcraft-studio/tools/twitch-command-generator.html)
+- [YouTube Title, Chapters & SEO Tag Builder](https://oscarinusz.github.io/streamcraft-studio/tools/youtube-title-tag-generator.html)
+
+## Product Line #2 — GameForge Kit (Indie Game Devs)
+- [GameForge Kit Interactive HTML5 SFX & UI Showcase](https://oscarinusz.github.io/streamcraft-studio/gameforge/index.html): 100 44.1kHz .WAV SFX + 60 transparent Game UI PNGs across 3 themes.
 
 ## Multilingual Hubs (5 Languages)
 - [Español: Overlays OBS Gratis y Widgets](https://oscarinusz.github.io/streamcraft-studio/es/overlays-obs-gratis.html)

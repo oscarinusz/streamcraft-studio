@@ -603,6 +603,9 @@ function buildSitemapXml(niches) {
     `${base}tools/stream-deck-icon-maker.html`,
     `${base}tools/youtube-thumbnail-frame-maker.html`,
     `${base}tools/discord-server-banner-maker.html`,
+    `${base}tools/twitch-command-generator.html`,
+    `${base}tools/youtube-title-tag-generator.html`,
+    `${base}gameforge/index.html`,
     `${base}es/overlays-obs-gratis.html`,
     `${base}pt/overlays-obs-gratis.html`,
     `${base}fr/overlays-obs-gratuits.html`,
@@ -622,6 +625,21 @@ function buildRssFeedXml(niches) {
   const base = STUDIO_CONFIG.links.liveSiteUrl;
   const now = new Date().toUTCString();
   const items = [
+    {
+      title: 'GameForge Kit — 100 Game SFX (.WAV) + 60 UI Sprites (.PNG)',
+      link: `${base}gameforge/index.html`,
+      desc: 'Audition 18 live browser-synthesized SFX samples and grab 160 royalty-free Godot/Unity assets.',
+    },
+    {
+      title: 'Free Twitch & Nightbot Chat Command Pack Generator',
+      link: `${base}tools/twitch-command-generator.html`,
+      desc: 'Generate 10 ready-to-paste !addcom and StreamElements commands in 1 click.',
+    },
+    {
+      title: 'Free YouTube & Twitch Title, 00:00 Chapters & SEO Tag Builder',
+      link: `${base}tools/youtube-title-tag-generator.html`,
+      desc: 'Build high-CTR stream/video titles, compliant chapters & 15 SEO tags instantly.',
+    },
     {
       title: 'Free Weekly Stream Schedule Card Maker (1920x1080 & 1080x1080 PNG)',
       link: `${base}tools/stream-schedule-maker.html`,
@@ -669,7 +687,7 @@ function buildRssFeedXml(niches) {
   <channel>
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>${escapeXml(base)}</link>
-    <description>Zero-lag local HTML OBS widgets, 8 free creator tools, and niche OBS setup guides.</description>
+    <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
     <lastBuildDate>${escapeXml(now)}</lastBuildDate>
 ${items
   .map(
@@ -696,7 +714,7 @@ function buildLlmsTxt(niches) {
 - [Pro All-Access Suite on Payhip (19 EUR)](${STUDIO_CONFIG.links.payhipPro}): 42 OBS HTML widgets across 6 themes + 6 StreamElements Custom Chat CSS files + Commercial License.
 - [itch.io Bundle ($19 + Free Demo)](${STUDIO_CONFIG.links.itchPro})
 
-## 8 Free Browser Tools
+## 10 Free Browser Tools
 - [Free Creator Tools Hub](${base}tools/index.html)
 - [Twitch & Kick Panel PNG Maker](${base}tools/twitch-panel-generator.html)
 - [OBS Alert Sound .WAV Synthesizer](${base}tools/obs-alert-sound-generator.html)
@@ -705,6 +723,11 @@ function buildLlmsTxt(niches) {
 - [Stream Deck & OBS Key Icon Maker](${base}tools/stream-deck-icon-maker.html)
 - [Offline Banner & YouTube Thumbnail Frame Maker](${base}tools/youtube-thumbnail-frame-maker.html)
 - [Discord Server Banner Maker](${base}tools/discord-server-banner-maker.html)
+- [Twitch & Nightbot Chat Command Generator](${base}tools/twitch-command-generator.html)
+- [YouTube Title, Chapters & SEO Tag Builder](${base}tools/youtube-title-tag-generator.html)
+
+## Product Line #2 — GameForge Kit (Indie Game Devs)
+- [GameForge Kit Interactive HTML5 SFX & UI Showcase](${base}gameforge/index.html): 100 44.1kHz .WAV SFX + 60 transparent Game UI PNGs across 3 themes.
 
 ## Multilingual Hubs (5 Languages)
 - [Español: Overlays OBS Gratis y Widgets](${base}es/overlays-obs-gratis.html)
@@ -740,6 +763,7 @@ function build() {
   fs.copyFileSync(path.join(SITE_DIR, 'googleabbc17fff21951fb.html'), path.join(DOCS_DIR, 'googleabbc17fff21951fb.html'));
   copyRecursive(SRC_DIR, path.join(DOCS_DIR, 'src'));
   copyRecursive(path.join(SITE_DIR, 'tools'), path.join(DOCS_DIR, 'tools'));
+  copyRecursive(path.join(SITE_DIR, 'gameforge'), path.join(DOCS_DIR, 'gameforge'));
   fs.writeFileSync(path.join(DOCS_DIR, '.nojekyll'), '');
 
   for (const page of SEO_PAGES) {
@@ -932,7 +956,7 @@ function build() {
   if (fs.existsSync(path.join(DOCS_DIR, 'status.json'))) {
     fs.copyFileSync(path.join(DOCS_DIR, 'status.json'), path.join(ROOT, 'status.json'));
   }
-  for (const dirName of ['assets', 'tools', 'niches', 'es', 'pt', 'fr', 'de']) {
+  for (const dirName of ['assets', 'tools', 'gameforge', 'niches', 'es', 'pt', 'fr', 'de']) {
     const srcSub = path.join(DOCS_DIR, dirName);
     const destSub = path.join(ROOT, dirName);
     fs.rmSync(destSub, { recursive: true, force: true });
