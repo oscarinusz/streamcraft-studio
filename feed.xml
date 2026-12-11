@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 14:15:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:29:32 GMT</lastBuildDate>
     <item>
       <title>GameForge Kit — 100 Game SFX (.WAV) + 60 UI Sprites (.PNG)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/gameforge/index.html</link>
@@ -66,6 +66,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>Discord Server Banner &amp; Stream Alert Integration Guide</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/discord-community-stream-setup.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/discord-community-stream-setup.html</guid>
+      <description>Grow your stream Discord server with custom 960x540 welcome banners, Social Rotator OBS pills, and scheduled community nights.</description>
+    </item>
+    <item>
+      <title>Elgato Stream Deck &amp; OBS Hotkey Icon Pack + Scene Workflow</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/elgato-stream-deck-obs-workflow.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/elgato-stream-deck-obs-workflow.html</guid>
+      <description>Pair crisp 144x144 Stream Deck hotkey icons with instant local HTML Starting Soon, BRB, and Subathon OBS Browser Sources.</description>
+    </item>
+    <item>
       <title>Kostenlose OBS Overlays &amp; Widgets (Deutsch, Ohne Abo)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/kostenlose-obs-overlays-deutsch.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/kostenlose-obs-overlays-deutsch.html</guid>
@@ -112,18 +124,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/charity-marathon-obs-goal-bar.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/charity-marathon-obs-goal-bar.html</guid>
       <description>Highlight charity fundraising progress, sponsor shoutouts, and marathon timers inside OBS with zero monthly platform cut.</description>
-    </item>
-    <item>
-      <title>Online Teaching &amp; Whiteboard OBS Overlay + Lower Third Ticker</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/educational-tutor-obs-overlay.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/educational-tutor-obs-overlay.html</guid>
-      <description>Look like a broadcast studio during live classes and webinars with Minimal Glass lower-third tickers, countdowns, and webcam frames.</description>
-    </item>
-    <item>
-      <title>Terraria Calamity &amp; Modded OBS Overlay (Retro CRT / RPG)</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/terraria-retro-crt-obs-overlay.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/terraria-retro-crt-obs-overlay.html</guid>
-      <description>Keep Terraria&apos;s hotbar and boss health visible with clean Retro CRT or Obsidian RPG OBS widgets.</description>
     </item>
   </channel>
 </rss>
