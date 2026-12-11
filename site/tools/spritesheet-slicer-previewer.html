@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Sprite Sheet Slicer, Animator &amp; JSON Exporter (Godot / Unity) | StreamCraft</title>
+  <meta name="description" content="Preview sprite sheet animations live at any FPS, slice grid frames into PNGs, and export Godot/Unity atlas.json coordinates free in your browser." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/tools/spritesheet-slicer-previewer.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .tool-layout { display: grid; grid-template-columns: 340px 1fr; gap: 22px; margin: 28px 0 48px; align-items: start; }
+    .form-box, .out-box { padding: 22px; border-radius: 16px; background: var(--panel); border: 1px solid var(--border); }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 13px; color: var(--muted); font-weight: 600; margin-bottom: 5px; }
+    .field input { width: 100%; padding: 8px 10px; border-radius: 9px; border: 1px solid var(--border); background: #070b14; color: var(--text); font-family: inherit; }
+    .preview-row { display: grid; grid-template-columns: 220px 1fr; gap: 18px; align-items: start; }
+    .anim-box { background: #070b14; border: 1px solid var(--border); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    canvas { image-rendering: pixelated; max-width: 100%; background: repeating-conic-gradient(#1e293b 0% 25%, #0f172a 0% 50%) 50% / 14px 14px; border-radius: 8px; }
+    @media (max-width: 880px) { .tool-layout, .preview-row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand"><span class="brand-mark">SC</span><span class="brand-text">StreamCraft <small>Tools</small></span></a>
+      <nav class="nav-links"><a href="./index.html">All 12 Tools</a><a href="../pixelforge/index.html">PixelForge RPG</a><a href="../loopforge/index.html">LoopForge Music</a></nav>
+      <a href="../pixelforge/index.html" class="btn btn-primary btn-sm">Get PixelForge RPG (7€)</a>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:40px;">
+    <div class="section-head">
+      <div class="hero-pill">Godot • Unity • GameMaker • Phaser</div>
+      <h1>Free Sprite Sheet Slicer &amp; Animation Previewer</h1>
+      <p>Load any PNG sprite sheet (or inspect our built-in 4-frame RPG walk/spark sample), tune Frame W×H &amp; FPS live, export atlas.json, or slice the current frame PNG.</p>
+    </div>
+
+    <div class="tool-layout">
+      <div class="form-box">
+        <div class="field"><label for="sheet-file">Load Sprite Sheet PNG</label><input type="file" id="sheet-file" accept="image/png,image/*" /></div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+          <div class="field"><label for="fw">Frame W (px)</label><input type="number" id="fw" min="4" max="512" value="16" /></div>
+          <div class="field"><label for="fh">Frame H (px)</label><input type="number" id="fh" min="4" max="512" value="16" /></div>
+        </div>
+        <div class="field"><label for="fps">Animation FPS: <span id="fps-lbl">6</span></label><input type="range" id="fps" min="1" max="24" value="6" /></div>
+        <div class="field"><label><input type="checkbox" id="show-grid" checked style="width:auto; margin-right:6px;" /> Overlay Grid Cells</label></div>
+        <div style="display:flex; flex-direction:column; gap:8px; margin-top:14px;">
+          <button type="button" id="dl-atlas" class="btn btn-primary btn-sm">Download atlas.json Frame Map</button>
+          <button type="button" id="dl-frame" class="btn btn-secondary btn-sm">Download Current Frame PNG</button>
+          <button type="button" id="load-demo" class="btn btn-secondary btn-sm">Load 4-Frame Pixel Spark Sample</button>
+        </div>
+      </div>
+
+      <div class="out-box">
+        <div class="preview-row">
+          <div class="anim-box">
+            <strong>Live Loop Preview</strong>
+            <canvas id="anim-canvas" width="128" height="128"></canvas>
+            <span id="frame-info" style="font-size:12px; color:var(--muted);">Frame 1 / 4</span>
+          </div>
+          <div>
+            <strong style="display:block; margin-bottom:8px;">Sliced Sheet Overview (<span id="sheet-dims">64 × 16 px</span>)</strong>
+            <canvas id="sheet-canvas" width="384" height="160"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft &amp; PixelForge Studio</span>
+      <a href="./index.html">Back to All 12 Tools ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initSlicer() {
+      let sheetImg = null;
+      let curFrame = 0;
+      let timer = null;
+
+      function loadSampleSheet() {
+        const c = document.createElement('canvas');
+        c.width = 64; c.height = 16;
+        const ctx = c.getContext('2d');
+        const colors = ['#38bdf8', '#facc15', '#a855f7', '#22c55e'];
+        for (let f = 0; f < 4; f++) {
+          const ox = f * 16;
+          ctx.fillStyle = '#14101c';
+          ctx.fillRect(ox + 3, 2, 10, 12);
+          ctx.fillStyle = colors[f];
+          ctx.fillRect(ox + 4, 3 + (f % 2), 8, 10 - (f % 2));
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(ox + 5, 4 + (f % 2), 2, 2);
+        }
+        sheetImg = c;
+        document.getElementById('fw').value = 16;
+        document.getElementById('fh').value = 16;
+        refresh();
+      }
+
+      function getGrid() {
+        const fw = Math.max(4, Number(document.getElementById('fw').value) || 16);
+        const fh = Math.max(4, Number(document.getElementById('fh').value) || 16);
+        const cols = Math.max(1, Math.floor((sheetImg ? sheetImg.width : 16) / fw));
+        const rows = Math.max(1, Math.floor((sheetImg ? sheetImg.height : 16) / fh));
+        return { fw, fh, cols, rows, total: cols * rows };
+      }
+
+      function drawOverview() {
+        if (!sheetImg) return;
+        const sc = document.getElementById('sheet-canvas');
+        const g = getGrid();
+        const scale = Math.min(4, Math.max(1, Math.floor(440 / sheetImg.width)));
+        sc.width = sheetImg.width * scale;
+        sc.height = sheetImg.height * scale;
+        const sctx = sc.getContext('2d');
+        sctx.imageSmoothingEnabled = false;
+        sctx.clearRect(0, 0, sc.width, sc.height);
+        sctx.drawImage(sheetImg, 0, 0, sc.width, sc.height);
+        if (document.getElementById('show-grid').checked) {
+          sctx.strokeStyle = 'rgba(56, 189, 248, 0.55)';
+          sctx.lineWidth = 1;
+          for (let c = 0; c <= g.cols; c++) {
+            sctx.beginPath(); sctx.moveTo(c * g.fw * scale, 0); sctx.lineTo(c * g.fw * scale, sc.height); sctx.stroke();
+          }
+          for (let r = 0; r <= g.rows; r++) {
+            sctx.beginPath(); sctx.moveTo(0, r * g.fh * scale); sctx.lineTo(sc.width, r * g.fh * scale); sctx.stroke();
+          }
+        }
+        document.getElementById('sheet-dims').textContent = sheetImg.width + ' × ' + sheetImg.height + ' px • ' + g.total + ' frames';
+      }
+
+      function drawAnimFrame() {
+        if (!sheetImg) return;
+        const g = getGrid();
+        curFrame = curFrame % g.total;
+        const col = curFrame % g.cols;
+        const row = Math.floor(curFrame / g.cols);
+        const ac = document.getElementById('anim-canvas');
+        const actx = ac.getContext('2d');
+        actx.imageSmoothingEnabled = false;
+        actx.clearRect(0, 0, 128, 128);
+        actx.drawImage(sheetImg, col * g.fw, row * g.fh, g.fw, g.fh, 0, 0, 128, 128);
+        document.getElementById('frame-info').textContent = 'Frame ' + (curFrame + 1) + ' / ' + g.total;
+      }
+
+      function refresh() {
+        drawOverview();
+        drawAnimFrame();
+        if (timer) clearInterval(timer);
+        const fps = Math.max(1, Number(document.getElementById('fps').value) || 6);
+        document.getElementById('fps-lbl').textContent = String(fps);
+        timer = setInterval(() => { curFrame += 1; drawAnimFrame(); }, 1000 / fps);
+      }
+
+      document.getElementById('sheet-file').addEventListener('change', (e) => {
+        const f = e.target.files && e.target.files[0];
+        if (!f) return;
+        const img = new Image();
+        img.onload = () => { sheetImg = img; curFrame = 0; refresh(); };
+        img.src = URL.createObjectURL(f);
+      });
+      ['fw', 'fh', 'fps', 'show-grid'].forEach((id) => document.getElementById(id).addEventListener('input', refresh));
+      document.getElementById('load-demo').addEventListener('click', loadSampleSheet);
+      document.getElementById('dl-atlas').addEventListener('click', () => {
+        const g = getGrid();
+        const frames = [];
+        for (let i = 0; i < g.total; i++) {
+          const col = i % g.cols, row = Math.floor(i / g.cols);
+          frames.push({ index: i, x: col * g.fw, y: row * g.fh, w: g.fw, h: g.fh });
+        }
+        const blob = new Blob([JSON.stringify({ frameWidth: g.fw, frameHeight: g.fh, totalFrames: g.total, frames }, null, 2)], { type: 'application/json' });
+        const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'atlas.json'; a.click();
+      });
+      document.getElementById('dl-frame').addEventListener('click', () => {
+        if (!sheetImg) return;
+        const g = getGrid();
+        const col = curFrame % g.cols, row = Math.floor(curFrame / g.cols);
+        const out = document.createElement('canvas'); out.width = g.fw; out.height = g.fh;
+        out.getContext('2d').drawImage(sheetImg, col * g.fw, row * g.fh, g.fw, g.fh, 0, 0, g.fw, g.fh);
+        out.toBlob((b) => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'frame-' + (curFrame + 1) + '.png'; a.click(); });
+      });
+
+      loadSampleSheet();
+    })();
+  </script>
+</body>
+</html>

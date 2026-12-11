@@ -4,7 +4,31 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 05:29:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:00:28 GMT</lastBuildDate>
+    <item>
+      <title>PixelForge RPG Pack — 80 Pixel Icons + 48 Seamless Dungeon/Forest Tiles</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/pixelforge/index.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/pixelforge/index.html</guid>
+      <description>Inspect 16x16 &amp; 32x32 RPG pixel art sprites in browser and grab 128 commercial assets.</description>
+    </item>
+    <item>
+      <title>LoopForge Indie Music Pack — 20 Seamless Stereo .WAV Game Loops</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/loopforge/index.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/loopforge/index.html</guid>
+      <description>Play Chiptune, Cozy Lo-Fi, RPG Dungeon &amp; Sci-Fi Synth seamless loops live in browser.</description>
+    </item>
+    <item>
+      <title>Free Twitch Emote &amp; Sub Badge Resizer (112/56/28px PNG)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/twitch-emote-resizer.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/twitch-emote-resizer.html</guid>
+      <description>Resize any artwork or pixel art into exact Twitch/Discord emote &amp; badge sizes free.</description>
+    </item>
+    <item>
+      <title>Free Sprite Sheet Slicer, Animator &amp; JSON Exporter (Godot/Unity)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/spritesheet-slicer-previewer.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/spritesheet-slicer-previewer.html</guid>
+      <description>Preview sprite sheet animations live at any FPS and export atlas.json frame maps.</description>
+    </item>
     <item>
       <title>GameForge Kit — 100 Game SFX (.WAV) + 60 UI Sprites (.PNG)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/gameforge/index.html</link>

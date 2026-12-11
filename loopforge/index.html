@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LoopForge Music Pack — 20 Seamless Game Music Loops (.WAV)</title>
+  <meta name="description" content="Audition seamless looping Chiptune, Cozy Lo-Fi, RPG Dungeon &amp; Sci-Fi Synth game soundtrack loops in your browser and download free 44.1 kHz .WAV samples." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/loopforge/index.html" />
+  <meta property="og:title" content="LoopForge Music Pack — 20 Seamless 44.1kHz Stereo Game Loops" />
+  <meta property="og:description" content="Zero-click seamless looping game soundtracks across 4 genres. Play live loops in browser &amp; grab 5 free CC0 tracks." />
+  <meta property="og:image" content="https://oscarinusz.github.io/streamcraft-studio/loopforge/tracklist-showcase.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicAlbum",
+    "name": "LoopForge Indie Music Pack — 20 Seamless Game Loops (.WAV)",
+    "genre": ["Chiptune", "Lo-Fi", "RPG Soundtrack", "Sci-Fi Synthwave"],
+    "offers": [
+      { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "name": "Free Starter (5 Seamless Loops)" },
+      { "@type": "Offer", "price": "9", "priceCurrency": "EUR", "name": "Pro Commercial Pack (20 Seamless Stereo WAV Loops)" }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #070a12;
+      --panel: rgba(17, 22, 36, 0.9);
+      --border: rgba(148, 163, 184, 0.22);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --purple: #a855f7;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 20% 10%, rgba(168, 85, 247, 0.14), transparent 42%), var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      line-height: 1.55;
+    }
+    .container { width: min(1180px, 92vw); margin: 0 auto; }
+    .topbar { position: sticky; top: 0; z-index: 20; background: rgba(7, 10, 18, 0.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+    .topbar-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 14px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 800; font-size: 18px; }
+    .mark { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 9px; background: linear-gradient(135deg, var(--purple), var(--accent)); color: #ffffff; font-weight: 900; font-size: 13px; }
+    .nav { display: flex; gap: 18px; }
+    .nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .nav a:hover { color: var(--text); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 18px; border-radius: 10px; border: 1px solid transparent; font-weight: 700; cursor: pointer; text-decoration: none; font-family: inherit; font-size: 14px; }
+    .btn-sm { padding: 7px 12px; font-size: 12.5px; }
+    .btn-primary { background: linear-gradient(135deg, var(--purple), var(--accent)); color: #ffffff; }
+    .btn-secondary { background: rgba(255,255,255,0.06); border-color: var(--border); color: var(--text); }
+    .btn-secondary:hover { border-color: var(--purple); }
+    .hero { padding: 48px 0 28px; text-align: center; }
+    .pill { display: inline-block; padding: 5px 14px; border-radius: 999px; background: rgba(168, 85, 247, 0.14); border: 1px solid rgba(168, 85, 247, 0.4); color: #d8b4fe; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 14px; }
+    h1 { font-size: clamp(30px, 4.5vw, 46px); line-height: 1.1; margin-bottom: 12px; }
+    .sub { max-width: 720px; margin: 0 auto 22px; color: var(--muted); font-size: 16px; }
+    .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-bottom: 26px; }
+    .loop-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 16px; }
+    .loop-card { padding: 16px; border-radius: 12px; background: #050810; border: 1px solid var(--border); display: flex; flex-direction: column; gap: 10px; }
+    .loop-card.playing { border-color: var(--purple); box-shadow: 0 0 0 1px rgba(168, 85, 247, 0.4); }
+    .loop-meta { display: flex; justify-content: space-between; font-size: 11px; font-weight: 800; color: #d8b4fe; text-transform: uppercase; letter-spacing: 0.06em; }
+    .ui-img { width: 100%; border-radius: 12px; border: 1px solid var(--border); display: block; margin-top: 14px; }
+    .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 16px; }
+    .tier-box { padding: 22px; border-radius: 14px; background: rgba(255,255,255,0.03); border: 1px solid var(--border); }
+    .tier-box.pro { border-color: rgba(168, 85, 247, 0.55); }
+    .tier-box ul { padding-left: 18px; color: var(--muted); font-size: 14px; margin: 12px 0; }
+    .tier-box li { margin-bottom: 6px; }
+    .footer { border-top: 1px solid var(--border); padding: 22px 0; color: var(--muted); font-size: 13px; margin-top: 24px; }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .footer a { color: #d8b4fe; text-decoration: none; }
+    @media (max-width: 820px) { .loop-grid, .compare-grid { grid-template-columns: 1fr; } .nav { display: none; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand"><span class="mark">LF</span><span>LoopForge <span style="color:#d8b4fe">Music</span></span></a>
+      <nav class="nav">
+        <a href="#loop-player">Seamless Player</a>
+        <a href="#waveforms">4 Genres</a>
+        <a href="../pixelforge/index.html">PixelForge RPG</a>
+        <a href="../gameforge/index.html">GameForge SFX</a>
+      </nav>
+      <a href="https://streamcraftstudio.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Creator Store on itch.io</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="pill">44.1 kHz 16-bit Stereo .WAV • Zero Content-ID • Seamless Loops</div>
+      <h1>LoopForge: 20 Seamless Indie Game Loops</h1>
+      <p class="sub">Press Play below to audition 8 real seamless looping tracks across Chiptune, Cozy Lo-Fi, RPG Dungeon &amp; Sci-Fi Synth — or download free CC0 .WAV samples right here.</p>
+      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px;">
+        <a href="#loop-player" class="btn btn-primary">▶ Launch Seamless Loop Auditioner</a>
+        <a href="#waveforms" class="btn btn-secondary">Inspect Tracklist &amp; Waveforms</a>
+      </div>
+    </section>
+
+    <section id="loop-player" class="panel">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+        <div>
+          <h2 style="font-size:22px;">Live Web-Audio Seamless Music Loop Auditioner</h2>
+          <p style="color:var(--muted); font-size:14px;">Every track wraps seamlessly back to bar 1 with zero click. Click Play Loop or Download .WAV sample.</p>
+        </div>
+        <button type="button" id="stop-all-audio" class="btn btn-secondary btn-sm">■ Stop Playback</button>
+      </div>
+      <div id="loop-grid" class="loop-grid"></div>
+      <div id="lf-status" style="color:#86efac; font-size:13px; font-weight:600; margin-top:12px;"></div>
+    </section>
+
+    <section id="waveforms" class="panel">
+      <h2 style="font-size:22px;">20 Studio-Clean Stereo .WAV Loops Across 4 Genres</h2>
+      <p style="color:var(--muted); font-size:14px;">Includes Chiptune Retro (5), Cozy Lo-Fi (5), RPG Dungeon (5), and Sci-Fi Synth (5) with BPM &amp; Key tracklist.</p>
+      <img src="./tracklist-showcase.png" alt="LoopForge 20 Seamless Game Music Loops waveforms" class="ui-img" />
+    </section>
+
+    <section class="panel">
+      <h2 style="font-size:22px;">Free Starter vs. Pro Commercial Soundtrack Kit</h2>
+      <div class="compare-grid">
+        <div class="tier-box">
+          <span style="color:#86efac; font-size:11px; font-weight:800;">CC0 PUBLIC DOMAIN — FREE</span>
+          <h3>LoopForge Free Starter (5 Full Loops)</h3>
+          <ul>
+            <li>5 full 44.1 kHz 16-bit Stereo .WAV seamless tracks across all 4 genres</li>
+            <li>CC0 safe for game jams, YouTube/Twitch streams &amp; prototypes</li>
+          </ul>
+          <a href="#loop-player" class="btn btn-secondary btn-sm">Audition &amp; Download Above ↑</a>
+        </div>
+        <div class="tier-box pro">
+          <span style="color:#d8b4fe; font-size:11px; font-weight:800;">COMMERCIAL LICENSE — 9€</span>
+          <h3>LoopForge Pro Complete Pack (20 Loops)</h3>
+          <ul>
+            <li>All 20 seamless 44.1 kHz Stereo .WAV loops (12.6s–24s exact-bar loops)</li>
+            <li>TRACKLIST_BPM_KEY.txt + Commercial Royalty-Free License (Content-ID safe)</li>
+          </ul>
+          <a href="https://streamcraftstudio.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View Creator Catalog on itch.io →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft &amp; LoopForge Studio</span>
+      <a href="../pixelforge/index.html">Explore PixelForge RPG Pack →</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initLoopForgePlayer() {
+      const TRACKS = [
+        { id: 'chip-hero', genre: '01 Chiptune Retro', name: 'Pixel Overworld Hero', bpm: 136, key: 'C Major', style: 'chip', roots: [48, 45, 41, 43], scale: [0, 2, 4, 7, 9, 12] },
+        { id: 'chip-boss', genre: '01 Chiptune Retro', name: 'Boss Dungeon Rush', bpm: 152, key: 'A Minor', style: 'chip', roots: [45, 41, 43, 40], scale: [0, 2, 3, 7, 8, 12] },
+        { id: 'lofi-tavern', genre: '02 Cozy Lo-Fi', name: 'Rainy Tavern Coffee', bpm: 84, key: 'F Maj7', style: 'lofi', roots: [41, 40, 38, 36], scale: [0, 2, 4, 7, 9, 11] },
+        { id: 'lofi-market', genre: '02 Cozy Lo-Fi', name: 'Village Market Morning', bpm: 92, key: 'C Maj7', style: 'lofi', roots: [48, 45, 41, 43], scale: [0, 2, 4, 7, 9, 11] },
+        { id: 'rpg-catacomb', genre: '03 RPG Dungeon', name: 'Shadow Catacombs', bpm: 108, key: 'D Minor', style: 'rpg', roots: [38, 46, 43, 45], scale: [0, 2, 3, 7, 8, 12] },
+        { id: 'rpg-grove', genre: '03 RPG Dungeon', name: 'Enchanted Grove Harp', bpm: 104, key: 'G Major', style: 'rpg', roots: [43, 40, 38, 43], scale: [0, 2, 4, 7, 9, 12] },
+        { id: 'scifi-grid', genre: '04 Sci-Fi Synth', name: 'Cyber Grid Runner', bpm: 120, key: 'A Minor', style: 'scifi', roots: [33, 41, 36, 43], scale: [0, 3, 5, 7, 10, 12] },
+        { id: 'scifi-orbit', genre: '04 Sci-Fi Synth', name: 'Orbital Station Drift', bpm: 102, key: 'D Minor', style: 'scifi', roots: [38, 44, 41, 45], scale: [0, 3, 5, 7, 10, 12] }
+      ];
+
+      const SR = 44100;
+      let ctx = null;
+      let activeSource = null;
+      let activeId = null;
+      const cache = new Map();
+
+      function m2f(m) { return 440 * Math.pow(2, (m - 69) / 12); }
+
+      function renderTrackSamples(tr) {
+        if (cache.has(tr.id)) return cache.get(tr.id);
+        const stepDur = 60 / tr.bpm / 4;
+        const totalSteps = 64; // 4 seamless bars
+        const n = Math.round(totalSteps * stepDur * SR);
+        const left = new Float32Array(n);
+        const right = new Float32Array(n);
+
+        function addNote(startIdx, freq, dur, kind, amp, pan) {
+          const m = Math.max(64, Math.round(dur * SR));
+          const gl = Math.cos((pan + 1) * Math.PI / 4) * amp;
+          const gr = Math.sin((pan + 1) * Math.PI / 4) * amp;
+          for (let i = 0; i < m; i++) {
+            const t = i / SR;
+            let s = 0;
+            if (kind === 'pulse') {
+              s = ((t * freq) % 1) < 0.25 ? 1 : -1;
+              s *= Math.min(1, t / 0.005) * Math.exp(-t * 5.0);
+            } else if (kind === 'rhodes') {
+              s = 0.75 * Math.sin(6.28318 * freq * t) + 0.25 * Math.sin(12.5663 * freq * t) * Math.exp(-t * 6);
+              s *= Math.min(1, t / 0.01) * Math.exp(-t * 2.2);
+            } else if (kind === 'bass') {
+              const ph = (t * freq) % 1;
+              s = 0.65 * Math.sin(6.28318 * ph) + 0.35 * (2 * Math.abs(2 * ph - 1) - 1);
+              s *= Math.min(1, t / 0.008) * Math.exp(-t * 2.4);
+            } else {
+              s = 0.65 * Math.sin(6.28318 * freq * t) + 0.35 * (2 * ((t * freq) % 1) - 1);
+              s *= Math.min(1, t / 0.008) * Math.exp(-t * 3.6);
+            }
+            const fade = Math.min(1, i / 48) * Math.min(1, (m - i) / 48);
+            const idx = (startIdx + i) % n;
+            left[idx] += s * fade * gl;
+            right[idx] += s * fade * gr;
+          }
+        }
+
+        const pattern = [0, 2, 1, 3, 2, 4, 3, 5, 0, 3, 4, 2, 5, 4, 3, 1];
+        for (let step = 0; step < totalSteps; step++) {
+          const pos = Math.round(step * stepDur * SR);
+          const ci = Math.floor(step / 16) % 4;
+          const root = tr.roots[ci];
+          if (step % 4 === 0 || (tr.style === 'scifi' && step % 2 === 0)) {
+            addNote(pos, m2f(root), stepDur * 1.6, 'bass', 0.26, 0);
+          }
+          if (step % 16 === 0) {
+            const chordKind = tr.style === 'lofi' ? 'rhodes' : (tr.style === 'chip' ? 'pulse' : 'saw');
+            [0, 3, 7].forEach((iv, k) => addNote(pos, m2f(root + 12 + iv), stepDur * 14, chordKind, 0.09, -0.3 + k * 0.3));
+          }
+          if ((tr.style !== 'lofi' && step % 2 === 0) || (tr.style === 'lofi' && (step % 4 === 0 || step % 16 === 6))) {
+            const deg = tr.scale[pattern[step % 16] % tr.scale.length];
+            const leadKind = tr.style === 'chip' ? 'pulse' : (tr.style === 'lofi' ? 'rhodes' : 'saw');
+            addNote(pos, m2f(root + 24 + deg), stepDur * 1.9, leadKind, 0.16, step % 4 === 0 ? -0.15 : 0.15);
+          }
+        }
+
+        let peak = 0;
+        for (let i = 0; i < n; i++) peak = Math.max(peak, Math.abs(left[i]), Math.abs(right[i]));
+        if (peak > 0.001) {
+          const gain = 0.85 / peak;
+          for (let i = 0; i < n; i++) { left[i] *= gain; right[i] *= gain; }
+        }
+        const res = { left, right, n };
+        cache.set(tr.id, res);
+        return res;
+      }
+
+      function stopPlayback() {
+        if (activeSource) { try { activeSource.stop(); } catch (_) {} activeSource = null; }
+        activeId = null;
+        document.querySelectorAll('.loop-card').forEach((c) => c.classList.remove('playing'));
+      }
+
+      function toggleTrack(tr, card) {
+        if (activeId === tr.id) { stopPlayback(); document.getElementById('lf-status').textContent = 'Stopped playback.'; return; }
+        stopPlayback();
+        if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
+        if (ctx.state === 'suspended') ctx.resume();
+        const data = renderTrackSamples(tr);
+        const ab = ctx.createBuffer(2, data.n, SR);
+        ab.getChannelData(0).set(data.left);
+        ab.getChannelData(1).set(data.right);
+        const src = ctx.createBufferSource();
+        src.buffer = ab;
+        src.loop = true;
+        src.connect(ctx.destination);
+        src.start();
+        activeSource = src;
+        activeId = tr.id;
+        card.classList.add('playing');
+        document.getElementById('lf-status').textContent = 'Looping seamlessly: ' + tr.name + ' (' + tr.bpm + ' BPM)';
+      }
+
+      function downloadWav(tr) {
+        const data = renderTrackSamples(tr);
+        const dataBytes = data.n * 4;
+        const buf = new ArrayBuffer(44 + dataBytes);
+        const dv = new DataView(buf);
+        function ws(off, s) { for (let i = 0; i < s.length; i++) dv.setUint8(off + i, s.charCodeAt(i)); }
+        ws(0, 'RIFF'); dv.setUint32(4, 36 + dataBytes, true); ws(8, 'WAVE');
+        ws(12, 'fmt '); dv.setUint32(16, 16, true); dv.setUint16(20, 1, true);
+        dv.setUint16(22, 2, true); dv.setUint32(24, SR, true); dv.setUint32(28, SR * 4, true);
+        dv.setUint16(32, 4, true); dv.setUint16(34, 16, true); ws(36, 'data'); dv.setUint32(40, dataBytes, true);
+        let p = 44;
+        for (let i = 0; i < data.n; i++) {
+          dv.setInt16(p, Math.max(-32768, Math.min(32767, Math.round(data.left[i] * 32767))), true); p += 2;
+          dv.setInt16(p, Math.max(-32768, Math.min(32767, Math.round(data.right[i] * 32767))), true); p += 2;
+        }
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([buf], { type: 'audio/wav' }));
+        a.download = tr.id + '-' + tr.bpm + 'bpm-loop.wav';
+        a.click();
+        document.getElementById('lf-status').textContent = 'Downloaded free 44.1 kHz Stereo .WAV sample: ' + a.download;
+      }
+
+      const grid = document.getElementById('loop-grid');
+      TRACKS.forEach((tr) => {
+        const card = document.createElement('div');
+        card.className = 'loop-card';
+        card.innerHTML = '<div class="loop-meta"><span>' + tr.genre + '</span><span>' + tr.bpm + ' BPM • ' + tr.key + '</span></div><strong style="font-size:15px;">' + tr.name + '</strong>';
+        const row = document.createElement('div');
+        row.style.cssText = 'display:flex; gap:8px; flex-wrap:wrap;';
+        const playBtn = document.createElement('button');
+        playBtn.type = 'button'; playBtn.className = 'btn btn-primary btn-sm'; playBtn.textContent = '▶ Play Seamless Loop';
+        playBtn.addEventListener('click', () => toggleTrack(tr, card));
+        const dlBtn = document.createElement('button');
+        dlBtn.type = 'button'; dlBtn.className = 'btn btn-secondary btn-sm'; dlBtn.textContent = 'Download .WAV';
+        dlBtn.addEventListener('click', () => downloadWav(tr));
+        row.append(playBtn, dlBtn);
+        card.appendChild(row);
+        grid.appendChild(card);
+      });
+      document.getElementById('stop-all-audio').addEventListener('click', () => { stopPlayback(); document.getElementById('lf-status').textContent = 'Stopped playback.'; });
+    })();
+  </script>
+</body>
+</html>

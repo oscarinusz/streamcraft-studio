@@ -605,7 +605,11 @@ function buildSitemapXml(niches) {
     `${base}tools/discord-server-banner-maker.html`,
     `${base}tools/twitch-command-generator.html`,
     `${base}tools/youtube-title-tag-generator.html`,
+    `${base}tools/twitch-emote-resizer.html`,
+    `${base}tools/spritesheet-slicer-previewer.html`,
     `${base}gameforge/index.html`,
+    `${base}pixelforge/index.html`,
+    `${base}loopforge/index.html`,
     `${base}es/overlays-obs-gratis.html`,
     `${base}pt/overlays-obs-gratis.html`,
     `${base}fr/overlays-obs-gratuits.html`,
@@ -625,6 +629,26 @@ function buildRssFeedXml(niches) {
   const base = STUDIO_CONFIG.links.liveSiteUrl;
   const now = new Date().toUTCString();
   const items = [
+    {
+      title: 'PixelForge RPG Pack — 80 Pixel Icons + 48 Seamless Dungeon/Forest Tiles',
+      link: `${base}pixelforge/index.html`,
+      desc: 'Inspect 16x16 & 32x32 RPG pixel art sprites in browser and grab 128 commercial assets.',
+    },
+    {
+      title: 'LoopForge Indie Music Pack — 20 Seamless Stereo .WAV Game Loops',
+      link: `${base}loopforge/index.html`,
+      desc: 'Play Chiptune, Cozy Lo-Fi, RPG Dungeon & Sci-Fi Synth seamless loops live in browser.',
+    },
+    {
+      title: 'Free Twitch Emote & Sub Badge Resizer (112/56/28px PNG)',
+      link: `${base}tools/twitch-emote-resizer.html`,
+      desc: 'Resize any artwork or pixel art into exact Twitch/Discord emote & badge sizes free.',
+    },
+    {
+      title: 'Free Sprite Sheet Slicer, Animator & JSON Exporter (Godot/Unity)',
+      link: `${base}tools/spritesheet-slicer-previewer.html`,
+      desc: 'Preview sprite sheet animations live at any FPS and export atlas.json frame maps.',
+    },
     {
       title: 'GameForge Kit — 100 Game SFX (.WAV) + 60 UI Sprites (.PNG)',
       link: `${base}gameforge/index.html`,
@@ -725,9 +749,13 @@ function buildLlmsTxt(niches) {
 - [Discord Server Banner Maker](${base}tools/discord-server-banner-maker.html)
 - [Twitch & Nightbot Chat Command Generator](${base}tools/twitch-command-generator.html)
 - [YouTube Title, Chapters & SEO Tag Builder](${base}tools/youtube-title-tag-generator.html)
+- [Twitch Emote & Sub Badge Resizer](${base}tools/twitch-emote-resizer.html)
+- [Sprite Sheet Slicer & Animation Previewer](${base}tools/spritesheet-slicer-previewer.html)
 
-## Product Line #2 — GameForge Kit (Indie Game Devs)
+## Indie Game Asset Lines (GameForge, PixelForge, LoopForge)
 - [GameForge Kit Interactive HTML5 SFX & UI Showcase](${base}gameforge/index.html): 100 44.1kHz .WAV SFX + 60 transparent Game UI PNGs across 3 themes.
+- [PixelForge RPG Pack Interactive Inspector](${base}pixelforge/index.html): 80 Pixel RPG Icons + 48 Seamless Dungeon/Forest Tiles (16x16 & 32x32).
+- [LoopForge Indie Music Pack Seamless Player](${base}loopforge/index.html): 20 seamless 44.1kHz stereo .WAV loops across Chiptune, Lo-Fi, RPG & Sci-Fi.
 
 ## Multilingual Hubs (5 Languages)
 - [Español: Overlays OBS Gratis y Widgets](${base}es/overlays-obs-gratis.html)
@@ -764,6 +792,8 @@ function build() {
   copyRecursive(SRC_DIR, path.join(DOCS_DIR, 'src'));
   copyRecursive(path.join(SITE_DIR, 'tools'), path.join(DOCS_DIR, 'tools'));
   copyRecursive(path.join(SITE_DIR, 'gameforge'), path.join(DOCS_DIR, 'gameforge'));
+  copyRecursive(path.join(SITE_DIR, 'pixelforge'), path.join(DOCS_DIR, 'pixelforge'));
+  copyRecursive(path.join(SITE_DIR, 'loopforge'), path.join(DOCS_DIR, 'loopforge'));
   fs.writeFileSync(path.join(DOCS_DIR, '.nojekyll'), '');
 
   for (const page of SEO_PAGES) {
@@ -956,7 +986,7 @@ function build() {
   if (fs.existsSync(path.join(DOCS_DIR, 'status.json'))) {
     fs.copyFileSync(path.join(DOCS_DIR, 'status.json'), path.join(ROOT, 'status.json'));
   }
-  for (const dirName of ['assets', 'tools', 'gameforge', 'niches', 'es', 'pt', 'fr', 'de']) {
+  for (const dirName of ['assets', 'tools', 'gameforge', 'pixelforge', 'loopforge', 'niches', 'es', 'pt', 'fr', 'de']) {
     const srcSub = path.join(DOCS_DIR, dirName);
     const destSub = path.join(ROOT, dirName);
     fs.rmSync(destSub, { recursive: true, force: true });

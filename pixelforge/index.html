@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PixelForge RPG Pack — 80 Pixel Icons + 48 Seamless Dungeon/Forest Tiles</title>
+  <meta name="description" content="Inspect 16x16 &amp; 32x32 RPG pixel art sprites with live pixel zoom, download free CC0 PNG samples, or grab the 128-asset PixelForge RPG Pack for Godot, Unity &amp; RPG Maker." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/pixelforge/index.html" />
+  <meta property="og:title" content="PixelForge RPG Pack — 80 Pixel Icons + 48 Seamless Tiles" />
+  <meta property="og:description" content="Interactive pixel-art RPG sprite &amp; tileset inspector + instant CC0 PNG downloads." />
+  <meta property="og:image" content="https://oscarinusz.github.io/streamcraft-studio/pixelforge/sprites-showcase.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "PixelForge RPG Pack — 80 Pixel Icons + 48 Seamless Tiles",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Godot, Unity, RPG Maker, GameMaker, HTML5",
+    "offers": [
+      { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "name": "Free Starter (40 RPG Assets)" },
+      { "@type": "Offer", "price": "7", "priceCurrency": "EUR", "name": "Pro Commercial Pack (128 RPG Assets + atlas.json)" }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #080b14;
+      --panel: rgba(18, 24, 38, 0.9);
+      --border: rgba(148, 163, 184, 0.22);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --gold: #facc15;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 20% 10%, rgba(250, 204, 21, 0.1), transparent 42%), var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      line-height: 1.55;
+    }
+    .container { width: min(1180px, 92vw); margin: 0 auto; }
+    .topbar { position: sticky; top: 0; z-index: 20; background: rgba(8, 11, 20, 0.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+    .topbar-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 14px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 800; font-size: 18px; }
+    .mark { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 9px; background: linear-gradient(135deg, var(--gold), #f59e0b); color: #0b101d; font-weight: 900; font-size: 13px; }
+    .nav { display: flex; gap: 18px; }
+    .nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .nav a:hover { color: var(--text); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 18px; border-radius: 10px; border: 1px solid transparent; font-weight: 700; cursor: pointer; text-decoration: none; font-family: inherit; font-size: 14px; }
+    .btn-sm { padding: 7px 12px; font-size: 12.5px; }
+    .btn-primary { background: linear-gradient(135deg, var(--gold), #f59e0b); color: #0b101d; }
+    .btn-secondary { background: rgba(255,255,255,0.06); border-color: var(--border); color: var(--text); }
+    .btn-secondary:hover { border-color: var(--gold); }
+    .hero { padding: 48px 0 28px; text-align: center; }
+    .pill { display: inline-block; padding: 5px 14px; border-radius: 999px; background: rgba(250, 204, 21, 0.12); border: 1px solid rgba(250, 204, 21, 0.35); color: var(--gold); font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 14px; }
+    h1 { font-size: clamp(30px, 4.5vw, 46px); line-height: 1.1; margin-bottom: 12px; }
+    .sub { max-width: 720px; margin: 0 auto 22px; color: var(--muted); font-size: 16px; }
+    .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-bottom: 26px; }
+    .inspector-wrap { display: grid; grid-template-columns: 1fr 340px; gap: 22px; align-items: start; margin-top: 16px; }
+    .sprite-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .sprite-btn { background: #050810; border: 1px solid var(--border); border-radius: 12px; padding: 10px; color: var(--text); cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; }
+    .sprite-btn.active { border-color: var(--gold); background: rgba(250, 204, 21, 0.08); }
+    .preview-card { background: #050810; border: 1px solid var(--border); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+    .checker { background-image: linear-gradient(45deg, #111827 25%, transparent 25%), linear-gradient(-45deg, #111827 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #111827 75%), linear-gradient(-45deg, transparent 75%, #111827 75%); background-size: 16px 16px; background-position: 0 0, 0 8px, 8px -8px, -8px 0; border: 1px solid var(--border); border-radius: 12px; padding: 12px; }
+    canvas { image-rendering: pixelated; display: block; }
+    .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 16px; }
+    .tier-box { padding: 22px; border-radius: 14px; background: rgba(255,255,255,0.03); border: 1px solid var(--border); }
+    .tier-box.pro { border-color: rgba(250, 204, 21, 0.5); }
+    .tier-box ul { padding-left: 18px; color: var(--muted); font-size: 14px; margin: 12px 0; }
+    .tier-box li { margin-bottom: 6px; }
+    .ui-img { width: 100%; border-radius: 12px; border: 1px solid var(--border); display: block; margin-top: 14px; }
+    .footer { border-top: 1px solid var(--border); padding: 22px 0; color: var(--muted); font-size: 13px; margin-top: 24px; }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .footer a { color: var(--gold); text-decoration: none; }
+    @media (max-width: 900px) { .inspector-wrap, .compare-grid { grid-template-columns: 1fr; } .sprite-grid { grid-template-columns: repeat(3, 1fr); } .nav { display: none; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand"><span class="mark">PF</span><span>PixelForge <span style="color:var(--gold)">RPG</span></span></a>
+      <nav class="nav">
+        <a href="#inspector">Sprite Inspector</a>
+        <a href="#showcase">128 Asset Grid</a>
+        <a href="../loopforge/index.html">LoopForge Music</a>
+        <a href="../tools/spritesheet-slicer-previewer.html">Sprite Slicer Tool</a>
+      </nav>
+      <a href="https://streamcraftstudio.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Creator Store on itch.io</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="pill">16×16 Native • 32×32 &amp; 64×64 Nearest-Neighbor Exports</div>
+      <h1>PixelForge RPG: 80 Icons + 48 Seamless Tiles</h1>
+      <p class="sub">Inspect authentic RPG pixel sprites live in your browser, download free CC0 16×16/32×32 PNG samples below, or grab all 128 sprites &amp; tilesets with atlas.json.</p>
+      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px;">
+        <a href="#inspector" class="btn btn-primary">Inspect &amp; Download Free Sprites</a>
+        <a href="#showcase" class="btn btn-secondary">View All 128 Assets Showcase</a>
+      </div>
+    </section>
+
+    <section id="inspector" class="panel">
+      <h2 style="font-size:22px;">Interactive Pixel Sprite Inspector &amp; Free Sample Exporter</h2>
+      <p style="color:var(--muted); font-size:14px;">Click any sprite below to inspect pixels at 1×–12× zoom and download crisp transparent .PNG files (CC0 free starter sample).</p>
+      <div class="inspector-wrap">
+        <div id="sprite-grid" class="sprite-grid"></div>
+        <div class="preview-card">
+          <strong id="sel-title" style="font-size:16px;">Ruby Sword</strong>
+          <div class="checker"><canvas id="zoom-canvas" width="192" height="192"></canvas></div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap; justify-content:center;">
+            <button type="button" class="btn btn-secondary btn-sm" id="toggle-grid">Toggle Pixel Grid</button>
+            <button type="button" class="btn btn-primary btn-sm" id="dl-16">PNG 16×16</button>
+            <button type="button" class="btn btn-primary btn-sm" id="dl-32">PNG 32×32</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="dl-64">PNG 64×64</button>
+          </div>
+          <span id="pf-msg" style="color:#86efac; font-size:12.5px; font-weight:600;"></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="showcase" class="panel">
+      <h2 style="font-size:22px;">All 80 RPG Icons + Dungeon Stone &amp; Overworld Forest Tileset</h2>
+      <p style="color:var(--muted); font-size:14px;">Includes master PNG spritesheets, atlas.json frame coordinates, weapons, shields, armor, potions, food, gems, keys, chests, dungeon &amp; forest tiles.</p>
+      <img src="./sprites-showcase.png" alt="PixelForge RPG 80 icons and 48 tiles showcase" class="ui-img" />
+    </section>
+
+    <section class="panel">
+      <h2 style="font-size:22px;">Free Starter vs. Pro Commercial Pack</h2>
+      <div class="compare-grid">
+        <div class="tier-box">
+          <span style="color:#86efac; font-size:11px; font-weight:800;">CC0 PUBLIC DOMAIN — FREE</span>
+          <h3>PixelForge Free Starter (40 Assets)</h3>
+          <ul>
+            <li>25 RPG Icons + 15 Dungeon/Overworld Tiles (16×16 &amp; 32×32)</li>
+            <li>CC0 Public Domain license for game jams &amp; prototypes</li>
+          </ul>
+          <a href="#inspector" class="btn btn-secondary btn-sm">Download Free PNGs Above ↑</a>
+        </div>
+        <div class="tier-box pro">
+          <span style="color:var(--gold); font-size:11px; font-weight:800;">COMMERCIAL LICENSE — 7€</span>
+          <h3>PixelForge Pro Pack (128 Assets + Sheets)</h3>
+          <ul>
+            <li>All 80 RPG Icons (16×16, 32×32, 64×64 PNG) across 5 categories</li>
+            <li>All 48 Seamless Dungeon &amp; Forest Tiles (16×16 &amp; 32×32)</li>
+            <li>Master PNG Spritesheets + atlas.json + Commercial License</li>
+          </ul>
+          <a href="https://streamcraftstudio.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View Creator Catalog on itch.io →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft &amp; PixelForge Studio</span>
+      <a href="../tools/index.html">Explore 12 Free Creator Tools ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initPixelForge() {
+      const PAL = {
+        '.': null, '#': '#14101c', 'k': '#2a2234', 'w': '#6e4426', 'W': '#a66e3e',
+        'g': '#b2842a', 'G': '#f4c644', '4': '#f8faff', 'c': '#dcc3a2', 'S': '#c4d2e4',
+        'r1': '#941a30', 'r2': '#e0364e', 'r3': '#ff8692',
+        'b1': '#1c48a2', 'b2': '#3886ee', 'b3': '#8eceff',
+        'e1': '#18763e', 'e2': '#34c268', 'e3': '#8af4a2',
+        'o1': '#a87018', 'o2': '#ebb22c', 'o3': '#ffe46c',
+        'p1': '#622a92', 'p2': '#a456e2', 'p3': '#dea2ff'
+      };
+      const SPRITES = [
+        { id: 'sword-ruby', name: 'Ruby Sword', tint: 'r', rows: ['................','............###.','...........#34#.','..........#332#.','.........#3221#.','........#3221#..','.......#3221#...','......#3221#....','..##.#3221#.....','..#g##221#......','...#G#21#.......','...#wGG#........','..#W#gG#........','.#G#.#g#........','.###............','................'] },
+        { id: 'sword-ice', name: 'Arcane Blade', tint: 'b', rows: ['.............###','............#34#','...........#332#','..........#3321#','.........#3221#.','........#3221#..','.......#3221#...','......#3221#....','.###.#3221#.....','.#gG##221#......','..#GG#21#.......','...#wGG#........','..#W##gG#.......','.#w#..#G#.......','.##.............','................'] },
+        { id: 'shield-royal', name: 'Royal Shield', tint: 'b', rows: ['................','..############..','.#GGGGGGGGGGGG#.','.#G3322221111G#.','.#G3432211111G#.','.#G3322G11111G#.','.#G222GGG1111G#.','..#G222G1111G#..','..#G22211111G#..','...#G211111G#...','...#G111111G#...','....#G1111G#....','.....#G11G#.....','......#GG#......','.......##.......','................'] },
+        { id: 'hat-wizard', name: 'Wizard Hat', tint: 'b', rows: ['........##......','.......#32#.....','......#3221#....','.....#32221#....','.....#22211#....','....#322111#....','....#222111#....','...#GGGGGGGG#...','..#GGGGGGGGGG#..','.#322221111111#.','#33222211111111#','.##############.','................','................','................','................'] },
+        { id: 'potion-hp', name: 'Health Potion', tint: 'r', rows: ['................','......####......','......#cc#......','.....#GGGG#.....','......#S1#......','.....##S1##.....','...##S3321S##...','..#S34322211S#..','.#S3432222111S#.','.#S3322222111S#.','.#S2222221111S#.','..#S22211111S#..','...#S111111S#...','....########....','................','................'] },
+        { id: 'potion-mp', name: 'Mana Potion', tint: 'b', rows: ['................','......####......','......#cc#......','.....#GGGG#.....','......#S1#......','.....##S1##.....','...##S3321S##...','..#S34322211S#..','.#S3432222111S#.','.#S3322222111S#.','.#S2222221111S#.','..#S22211111S#..','...#S111111S#...','....########....','................','................'] },
+        { id: 'potion-st', name: 'Stamina Elixir', tint: 'e', rows: ['................','......####......','......#cc#......','.....#GGGG#.....','......#S1#......','....###S1###....','...#S343211S#...','..#S34322211S#..','..#S33222111S#..','...#S222111S#...','....#S2111S#....','.....#S11S#.....','......####......','................','................','................'] },
+        { id: 'gem-amethyst', name: 'Arcane Gem', tint: 'p', rows: ['.......##.......','.....##34##.....','...##343321##...','..#3433322111#..','..#3322432111#..','..#3222222111#..','..#2222221111#..','..#2222111111#..','...##211111##...','.....##11##.....','.......##.......','................','................','................','................','................'] },
+        { id: 'chest-gold', name: 'Treasure Chest', tint: 'o', rows: ['..############..','.#GGGGGGGGGGGG#.','.#WWGGGGGGGGWW#.','#wwwwGGGGGGwwww#','#34GGGGGGGGGG43#','#G33GGGGGGGG33G#','#GGGGGGGGGGGGGG#','#WWWW#G43G#WWWW#','#wwww#GGGG#wwww#','#wwwwwwwwwwwwww#','.##############.','................','................','................','................','................'] },
+        { id: 'crown-king', name: 'Royal Crown', tint: 'o', rows: ['................','................','..##...##...##..','.#34#.#34#.#32#.','.#32#.#32#.#21#.','.#32###22###11#.','.#332222222211#.','.#22G432243G11#.','.#22G321132G11#.','.#GGGGGGGGGGGG#.','.#111111111111#.','..############..','................','................','................','................'] },
+        { id: 'key-gold', name: 'Dungeon Key', tint: 'o', rows: ['................','....######......','..##343321##....','.#343####221#...','.#32#....#21#...','.#32#....#21#...','.#21######11#...','..##221111##....','.....#21#.......','.....#21#.......','.....#21###.....','.....#2132#.....','.....#21###.....','.....#21##......','.....#113#......','......###.......'] },
+        { id: 'heart-ruby', name: 'Pixel Heart', tint: 'r', rows: ['................','................','..####....####..','.#3432#..#2221#.','#343222##222211#','#33222222222111#','#22222222221111#','#22222222211111#','.#222222111111#.','..#2222111111#..','...#22111111#...','....#111111#....','.....#1111#.....','......#11#......','.......##.......','................'] }
+      ];
+
+      let activeIdx = 0;
+      let showGrid = true;
+      const gridEl = document.getElementById('sprite-grid');
+      const zoomCanvas = document.getElementById('zoom-canvas');
+      const zctx = zoomCanvas.getContext('2d');
+      const titleEl = document.getElementById('sel-title');
+      const msgEl = document.getElementById('pf-msg');
+
+      function drawSpriteToCanvas(sp, size) {
+        const c = document.createElement('canvas');
+        c.width = 16;
+        c.height = 16;
+        const ctx = c.getContext('2d');
+        for (let y = 0; y < 16; y++) {
+          const row = sp.rows[y] || '';
+          for (let x = 0; x < 16; x++) {
+            const ch = row[x] || '.';
+            const col = (ch === '1' || ch === '2' || ch === '3') ? PAL[sp.tint + ch] : PAL[ch];
+            if (col) {
+              ctx.fillStyle = col;
+              ctx.fillRect(x, y, 1, 1);
+            }
+          }
+        }
+        if (size === 16) return c;
+        const out = document.createElement('canvas');
+        out.width = size;
+        out.height = size;
+        const octx = out.getContext('2d');
+        octx.imageSmoothingEnabled = false;
+        octx.drawImage(c, 0, 0, size, size);
+        return out;
+      }
+
+      function renderActive() {
+        const sp = SPRITES[activeIdx];
+        titleEl.textContent = sp.name + ' (16×16 Pixel Art)';
+        zctx.clearRect(0, 0, 192, 192);
+        const scaled = drawSpriteToCanvas(sp, 192);
+        zctx.imageSmoothingEnabled = false;
+        zctx.drawImage(scaled, 0, 0);
+        if (showGrid) {
+          zctx.strokeStyle = 'rgba(255,255,255,0.12)';
+          zctx.lineWidth = 1;
+          for (let i = 12; i < 192; i += 12) {
+            zctx.beginPath(); zctx.moveTo(i, 0); zctx.lineTo(i, 192); zctx.stroke();
+            zctx.beginPath(); zctx.moveTo(0, i); zctx.lineTo(192, i); zctx.stroke();
+          }
+        }
+        Array.from(gridEl.children).forEach((el, idx) => el.classList.toggle('active', idx === activeIdx));
+      }
+
+      SPRITES.forEach((sp, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'sprite-btn';
+        const thumb = drawSpriteToCanvas(sp, 48);
+        btn.appendChild(thumb);
+        const lbl = document.createElement('span');
+        lbl.textContent = sp.name;
+        btn.appendChild(lbl);
+        btn.addEventListener('click', () => { activeIdx = idx; renderActive(); });
+        gridEl.appendChild(btn);
+      });
+
+      function dl(sz) {
+        const sp = SPRITES[activeIdx];
+        const c = drawSpriteToCanvas(sp, sz);
+        c.toBlob((blob) => {
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(blob);
+          a.download = sp.id + '-' + sz + 'x' + sz + '.png';
+          a.click();
+          msgEl.textContent = 'Downloaded ' + a.download + ' (CC0 Free Sample)';
+        });
+      }
+
+      document.getElementById('toggle-grid').addEventListener('click', () => { showGrid = !showGrid; renderActive(); });
+      document.getElementById('dl-16').addEventListener('click', () => dl(16));
+      document.getElementById('dl-32').addEventListener('click', () => dl(32));
+      document.getElementById('dl-64').addEventListener('click', () => dl(64));
+      renderActive();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Twitch Emote &amp; Sub Badge Resizer (112px, 56px, 28px PNG) | StreamCraft</title>
+  <meta name="description" content="Resize any image or pixel art emote into exact Twitch (112x112, 56x56, 28x28), Badge (72x72, 36x36, 18x18) &amp; Discord (128x128) PNGs free in browser." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/tools/twitch-emote-resizer.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .tool-layout { display: grid; grid-template-columns: 360px 1fr; gap: 22px; margin: 28px 0 48px; align-items: start; }
+    .form-box, .out-box { padding: 22px; border-radius: 16px; background: var(--panel); border: 1px solid var(--border); }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 13px; color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+    .field select, .field input { width: 100%; padding: 9px 11px; border-radius: 9px; border: 1px solid var(--border); background: #070b14; color: var(--text); font-family: inherit; }
+    .sizes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+    .size-card { background: #0b101d; border: 1px solid var(--border); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    .size-card canvas { background: repeating-conic-gradient(#1e293b 0% 25%, #0f172a 0% 50%) 50% / 12px 12px; border-radius: 8px; }
+    @media (max-width: 880px) { .tool-layout { grid-template-columns: 1fr; } .sizes-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand"><span class="brand-mark">SC</span><span class="brand-text">StreamCraft <small>Tools</small></span></a>
+      <nav class="nav-links"><a href="./index.html">All 12 Tools</a><a href="../index.html#studio">OBS Widgets</a><a href="../pixelforge/index.html">PixelForge RPG</a></nav>
+      <a href="https://payhip.com/b/7YU1j" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Pro OBS Pack — 19€</a>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:40px;">
+    <div class="section-head">
+      <div class="hero-pill">Instant Twitch / Kick / Discord Prep • Zero Watermark</div>
+      <h1>Free Twitch Emote &amp; Sub Badge Resizer</h1>
+      <p>Drop any PNG/JPG/WebP artwork and instantly export exact Twitch Emote (112/56/28px), Sub Badge (72/36/18px), or Discord Emote (128px) transparent PNGs.</p>
+    </div>
+
+    <div class="tool-layout">
+      <div class="form-box">
+        <div class="field">
+          <label for="file-in">Upload Emote Artwork (or test built-in sample)</label>
+          <input type="file" id="file-in" accept="image/*" />
+        </div>
+        <div class="field">
+          <label for="preset-mode">Target Size Preset</label>
+          <select id="preset-mode">
+            <option value="emote">Twitch / Kick Emotes (112 × 56 × 28 px)</option>
+            <option value="badge">Twitch Sub / Bit Badges (72 × 36 × 18 px)</option>
+            <option value="discord">Discord + Square Avatar (128 × 64 × 32 px)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="scaling-mode">Resampling Filter</label>
+          <select id="scaling-mode">
+            <option value="smooth">Smooth High-Quality (Illustrations / Logos)</option>
+            <option value="pixel">Nearest-Neighbor (Crisp Pixel Art)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="pad-range">Inner Padding: <span id="pad-val">4</span>%</label>
+          <input type="range" id="pad-range" min="0" max="16" value="4" />
+        </div>
+        <button type="button" id="sample-btn" class="btn btn-secondary" style="width:100%;">Load Sample Pixel Heart Emote</button>
+      </div>
+
+      <div class="out-box">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <h2 style="font-size:20px;">Generated Transparent Sizes</h2>
+          <button type="button" id="dl-all" class="btn btn-primary btn-sm">Download All 3 PNGs</button>
+        </div>
+        <div id="sizes-grid" class="sizes-grid"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft Studio — Client-Side Emote Resizer</span>
+      <a href="./index.html">Back to All 12 Tools ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initEmoteResizer() {
+      const PRESETS = { emote: [112, 56, 28], badge: [72, 36, 18], discord: [128, 64, 32] };
+      let sourceImg = null;
+      const canvases = [];
+
+      function buildSampleImage() {
+        const c = document.createElement('canvas');
+        c.width = 16; c.height = 16;
+        const x = c.getContext('2d');
+        const rows = [
+          '................','..####....####..','.#3432#..#2221#.','#343222##222211#',
+          '#33222222222111#','#22222222221111#','#22222222211111#','.#222222111111#.',
+          '..#2222111111#..','...#22111111#...','....#111111#....','.....#1111#.....',
+          '......#11#......','.......##.......','................','................'
+        ];
+        const map = { '#': '#14101c', '1': '#941a30', '2': '#e0364e', '3': '#ff8692', '4': '#ffffff' };
+        for (let r = 0; r < 16; r++) {
+          for (let col = 0; col < 16; col++) {
+            const fill = map[rows[r][col]];
+            if (fill) { x.fillStyle = fill; x.fillRect(col, r, 1, 1); }
+          }
+        }
+        sourceImg = c;
+        renderAll();
+      }
+
+      function renderAll() {
+        if (!sourceImg) return;
+        const sizes = PRESETS[document.getElementById('preset-mode').value] || PRESETS.emote;
+        const pixelArt = document.getElementById('scaling-mode').value === 'pixel';
+        const padPct = Number(document.getElementById('pad-range').value) / 100;
+        document.getElementById('pad-val').textContent = String(Math.round(padPct * 100));
+
+        const grid = document.getElementById('sizes-grid');
+        grid.innerHTML = '';
+        canvases.length = 0;
+
+        sizes.forEach((sz) => {
+          const card = document.createElement('div');
+          card.className = 'size-card';
+          const c = document.createElement('canvas');
+          c.width = sz; c.height = sz;
+          const ctx = c.getContext('2d');
+          ctx.imageSmoothingEnabled = !pixelArt;
+          if (!pixelArt) ctx.imageSmoothingQuality = 'high';
+          const margin = sz * padPct;
+          const box = sz - margin * 2;
+          const aspect = sourceImg.width / sourceImg.height;
+          let dw = box, dh = box;
+          if (aspect > 1) dh = box / aspect; else dw = box * aspect;
+          ctx.drawImage(sourceImg, (sz - dw) / 2, (sz - dh) / 2, dw, dh);
+          canvases.push({ size: sz, canvas: c });
+
+          const tag = document.createElement('strong');
+          tag.textContent = sz + ' × ' + sz + ' px';
+          const btn = document.createElement('button');
+          btn.type = 'button'; btn.className = 'btn btn-secondary btn-sm'; btn.textContent = 'Download PNG';
+          btn.addEventListener('click', () => downloadCanvas(c, 'emote-' + sz + 'x' + sz + '.png'));
+          card.append(c, tag, btn);
+          grid.appendChild(card);
+        });
+      }
+
+      function downloadCanvas(c, name) {
+        c.toBlob((b) => {
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(b);
+          a.download = name;
+          a.click();
+        });
+      }
+
+      document.getElementById('file-in').addEventListener('change', (e) => {
+        const f = e.target.files && e.target.files[0];
+        if (!f) return;
+        const img = new Image();
+        img.onload = () => { sourceImg = img; renderAll(); };
+        img.src = URL.createObjectURL(f);
+      });
+      document.getElementById('preset-mode').addEventListener('change', renderAll);
+      document.getElementById('scaling-mode').addEventListener('change', renderAll);
+      document.getElementById('pad-range').addEventListener('input', renderAll);
+      document.getElementById('sample-btn').addEventListener('click', buildSampleImage);
+      document.getElementById('dl-all').addEventListener('click', () => {
+        canvases.forEach((it, i) => setTimeout(() => downloadCanvas(it.canvas, 'emote-' + it.size + 'x' + it.size + '.png'), i * 160));
+      });
+
+      buildSampleImage();
+    })();
+  </script>
+</body>
+</html>
