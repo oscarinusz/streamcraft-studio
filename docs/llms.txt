@@ -34,7 +34,7 @@
 - [Français: Overlays OBS Gratuits et Widgets](https://oscarinusz.github.io/streamcraft-studio/fr/overlays-obs-gratuits.html)
 - [Deutsch: Kostenlose OBS Overlays & Widgets](https://oscarinusz.github.io/streamcraft-studio/de/kostenlose-obs-overlays.html)
 
-## Niche OBS Setup Guides (68)
+## Niche OBS Setup Guides (70)
 - [Niche Setups Directory](https://oscarinusz.github.io/streamcraft-studio/niches/index.html)
 - [Zero-Lag Valorant OBS Overlay & Tactical Esports HUD](https://oscarinusz.github.io/streamcraft-studio/niches/valorant-obs-overlay.html): Run a sharp Tactical Esports webcam frame, goal bar, and Starting Soon timer in OBS for Valorant without dropping a single in-game frame.
 - [Minecraft OBS Stream Overlay, Subathon Clock & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/minecraft-stream-overlay.html): Build a distraction-free Minecraft OBS overlay with transparent webcam borders, SMP event tickers, and zero-lag Starting Soon screens.
@@ -104,3 +104,5 @@
 - [Kostenlose OBS Studio Overlays & Widgets auf Deutsch](https://oscarinusz.github.io/streamcraft-studio/niches/kostenlose-obs-overlays-deutsch.html): Erstelle animierte Starting-Soon-Screens, Goal-Bars, Subathon-Timer und Webcam-Rahmen als lokale HTML-Dateien für OBS ohne monatliche Kosten.
 - [Elgato Stream Deck OBS Icons & Automated Scene Workflow](https://oscarinusz.github.io/streamcraft-studio/niches/elgato-stream-deck-obs-workflow.html): Pair crisp 144x144 Stream Deck hotkey icons with instant local HTML Starting Soon, BRB, and Subathon OBS Browser Sources.
 - [Discord Community Hub + Live OBS Social Rotator Setup](https://oscarinusz.github.io/streamcraft-studio/niches/discord-community-stream-setup.html): Grow your stream Discord server with custom 960x540 welcome banners, Social Rotator OBS pills, and scheduled community nights.
+- [Helldivers 2 Tactical Esports OBS Webcam Frame & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/helldivers-2-tactical-obs-overlay.html): High-contrast Tactical Esports OBS webcam frames and liberation goal bars that leave Helldivers 2 stratagem inputs completely clear.
+- [Escape from Tarkov Tactical Esports OBS HUD](https://oscarinusz.github.io/streamcraft-studio/niches/escape-from-tarkov-obs-overlay.html): Minimalist crimson Tactical Esports webcam borders and raid-value tickers built for Escape from Tarkov streamers.

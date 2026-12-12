@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 13:29:20 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 13:58:58 GMT</lastBuildDate>
     <item>
       <title>VFXForge 2D Pack — 30 Animated 8-Frame Particle &amp; Spell Spritesheets</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/vfxforge/index.html</link>
@@ -108,6 +108,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>Escape from Tarkov Tactical OBS Overlay &amp; Stash Goal Bar</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/escape-from-tarkov-obs-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/escape-from-tarkov-obs-overlay.html</guid>
+      <description>Minimalist crimson Tactical Esports webcam borders and raid-value tickers built for Escape from Tarkov streamers.</description>
+    </item>
+    <item>
+      <title>Helldivers 2 Tactical Esports OBS Overlay &amp; Squad Frame</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/helldivers-2-tactical-obs-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/helldivers-2-tactical-obs-overlay.html</guid>
+      <description>High-contrast Tactical Esports OBS webcam frames and liberation goal bars that leave Helldivers 2 stratagem inputs completely clear.</description>
+    </item>
+    <item>
       <title>Discord Server Banner &amp; Stream Alert Integration Guide</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/discord-community-stream-setup.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/discord-community-stream-setup.html</guid>
@@ -154,18 +166,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/vr-vrchat-cyberpunk-obs-overlay.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/vr-vrchat-cyberpunk-obs-overlay.html</guid>
       <description>Frame mixed-reality VR feeds and Beat Saber runs with glowing Cyberpunk Neon webcam borders, chat boxes, and song tickers.</description>
-    </item>
-    <item>
-      <title>Nintendo Switch Capture Card OBS Overlay (Retro CRT / Neon)</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/splatoon-retro-arcade-obs.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/splatoon-retro-arcade-obs.html</guid>
-      <description>Clean OBS overlays tuned for Elgato / AverMedia Switch &amp; console captures at 1080p60.</description>
-    </item>
-    <item>
-      <title>Charity Stream OBS Donation Goal Bar &amp; Subathon Timer (Zero Fees)</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/charity-marathon-obs-goal-bar.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/charity-marathon-obs-goal-bar.html</guid>
-      <description>Highlight charity fundraising progress, sponsor shoutouts, and marathon timers inside OBS with zero monthly platform cut.</description>
     </item>
   </channel>
 </rss>
