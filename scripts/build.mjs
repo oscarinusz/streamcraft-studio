@@ -607,9 +607,12 @@ function buildSitemapXml(niches) {
     `${base}tools/youtube-title-tag-generator.html`,
     `${base}tools/twitch-emote-resizer.html`,
     `${base}tools/spritesheet-slicer-previewer.html`,
+    `${base}tools/color-palette-generator.html`,
+    `${base}tools/audio-loop-tester.html`,
     `${base}gameforge/index.html`,
     `${base}pixelforge/index.html`,
     `${base}loopforge/index.html`,
+    `${base}vfxforge/index.html`,
     `${base}es/overlays-obs-gratis.html`,
     `${base}pt/overlays-obs-gratis.html`,
     `${base}fr/overlays-obs-gratuits.html`,
@@ -629,6 +632,21 @@ function buildRssFeedXml(niches) {
   const base = STUDIO_CONFIG.links.liveSiteUrl;
   const now = new Date().toUTCString();
   const items = [
+    {
+      title: 'VFXForge 2D Pack — 30 Animated 8-Frame Particle & Spell Spritesheets',
+      link: `${base}vfxforge/index.html`,
+      desc: 'Test 12 live 8-frame VFX animations in browser and grab 30 transparent 512x64 strips.',
+    },
+    {
+      title: 'Free Pixel Art & Game Color Palette Generator (.GPL / .HEX / CSS)',
+      link: `${base}tools/color-palette-generator.html`,
+      desc: 'Generate hue-shifted game palettes and export Aseprite/GIMP .GPL files instantly.',
+    },
+    {
+      title: 'Free Seamless Game Audio Loop Seam & BPM Tester',
+      link: `${base}tools/audio-loop-tester.html`,
+      desc: 'Jump straight to the last 2 seconds of any audio file to catch loop clicks.',
+    },
     {
       title: 'PixelForge RPG Pack — 80 Pixel Icons + 48 Seamless Dungeon/Forest Tiles',
       link: `${base}pixelforge/index.html`,
@@ -751,11 +769,14 @@ function buildLlmsTxt(niches) {
 - [YouTube Title, Chapters & SEO Tag Builder](${base}tools/youtube-title-tag-generator.html)
 - [Twitch Emote & Sub Badge Resizer](${base}tools/twitch-emote-resizer.html)
 - [Sprite Sheet Slicer & Animation Previewer](${base}tools/spritesheet-slicer-previewer.html)
+- [Pixel Art & Game Color Palette Generator](${base}tools/color-palette-generator.html)
+- [Seamless Audio Loop Seam & BPM Tester](${base}tools/audio-loop-tester.html)
 
-## Indie Game Asset Lines (GameForge, PixelForge, LoopForge)
+## Indie Game Asset Lines (GameForge, PixelForge, LoopForge, VFXForge)
 - [GameForge Kit Interactive HTML5 SFX & UI Showcase](${base}gameforge/index.html): 100 44.1kHz .WAV SFX + 60 transparent Game UI PNGs across 3 themes.
 - [PixelForge RPG Pack Interactive Inspector](${base}pixelforge/index.html): 80 Pixel RPG Icons + 48 Seamless Dungeon/Forest Tiles (16x16 & 32x32).
 - [LoopForge Indie Music Pack Seamless Player](${base}loopforge/index.html): 20 seamless 44.1kHz stereo .WAV loops across Chiptune, Lo-Fi, RPG & Sci-Fi.
+- [VFXForge 2D Animated Spritesheet Player](${base}vfxforge/index.html): 30 8-frame 512x64 transparent particle & spell effects + atlas.json.
 
 ## Multilingual Hubs (5 Languages)
 - [Español: Overlays OBS Gratis y Widgets](${base}es/overlays-obs-gratis.html)
@@ -794,6 +815,7 @@ function build() {
   copyRecursive(path.join(SITE_DIR, 'gameforge'), path.join(DOCS_DIR, 'gameforge'));
   copyRecursive(path.join(SITE_DIR, 'pixelforge'), path.join(DOCS_DIR, 'pixelforge'));
   copyRecursive(path.join(SITE_DIR, 'loopforge'), path.join(DOCS_DIR, 'loopforge'));
+  copyRecursive(path.join(SITE_DIR, 'vfxforge'), path.join(DOCS_DIR, 'vfxforge'));
   fs.writeFileSync(path.join(DOCS_DIR, '.nojekyll'), '');
 
   for (const page of SEO_PAGES) {
@@ -986,7 +1008,7 @@ function build() {
   if (fs.existsSync(path.join(DOCS_DIR, 'status.json'))) {
     fs.copyFileSync(path.join(DOCS_DIR, 'status.json'), path.join(ROOT, 'status.json'));
   }
-  for (const dirName of ['assets', 'tools', 'gameforge', 'pixelforge', 'loopforge', 'niches', 'es', 'pt', 'fr', 'de']) {
+  for (const dirName of ['assets', 'tools', 'gameforge', 'pixelforge', 'loopforge', 'vfxforge', 'niches', 'es', 'pt', 'fr', 'de']) {
     const srcSub = path.join(DOCS_DIR, dirName);
     const destSub = path.join(ROOT, dirName);
     fs.rmSync(destSub, { recursive: true, force: true });

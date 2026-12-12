@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Seamless Game Audio Loop Seam &amp; BPM Tester | StreamCraft &amp; LoopForge</title>
+  <meta name="description" content="Test if any WAV/MP3/OGG game music loop wraps cleanly without clicks using instant Jump-to-Seam playback, live waveform display &amp; BPM tapper." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/tools/audio-loop-tester.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .tool-layout { display: grid; grid-template-columns: 340px 1fr; gap: 22px; margin: 28px 0 48px; align-items: start; }
+    .form-box, .out-box { padding: 22px; border-radius: 16px; background: var(--panel); border: 1px solid var(--border); }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 13px; color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+    .field input { width: 100%; padding: 9px 11px; border-radius: 9px; border: 1px solid var(--border); background: #070b14; color: var(--text); }
+    canvas { width: 100%; height: 180px; background: #070b14; border: 1px solid var(--border); border-radius: 12px; display: block; margin-top: 12px; }
+    @media (max-width: 880px) { .tool-layout { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand"><span class="brand-mark">SC</span><span class="brand-text">StreamCraft <small>Tools</small></span></a>
+      <nav class="nav-links"><a href="./index.html">All 14 Tools</a><a href="../loopforge/index.html">LoopForge Music</a><a href="../gameforge/index.html">GameForge SFX</a></nav>
+      <a href="../loopforge/index.html" class="btn btn-primary btn-sm">20 Seamless Loops (9€)</a>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:40px;">
+    <div class="section-head">
+      <div class="hero-pill">Godot / Unity Audio QA • Zero-Upload Client-Side</div>
+      <h1>Free Seamless Audio Loop Seam &amp; BPM Tester</h1>
+      <p>Drop any .WAV, .OGG, or .MP3 track (or load our built-in synth loop) and jump straight to the last 2 seconds to verify zero-click loop wrapping.</p>
+    </div>
+
+    <div class="tool-layout">
+      <div class="form-box">
+        <div class="field"><label for="audio-file">Load Audio Track (.WAV / .OGG / .MP3)</label><input type="file" id="audio-file" accept="audio/*" /></div>
+        <div style="display:flex; flex-direction:column; gap:8px;">
+          <button type="button" id="load-demo" class="btn btn-secondary btn-sm">Load Built-In 128 BPM Synth Loop</button>
+          <button type="button" id="play-seam" class="btn btn-primary btn-sm">▶ Jump to Seam (Last 2s → Loop Start)</button>
+          <button type="button" id="play-full" class="btn btn-secondary btn-sm">▶ Play From Beginning (Loop On)</button>
+          <button type="button" id="stop-btn" class="btn btn-secondary btn-sm">■ Stop</button>
+          <button type="button" id="tap-bpm" class="btn btn-secondary btn-sm">Tap BPM (<span id="bpm-out">--</span>)</button>
+        </div>
+        <p id="lt-msg" style="color:#86efac; font-size:12.5px; margin-top:10px; font-weight:600;"></p>
+      </div>
+
+      <div class="out-box">
+        <strong id="track-info">Built-In 128 BPM Chiptune Loop (Loaded)</strong>
+        <p style="color:var(--muted); font-size:13px; margin-top:4px;">Boundary Discontinuity Check: <strong id="seam-delta" style="color:#86efac;">Pending</strong></p>
+        <canvas id="wave-canvas" width="760" height="180"></canvas>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft &amp; LoopForge Studio</span>
+      <a href="../loopforge/index.html">Explore 20 Seamless Loops →</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initLoopTester() {
+      let actx = null;
+      let audioBuf = null;
+      let activeSrc = null;
+      let taps = [];
+
+      function ensureCtx() {
+        if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+        if (actx.state === 'suspended') actx.resume();
+      }
+
+      function drawWaveform() {
+        if (!audioBuf) return;
+        const c = document.getElementById('wave-canvas');
+        const ctx = c.getContext('2d');
+        const w = c.width, h = c.height;
+        ctx.clearRect(0, 0, w, h);
+        const ch = audioBuf.getChannelData(0);
+        const step = Math.max(1, Math.floor(ch.length / w));
+        ctx.fillStyle = '#38bdf8';
+        for (let x = 0; x < w; x++) {
+          let peak = 0;
+          const start = x * step;
+          for (let j = 0; j < step && start + j < ch.length; j += Math.max(1, Math.floor(step / 16))) {
+            peak = Math.max(peak, Math.abs(ch[start + j]));
+          }
+          const bh = Math.max(2, peak * (h - 24));
+          ctx.fillRect(x, (h - bh) / 2, 1, bh);
+        }
+        const delta = Math.abs(ch[ch.length - 1] - ch[0]);
+        document.getElementById('seam-delta').textContent = delta < 0.05 ? 'CLEAN (' + delta.toFixed(4) + ' jump)' : 'CLICK RISK (' + delta.toFixed(4) + ' jump)';
+        document.getElementById('seam-delta').style.color = delta < 0.05 ? '#86efac' : '#fca5a5';
+      }
+
+      function buildDemoBuffer() {
+        ensureCtx();
+        const sr = actx.sampleRate;
+        const dur = 60 / 128 * 16; // 4 bars @ 128 BPM = 7.5s
+        const n = Math.round(dur * sr);
+        const buf = actx.createBuffer(2, n, sr);
+        const l = buf.getChannelData(0), r = buf.getChannelData(1);
+        const notes = [261.63, 329.63, 392.00, 523.25, 440.00, 392.00, 329.63, 293.66];
+        const stepLen = n / 16;
+        for (let s = 0; s < 16; s++) {
+          const f = notes[s % notes.length];
+          const off = Math.round(s * stepLen);
+          const m = Math.round(stepLen * 0.9);
+          for (let i = 0; i < m; i++) {
+            const t = i / sr;
+            const env = Math.min(1, t / 0.01) * Math.exp(-t * 4.5);
+            const sig = 0.35 * Math.sin(6.28318 * f * t) * env;
+            const idx = (off + i) % n;
+            l[idx] += sig; r[idx] += sig;
+          }
+        }
+        audioBuf = buf;
+        document.getElementById('track-info').textContent = 'Built-In 128 BPM Synth Loop (' + dur.toFixed(2) + 's, ' + sr + ' Hz)';
+        drawWaveform();
+      }
+
+      function stopNow() {
+        if (activeSrc) { try { activeSrc.stop(); } catch (_) {} activeSrc = null; }
+      }
+
+      function playLoop(offset) {
+        if (!audioBuf) return;
+        ensureCtx();
+        stopNow();
+        const src = actx.createBufferSource();
+        src.buffer = audioBuf;
+        src.loop = true;
+        src.connect(actx.destination);
+        const startAt = Math.max(0, Math.min(audioBuf.duration - 0.5, offset));
+        src.start(0, startAt);
+        activeSrc = src;
+        document.getElementById('lt-msg').textContent = offset > 0 ? 'Auditioning seam wrap (last 2s → 0s loop point)...' : 'Looping track from 0.00s...';
+      }
+
+      document.getElementById('audio-file').addEventListener('change', (e) => {
+        const f = e.target.files && e.target.files[0];
+        if (!f) return;
+        ensureCtx();
+        const reader = new FileReader();
+        reader.onload = () => {
+          actx.decodeAudioData(reader.result, (decoded) => {
+            audioBuf = decoded;
+            document.getElementById('track-info').textContent = f.name + ' (' + decoded.duration.toFixed(2) + 's, ' + decoded.sampleRate + ' Hz)';
+            drawWaveform();
+          });
+        };
+        reader.readAsArrayBuffer(f);
+      });
+
+      document.getElementById('load-demo').addEventListener('click', buildDemoBuffer);
+      document.getElementById('play-seam').addEventListener('click', () => {
+        if (!audioBuf) buildDemoBuffer();
+        playLoop(Math.max(0, audioBuf.duration - 2.0));
+      });
+      document.getElementById('play-full').addEventListener('click', () => {
+        if (!audioBuf) buildDemoBuffer();
+        playLoop(0);
+      });
+      document.getElementById('stop-btn').addEventListener('click', () => { stopNow(); document.getElementById('lt-msg').textContent = 'Stopped.'; });
+      document.getElementById('tap-bpm').addEventListener('click', () => {
+        const now = performance.now();
+        if (taps.length && now - taps[taps.length - 1] > 2500) taps = [];
+        taps.push(now);
+        if (taps.length >= 2) {
+          const avgMs = (taps[taps.length - 1] - taps[0]) / (taps.length - 1);
+          document.getElementById('bpm-out').textContent = String(Math.round(60000 / avgMs));
+        }
+      });
+
+      buildDemoBuffer();
+    })();
+  </script>
+</body>
+</html>

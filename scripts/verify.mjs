@@ -81,6 +81,8 @@ function verifyDocsSiteToolsNichesAndSeo() {
     path.join(DOCS_DIR, 'tools', 'youtube-title-tag-generator.html'),
     path.join(DOCS_DIR, 'tools', 'twitch-emote-resizer.html'),
     path.join(DOCS_DIR, 'tools', 'spritesheet-slicer-previewer.html'),
+    path.join(DOCS_DIR, 'tools', 'color-palette-generator.html'),
+    path.join(DOCS_DIR, 'tools', 'audio-loop-tester.html'),
   ];
 
   const requiredFiles = [
@@ -106,6 +108,8 @@ function verifyDocsSiteToolsNichesAndSeo() {
     path.join(DOCS_DIR, 'pixelforge', 'sprites-showcase.png'),
     path.join(DOCS_DIR, 'loopforge', 'index.html'),
     path.join(DOCS_DIR, 'loopforge', 'tracklist-showcase.png'),
+    path.join(DOCS_DIR, 'vfxforge', 'index.html'),
+    path.join(DOCS_DIR, 'vfxforge', 'vfx-showcase.png'),
     path.join(DOCS_DIR, 'es', 'overlays-obs-gratis.html'),
     path.join(DOCS_DIR, 'pt', 'overlays-obs-gratis.html'),
     path.join(DOCS_DIR, 'fr', 'overlays-obs-gratuits.html'),
@@ -142,6 +146,7 @@ function verifyDocsSiteToolsNichesAndSeo() {
     path.join('gameforge', 'index.html'),
     path.join('pixelforge', 'index.html'),
     path.join('loopforge', 'index.html'),
+    path.join('vfxforge', 'index.html'),
     path.join('niches', 'index.html'),
   ];
   for (const rel of rootMirrorFiles) {
@@ -164,6 +169,7 @@ function verifyDocsSiteToolsNichesAndSeo() {
     path.join(DOCS_DIR, 'gameforge', 'index.html'),
     path.join(DOCS_DIR, 'pixelforge', 'index.html'),
     path.join(DOCS_DIR, 'loopforge', 'index.html'),
+    path.join(DOCS_DIR, 'vfxforge', 'index.html'),
     path.join(DOCS_DIR, 'niches', 'index.html'),
   ]) {
     verifyInlineScriptsInHtml(tf);
@@ -183,9 +189,12 @@ function verifyDocsSiteToolsNichesAndSeo() {
   assert.ok(sitemap.includes('tools/youtube-title-tag-generator.html'), 'sitemap missing title/tag generator');
   assert.ok(sitemap.includes('tools/twitch-emote-resizer.html'), 'sitemap missing emote resizer');
   assert.ok(sitemap.includes('tools/spritesheet-slicer-previewer.html'), 'sitemap missing spritesheet slicer');
+  assert.ok(sitemap.includes('tools/color-palette-generator.html'), 'sitemap missing color palette maker');
+  assert.ok(sitemap.includes('tools/audio-loop-tester.html'), 'sitemap missing audio loop tester');
   assert.ok(sitemap.includes('gameforge/index.html'), 'sitemap missing gameforge showcase');
   assert.ok(sitemap.includes('pixelforge/index.html'), 'sitemap missing pixelforge showcase');
   assert.ok(sitemap.includes('loopforge/index.html'), 'sitemap missing loopforge showcase');
+  assert.ok(sitemap.includes('vfxforge/index.html'), 'sitemap missing vfxforge showcase');
   assert.ok(sitemap.includes('fr/overlays-obs-gratuits.html'), 'sitemap missing FR hub');
   assert.ok(sitemap.includes('de/kostenlose-obs-overlays.html'), 'sitemap missing DE hub');
   assert.ok(sitemap.includes(`niches/${niches[0].slug}.html`), 'sitemap missing niche pages');
@@ -215,7 +224,7 @@ function verifyDocsSiteToolsNichesAndSeo() {
   }
 
   console.log(
-    `[PASS] GSC+Bing tags, IndexNow, 12 tools, GameForge/PixelForge/LoopForge, ${niches.length} niches (+${queue.length} queued), 4 ES/PT/FR/DE hubs, sitemap/RSS/llms.txt & ${jsFiles.length} ES modules verified.`
+    `[PASS] GSC+Bing tags, IndexNow, 14 tools, GameForge/PixelForge/LoopForge/VFXForge, ${niches.length} niches (+${queue.length} queued), 4 ES/PT/FR/DE hubs, sitemap/RSS/llms.txt & ${jsFiles.length} ES modules verified.`
   );
 }
 

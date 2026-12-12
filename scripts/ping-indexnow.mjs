@@ -32,14 +32,25 @@ async function main() {
     `${base}tools/discord-server-banner-maker.html`,
     `${base}tools/twitch-command-generator.html`,
     `${base}tools/youtube-title-tag-generator.html`,
+    `${base}tools/twitch-emote-resizer.html`,
+    `${base}tools/spritesheet-slicer-previewer.html`,
+    `${base}tools/color-palette-generator.html`,
+    `${base}tools/audio-loop-tester.html`,
     `${base}gameforge/index.html`,
+    `${base}pixelforge/index.html`,
+    `${base}loopforge/index.html`,
+    `${base}vfxforge/index.html`,
+    `${base}free-obs-countdown-timer.html`,
+    `${base}free-obs-goal-bar.html`,
+    `${base}free-obs-webcam-frame.html`,
+    `${base}obs-cyberpunk-lofi-overlays.html`,
     `${base}es/overlays-obs-gratis.html`,
     `${base}pt/overlays-obs-gratis.html`,
     `${base}fr/overlays-obs-gratuits.html`,
     `${base}de/kostenlose-obs-overlays.html`,
     `${base}niches/index.html`,
-    ...niches.slice(-33).map((n) => `${base}niches/${n.slug}.html`),
-  ].slice(0, 50);
+    ...niches.map((n) => `${base}niches/${n.slug}.html`),
+  ];
 
   const payload = {
     host: 'oscarinusz.github.io',

@@ -4,7 +4,25 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 22:59:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 13:29:20 GMT</lastBuildDate>
+    <item>
+      <title>VFXForge 2D Pack — 30 Animated 8-Frame Particle &amp; Spell Spritesheets</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/vfxforge/index.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/vfxforge/index.html</guid>
+      <description>Test 12 live 8-frame VFX animations in browser and grab 30 transparent 512x64 strips.</description>
+    </item>
+    <item>
+      <title>Free Pixel Art &amp; Game Color Palette Generator (.GPL / .HEX / CSS)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/color-palette-generator.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/color-palette-generator.html</guid>
+      <description>Generate hue-shifted game palettes and export Aseprite/GIMP .GPL files instantly.</description>
+    </item>
+    <item>
+      <title>Free Seamless Game Audio Loop Seam &amp; BPM Tester</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/audio-loop-tester.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/audio-loop-tester.html</guid>
+      <description>Jump straight to the last 2 seconds of any audio file to catch loop clicks.</description>
+    </item>
     <item>
       <title>PixelForge RPG Pack — 80 Pixel Icons + 48 Seamless Dungeon/Forest Tiles</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/pixelforge/index.html</link>
