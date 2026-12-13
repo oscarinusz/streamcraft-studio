@@ -34,7 +34,7 @@
 - [Français: Overlays OBS Gratuits et Widgets](https://oscarinusz.github.io/streamcraft-studio/fr/overlays-obs-gratuits.html)
 - [Deutsch: Kostenlose OBS Overlays & Widgets](https://oscarinusz.github.io/streamcraft-studio/de/kostenlose-obs-overlays.html)
 
-## Niche OBS Setup Guides (70)
+## Niche OBS Setup Guides (72)
 - [Niche Setups Directory](https://oscarinusz.github.io/streamcraft-studio/niches/index.html)
 - [Zero-Lag Valorant OBS Overlay & Tactical Esports HUD](https://oscarinusz.github.io/streamcraft-studio/niches/valorant-obs-overlay.html): Run a sharp Tactical Esports webcam frame, goal bar, and Starting Soon timer in OBS for Valorant without dropping a single in-game frame.
 - [Minecraft OBS Stream Overlay, Subathon Clock & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/minecraft-stream-overlay.html): Build a distraction-free Minecraft OBS overlay with transparent webcam borders, SMP event tickers, and zero-lag Starting Soon screens.
@@ -106,3 +106,5 @@
 - [Discord Community Hub + Live OBS Social Rotator Setup](https://oscarinusz.github.io/streamcraft-studio/niches/discord-community-stream-setup.html): Grow your stream Discord server with custom 960x540 welcome banners, Social Rotator OBS pills, and scheduled community nights.
 - [Helldivers 2 Tactical Esports OBS Webcam Frame & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/helldivers-2-tactical-obs-overlay.html): High-contrast Tactical Esports OBS webcam frames and liberation goal bars that leave Helldivers 2 stratagem inputs completely clear.
 - [Escape from Tarkov Tactical Esports OBS HUD](https://oscarinusz.github.io/streamcraft-studio/niches/escape-from-tarkov-obs-overlay.html): Minimalist crimson Tactical Esports webcam borders and raid-value tickers built for Escape from Tarkov streamers.
+- [Rust Wipe Day Subathon Timer & Tactical OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/rust-survival-obs-overlay.html): Survive 24h Rust wipe marathons with crash-proof local HTML Subathon timers, Goal Bars, and sniper-safe map covers.
+- [Diablo 4 Obsidian RPG OBS Overlay Suite](https://oscarinusz.github.io/streamcraft-studio/niches/diablo-4-obsidian-rpg-overlay.html): Dark obsidian & antique gold frames, ember Starting Soon screens, and Pit/paragon Goal Bars crafted for Diablo 4.

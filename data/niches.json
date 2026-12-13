@@ -2168,5 +2168,67 @@
         "a": "Yes."
       }
     ]
+  },
+  {
+    "slug": "rust-survival-obs-overlay",
+    "title": "Rust Survival Streamer OBS Overlay & Wipe Day Subathon Clock",
+    "h1": "Rust Wipe Day Subathon Timer & Tactical OBS Overlay",
+    "metaDescription": "Survive 24h Rust wipe marathons with crash-proof local HTML Subathon timers, Goal Bars, and sniper-safe map covers.",
+    "category": "Gaming",
+    "recommendedWidget": "subathon-timer",
+    "recommendedTheme": "tactical-esports",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000–7800 kbps",
+      "sourceSize": "640 × 180"
+    },
+    "presetQuery": "?widget=subathon-timer&theme=tactical-esports#studio",
+    "tips": [
+      "Keep your server name/grid coordinates hidden during map checks using a quick scene hotkey + Starting Soon/BRB.",
+      "Run the local Subathon Timer for 12–48h wipe day streams with zero third-party site timeouts.",
+      "Track wipe raid counters or sub milestones in the Goal Bar."
+    ],
+    "faqs": [
+      {
+        "q": "Survives multi-day Rust wipe streams?",
+        "a": "Yes, lightweight HTML/JS has zero memory bloat."
+      },
+      {
+        "q": "Quick +5m button included?",
+        "a": "Yes, hover and click +5m via OBS Interact."
+      }
+    ]
+  },
+  {
+    "slug": "diablo-4-obsidian-rpg-overlay",
+    "title": "Diablo 4 Obsidian RPG OBS Overlay & Pit Tier Goal Bar",
+    "h1": "Diablo 4 Obsidian RPG OBS Overlay Suite",
+    "metaDescription": "Dark obsidian & antique gold frames, ember Starting Soon screens, and Pit/paragon Goal Bars crafted for Diablo 4.",
+    "category": "Gaming",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1920 × 1080"
+    },
+    "presetQuery": "?widget=scene-screen&theme=rpg-fantasy#studio",
+    "tips": [
+      "Place webcam bottom-left or top-left so the centered Diablo action bar and top-right minimap stay visible.",
+      "Display build planner links and seasonal Pit tier in the Broadcast Live Ticker.",
+      "Obsidian RPG ember animations match Sanctuary aesthetics seamlessly."
+    ],
+    "faqs": [
+      {
+        "q": "Includes StreamElements Chat CSS?",
+        "a": "Yes, included in the Pro Suite."
+      },
+      {
+        "q": "Zero game FPS impact?",
+        "a": "Yes."
+      }
+    ]
   }
 ]
