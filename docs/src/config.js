@@ -1,12 +1,12 @@
 /**
  * Central storefront & product configuration for StreamCraft Studio.
- * Wired with live GitHub Pages, Payhip, itch.io, pure-hex IndexNow, 14 free tools & 5 product lines.
+ * Wired with live GitHub Pages, Payhip, itch.io, pure-hex IndexNow, 14 free tools & 6 product lines.
  */
 export const STUDIO_CONFIG = {
   brandName: 'StreamCraft Studio',
   taglineEn: 'Zero-lag animated OBS Browser Source widgets & 14 free creator tools. Customize live, drop straight into OBS.',
   taglineEs: 'Widgets animados para OBS sin lag y 14 herramientas gratis para creadores. Personaliza en vivo y arrastra directo a OBS.',
-  version: '7.0.0',
+  version: '8.0.0',
   indexNowKey: 'a4f8c2e19b7d4063851a2e9c7f0b3d64',
   pricing: {
     freePrice: '0€',
@@ -51,6 +51,7 @@ export const STUDIO_CONFIG = {
     pixelforgeHub: './pixelforge/index.html',
     loopforgeHub: './loopforge/index.html',
     vfxforgeHub: './vfxforge/index.html',
+    uiforgeHub: './uiforge/index.html',
     nichesHub: './niches/index.html',
     esHub: './es/overlays-obs-gratis.html',
     ptHub: './pt/overlays-obs-gratis.html',

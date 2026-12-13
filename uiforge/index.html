@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UIForge HUD &amp; Menu Kit — 120 Game UI PNGs Across 4 Themes</title>
+  <meta name="description" content="Customize 9-slice game panels, HP/MP bars &amp; buttons across 4 UI themes (Cyberpunk, Fantasy Gold, Cozy Pastel, Dark Tactical) live in browser and export free CC0 PNGs." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/uiforge/index.html" />
+  <meta property="og:title" content="UIForge HUD &amp; Menu Kit — 120 Transparent Game UI PNGs" />
+  <meta property="og:description" content="Live HTML5 9-slice HUD &amp; menu customizer + 120 ready-to-drop Godot/Unity UI sprites." />
+  <meta property="og:image" content="https://oscarinusz.github.io/streamcraft-studio/uiforge/ui-showcase.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "UIForge Modern Indie HUD & Menu Kit",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Godot, Unity, RPG Maker, GameMaker, HTML5",
+    "offers": [
+      { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "name": "Free Starter (30 Cyberpunk Slate UI PNGs)" },
+      { "@type": "Offer", "price": "9", "priceCurrency": "EUR", "name": "Pro Commercial Kit (120 UI PNGs across 4 Themes + atlas.json)" }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#070a12; --panel:rgba(17,22,36,0.9); --border:rgba(148,163,184,0.22); --text:#f8fafc; --muted:#94a3b8; --accent:#38bdf8; --gold:#facc15; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:radial-gradient(circle at 20% 10%,rgba(56,189,248,0.14),transparent 42%),var(--bg); color:var(--text); font-family:'Segoe UI',system-ui,sans-serif; line-height:1.55; }
+    .container { width:min(1180px,92vw); margin:0 auto; }
+    .topbar { position:sticky; top:0; z-index:20; background:rgba(7,10,18,0.9); backdrop-filter:blur(12px); border-bottom:1px solid var(--border); }
+    .topbar-inner { display:flex; align-items:center; justify-content:space-between; height:64px; gap:14px; }
+    .brand { display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:var(--text); font-weight:800; font-size:18px; }
+    .mark { display:grid; place-items:center; width:32px; height:32px; border-radius:9px; background:linear-gradient(135deg,var(--accent),#818cf8); color:#05101e; font-weight:900; font-size:13px; }
+    .nav { display:flex; gap:16px; }
+    .nav a { color:var(--muted); text-decoration:none; font-size:14px; font-weight:600; }
+    .nav a:hover { color:var(--text); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; border-radius:10px; border:1px solid transparent; font-weight:700; cursor:pointer; text-decoration:none; font-family:inherit; font-size:14px; }
+    .btn-sm { padding:7px 12px; font-size:12.5px; }
+    .btn-primary { background:linear-gradient(135deg,var(--accent),#818cf8); color:#05101e; }
+    .btn-secondary { background:rgba(255,255,255,0.06); border-color:var(--border); color:var(--text); }
+    .hero { padding:48px 0 28px; text-align:center; }
+    .pill { display:inline-block; padding:5px 14px; border-radius:999px; background:rgba(56,189,248,0.14); border:1px solid rgba(56,189,248,0.36); color:var(--accent); font-size:12px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; margin-bottom:14px; }
+    h1 { font-size:clamp(30px,4.5vw,46px); line-height:1.1; margin-bottom:12px; }
+    .sub { max-width:720px; margin:0 auto 22px; color:var(--muted); font-size:16px; }
+    .panel { background:var(--panel); border:1px solid var(--border); border-radius:16px; padding:24px; margin-bottom:26px; }
+    .ui-layout { display:grid; grid-template-columns:340px 1fr; gap:22px; margin-top:16px; align-items:start; }
+    .ctrl-box, .stage-box { background:#050810; border:1px solid var(--border); border-radius:14px; padding:18px; }
+    .field { margin-bottom:12px; }
+    .field label { display:block; font-size:12.5px; color:var(--muted); font-weight:600; margin-bottom:5px; }
+    .field select, .field input { width:100%; padding:8px 10px; border-radius:9px; border:1px solid var(--border); background:#0b101d; color:var(--text); }
+    canvas { max-width:100%; display:block; margin:0 auto; background:repeating-conic-gradient(#1e293b 0% 25%,#0f172a 0% 50%) 50% / 14px 14px; border-radius:10px; border:1px solid var(--border); }
+    .ui-img { width:100%; border-radius:12px; border:1px solid var(--border); display:block; margin-top:14px; }
+    .compare-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:16px; }
+    .tier-box { padding:22px; border-radius:14px; background:rgba(255,255,255,0.03); border:1px solid var(--border); }
+    .tier-box.pro { border-color:rgba(56,189,248,0.55); }
+    .tier-box ul { padding-left:18px; color:var(--muted); font-size:14px; margin:12px 0; }
+    .tier-box li { margin-bottom:6px; }
+    .footer { border-top:1px solid var(--border); padding:22px 0; color:var(--muted); font-size:13px; margin-top:24px; }
+    .footer-inner { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+    .footer a { color:var(--accent); text-decoration:none; }
+    @media (max-width:900px) { .ui-layout,.compare-grid { grid-template-columns:1fr; } .nav { display:none; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand"><span class="mark">UF</span><span>UIForge <span style="color:var(--accent)">HUD</span></span></a>
+      <nav class="nav">
+        <a href="#customizer">Live HUD Studio</a>
+        <a href="#showcase">4-Theme Grid</a>
+        <a href="../vfxforge/index.html">VFXForge 2D</a>
+        <a href="../pixelforge/index.html">PixelForge RPG</a>
+        <a href="../tools/index.html">14 Free Tools</a>
+      </nav>
+      <a href="https://payhip.com/b/ivjMY" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">6-Pack Mega Bundle (19€)</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="pill">4 Themes • 120 Transparent RGBA PNGs • 9-Slice Godot/Unity Ready</div>
+      <h1>UIForge: Modern Indie Game HUD &amp; Menu Kit</h1>
+      <p class="sub">Test 4 curated UI themes live below, adjust HP/MP bars and menu text, download free CC0 HUD components directly as transparent .PNGs, or grab all 120 UI elements.</p>
+    </section>
+
+    <section id="customizer" class="panel">
+      <h2 style="font-size:22px;">Interactive Game HUD &amp; 9-Slice Button Customizer</h2>
+      <p style="color:var(--muted); font-size:14px;">Switch theme, preview hover states &amp; bar fills, and export transparent .PNG buttons, bars &amp; modal panels free.</p>
+      <div class="ui-layout">
+        <div class="ctrl-box">
+          <div class="field">
+            <label for="ui-theme">Visual Theme (4 Included)</label>
+            <select id="ui-theme">
+              <option value="cyber">01 Cyberpunk Slate (Free CC0 Sample)</option>
+              <option value="gold">02 Fantasy RPG Gold</option>
+              <option value="cozy">03 Cozy Pastel Cream</option>
+              <option value="tactical">04 Dark Tactical Green</option>
+            </select>
+          </div>
+          <div class="field"><label for="hp-pct">Health Bar Fill: <span id="hp-v">82</span>%</label><input type="range" id="hp-pct" min="5" max="100" value="82" /></div>
+          <div class="field"><label for="mp-pct">Mana Bar Fill: <span id="mp-v">65</span>%</label><input type="range" id="mp-pct" min="5" max="100" value="65" /></div>
+          <div class="field"><label for="btn-txt">Primary Button Label</label><input type="text" id="btn-txt" value="START QUEST" maxlength="20" /></div>
+          <div style="display:flex; flex-direction:column; gap:8px; margin-top:12px;">
+            <button type="button" id="dl-btn" class="btn btn-primary btn-sm">Download Button PNG (180×52)</button>
+            <button type="button" id="dl-bar" class="btn btn-secondary btn-sm">Download HP Bar PNG (260×36)</button>
+            <button type="button" id="dl-panel" class="btn btn-secondary btn-sm">Download 9-Slice Panel PNG (280×180)</button>
+          </div>
+          <p id="uf-msg" style="color:#86efac; font-size:12.5px; margin-top:10px; font-weight:600;"></p>
+        </div>
+        <div class="stage-box">
+          <canvas id="hud-canvas" width="520" height="300"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section id="showcase" class="panel">
+      <h2 style="font-size:22px;">All 4 Game UI Themes (120 Components + atlas.json)</h2>
+      <p style="color:var(--muted); font-size:14px;">Modals, quest cards, 16-slot inventory grids, HP/MP/XP bars, sliders, toggles, minimap frame, 6-slot hotbar &amp; 8 HUD icons per theme.</p>
+      <img src="./ui-showcase.png" alt="UIForge 120 Game UI PNGs showcase across 4 themes" class="ui-img" />
+    </section>
+
+    <section class="panel">
+      <h2 style="font-size:22px;">Free Starter vs. Pro Commercial Kit</h2>
+      <div class="compare-grid">
+        <div class="tier-box">
+          <span style="color:#86efac; font-size:11px; font-weight:800;">CC0 PUBLIC DOMAIN — FREE</span>
+          <h3>UIForge Free Starter (30 PNGs)</h3>
+          <ul>
+            <li>Complete Cyberpunk Slate theme (30 transparent RGBA UI elements)</li>
+            <li>CC0 safe for game jams, commercial prototypes &amp; web games</li>
+          </ul>
+          <a href="https://streamcraftstudio.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Free Starter on itch.io →</a>
+        </div>
+        <div class="tier-box pro">
+          <span style="color:var(--gold); font-size:11px; font-weight:800;">COMMERCIAL LICENSE — 9€ (OR 19€ ALL-6-PACKS BUNDLE)</span>
+          <h3>UIForge Pro Complete Kit (120 UI PNGs)</h3>
+          <ul>
+            <li>All 4 Themes (Cyberpunk, Fantasy Gold, Cozy Pastel, Dark Tactical)</li>
+            <li>120 Transparent PNGs + atlas.json + 9-Slice Godot/Unity Setup Guide</li>
+          </ul>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <a href="https://payhip.com/b/ivjMY" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">All-Packs Mega Bundle (19€)</a>
+            <a href="https://itch.io/s/232880/streamcraft-studio-launch-sale-25-off-all-packs" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">itch.io Launch Sale (-25%)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft &amp; UIForge Studio</span>
+      <a href="../tools/index.html">Explore 14 Free Creator Tools ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initUiForge() {
+      const THEMES = {
+        cyber: { bg: 'rgba(14,20,34,0.95)', border: '#38bdf8', acc: '#0ea5e9', hp: '#f43f5e', mp: '#38bdf8', txt: '#f8fafc', btxt: '#ffffff' },
+        gold: { bg: 'rgba(36,24,18,0.95)', border: '#eab308', acc: '#d97706', hp: '#cc2430', mp: '#3076e2', txt: '#fff8e8', btxt: '#ffffff' },
+        cozy: { bg: 'rgba(250,243,228,0.96)', border: '#926848', acc: '#3a864e', hp: '#ef6c70', mp: '#66b0de', txt: '#443022', btxt: '#ffffff' },
+        tactical: { bg: 'rgba(18,22,24,0.95)', border: '#84cc16', acc: '#65a30d', hp: '#ea580c', mp: '#14b8a6', txt: '#f1f5f9', btxt: '#ffffff' }
+      };
+
+      function rr(ctx, x, y, w, h, r, fill, stroke, lw) {
+        ctx.beginPath();
+        ctx.roundRect(x, y, w, h, r);
+        if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+        if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = lw || 2; ctx.stroke(); }
+      }
+
+      function renderHud() {
+        const th = THEMES[document.getElementById('ui-theme').value] || THEMES.cyber;
+        const hp = Number(document.getElementById('hp-pct').value);
+        const mp = Number(document.getElementById('mp-pct').value);
+        const label = document.getElementById('btn-txt').value || 'START QUEST';
+        document.getElementById('hp-v').textContent = String(hp);
+        document.getElementById('mp-v').textContent = String(mp);
+
+        const c = document.getElementById('hud-canvas');
+        const ctx = c.getContext('2d');
+        ctx.clearRect(0, 0, c.width, c.height);
+
+        // Panel card
+        rr(ctx, 40, 26, 440, 248, 16, th.bg, th.border, 3);
+        ctx.fillStyle = th.txt;
+        ctx.font = 'bold 17px Segoe UI, sans-serif';
+        ctx.fillText('QUEST LOG — HERO STATUS', 68, 62);
+
+        // HP & MP bars
+        rr(ctx, 68, 86, 384, 32, 16, '#080c16', th.border, 2);
+        rr(ctx, 74, 92, Math.max(20, 372 * (hp / 100)), 20, 10, th.hp, null);
+
+        rr(ctx, 68, 130, 384, 32, 16, '#080c16', th.border, 2);
+        rr(ctx, 74, 136, Math.max(20, 372 * (mp / 100)), 20, 10, th.mp, null);
+
+        // Primary CTA button
+        rr(ctx, 170, 192, 180, 52, 12, th.acc, th.border, 3);
+        ctx.fillStyle = th.btxt;
+        ctx.font = 'bold 15px Segoe UI, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText(label, 260, 223);
+        ctx.textAlign = 'left';
+      }
+
+      function exportPng(w, h, fn, drawFn) {
+        const out = document.createElement('canvas'); out.width = w; out.height = h;
+        drawFn(out.getContext('2d'), THEMES[document.getElementById('ui-theme').value] || THEMES.cyber);
+        out.toBlob((b) => {
+          const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = fn; a.click();
+          document.getElementById('uf-msg').textContent = 'Exported ' + fn + ' (CC0 PNG)';
+        });
+      }
+
+      ['ui-theme', 'hp-pct', 'mp-pct', 'btn-txt'].forEach((id) => document.getElementById(id).addEventListener('input', renderHud));
+      document.getElementById('dl-btn').addEventListener('click', () => exportPng(180, 52, 'uiforge-button.png', (ctx, th) => {
+        rr(ctx, 2, 2, 176, 48, 12, th.acc, th.border, 3);
+        ctx.fillStyle = th.btxt; ctx.font = 'bold 15px Segoe UI, sans-serif'; ctx.textAlign = 'center';
+        ctx.fillText(document.getElementById('btn-txt').value || 'START', 90, 31);
+      }));
+      document.getElementById('dl-bar').addEventListener('click', () => exportPng(260, 36, 'uiforge-hp-bar.png', (ctx, th) => {
+        const hp = Number(document.getElementById('hp-pct').value);
+        rr(ctx, 2, 2, 256, 32, 16, '#080c16', th.border, 2);
+        rr(ctx, 7, 7, Math.max(16, 246 * (hp / 100)), 22, 11, th.hp, null);
+      }));
+      document.getElementById('dl-panel').addEventListener('click', () => exportPng(280, 180, 'uiforge-panel-9slice.png', (ctx, th) => {
+        rr(ctx, 3, 3, 274, 174, 14, th.bg, th.border, 3);
+      }));
+
+      renderHud();
+    })();
+  </script>
+</body>
+</html>

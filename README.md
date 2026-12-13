@@ -1,19 +1,20 @@
-# StreamCraft Studio v7.0 — 24/7 Autonomous Creator Tools, OBS Widgets & Indie Game Assets
+# StreamCraft Studio v8.0 — 24/7 Autonomous Creator Tools, OBS Widgets & 6 Indie Game Asset Kits
 
 ![StreamCraft Studio Animated Showcase](./docs/assets/preview-animated-showcase.gif)
 
-**A zero-cost, 100% client-side ecosystem featuring 14 free creator & game-dev browser tools, 68+ niche OBS setup guides, 5 language hubs, 42 standalone animated OBS `.html` widgets + 6 StreamElements CSS packs, and 4 complete Indie Game Asset Kits — expanding automatically 24/7 via GitHub Actions.**
+**A zero-cost, 100% client-side ecosystem featuring 14 free creator & game-dev browser tools, 70+ niche OBS setup guides, 5 GameDev SEO asset hubs, 5 language hubs, 42 animated OBS `.html` widgets + 6 StreamElements CSS packs, and 5 Indie Game Asset Kits — expanding automatically 24/7 via GitHub Actions.**
 
-- **7-Day Launch Sale (`-25%`, Payhip coupon `LAUNCH25`) & All-5-Packs Mega Bundle (`19€` — Save 63%):** [Payhip Bundle](https://payhip.com/b/ivjMY) | [itch.io Sale & Bundle](https://itch.io/s/232880/streamcraft-studio-launch-sale-25-off-all-packs)
+- **7-Day Launch Sale (`-25%`, Payhip coupon `LAUNCH25`) & All-6-Packs Mega Bundle (`19€` — Save 69%):** [Payhip Bundle](https://payhip.com/b/ivjMY) | [itch.io Sale & Bundle](https://itch.io/s/232880/streamcraft-studio-launch-sale-25-off-all-packs)
 - **Free CC0 Indie Dev Starter Vault (60+ Sample Assets):** [Download Free on itch.io](https://streamcraftstudio.itch.io/indie-dev-starter-vault-free-cc0)
 - **Live Web Studio & 14 Free Tools Hub:** https://oscarinusz.github.io/streamcraft-studio/
 
-## 5 Product Lines (Free CC0 Starters + Commercial Pro Licenses)
+## 6 Product Lines (Free CC0 Starters + Commercial Pro Licenses)
 1. **StreamCraft Studio Pro** (`19€`, 42 OBS `.HTML` Widgets + 6 Themes + 6 Chat CSS): [Payhip](https://payhip.com/b/7YU1j) | [itch.io](https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets)
 2. **GameForge Kit** (`9€`, 100 `.WAV` SFX + 60 Transparent UI PNGs): [Live Auditioner](https://oscarinusz.github.io/streamcraft-studio/gameforge/index.html) | [Payhip](https://payhip.com/b/ZMULl) | [itch.io](https://streamcraftstudio.itch.io/gameforge-kit-sfx-ui-pack)
 3. **PixelForge RPG Pack** (`7€`, 80 Pixel Icons + 48 Seamless Dungeon/Forest Tiles + `atlas.json`): [Inspector](https://oscarinusz.github.io/streamcraft-studio/pixelforge/index.html) | [Payhip](https://payhip.com/b/n17Ro) | [itch.io](https://streamcraftstudio.itch.io/pixelforge-rpg-icons-tileset-pack)
 4. **LoopForge Indie Music Pack** (`9€`, 20 Seamless 44.1kHz Stereo `.WAV` Loops): [Loop Player](https://oscarinusz.github.io/streamcraft-studio/loopforge/index.html) | [Payhip](https://payhip.com/b/Vn057) | [itch.io](https://streamcraftstudio.itch.io/loopforge-indie-music-seamless-wav)
 5. **VFXForge 2D Particle & Spell Effects Pack** (`8€`, 30 × 8-Frame 512×64 Strips + `atlas.json`): [Live Animator](https://oscarinusz.github.io/streamcraft-studio/vfxforge/index.html) | [Payhip](https://payhip.com/b/Kmu0x) | [itch.io](https://streamcraftstudio.itch.io/vfxforge-2d-particle-spell-vfx)
+6. **UIForge Modern Indie HUD & Menu Kit** (`9€`, 120 Transparent RGBA UI PNGs across 4 Themes + `atlas.json`): [Live HUD Studio](https://oscarinusz.github.io/streamcraft-studio/uiforge/index.html)
 
 ## 14 Free Interactive Browser Tools (Traffic Funnels)
 1. **[Live OBS HTML Widget Studio](https://oscarinusz.github.io/streamcraft-studio/#studio)**

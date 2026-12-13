@@ -179,10 +179,125 @@ const SEO_PAGES = [
       'One-time payment (19€ via Payhip or $19 on itch.io with instant PayPal checkout)',
     ],
   },
+  {
+    filename: 'free-godot-sound-effects-wav.html',
+    kind: 'gamedev',
+    title: 'Free Godot & Unity Sound Effects (.WAV) + 100-SFX Commercial Kit',
+    description:
+      'Audition and download free CC0 44.1 kHz .WAV UI clicks, coins, sword impacts & magic SFX for Godot and Unity, or unlock all 160 SFX + UI assets.',
+    h1: 'Free Godot & Unity Game Sound Effects (.WAV CC0)',
+    lead: 'Drop normalized 44.1 kHz 16-bit PCM .WAV sound effects straight into Godot AudioStreamPlayer, Unity, GameMaker, or HTML5 — zero royalties.',
+    ctaHref: './gameforge/index.html',
+    ctaLabel: 'Audition & Download Free .WAV SFX',
+    proHref: 'https://payhip.com/b/ivjMY',
+    proLabel: 'Get All 6 Packs (19€ Mega Bundle)',
+    image: './gameforge/ui-showcase.png',
+    bullets: [
+      '18 live browser-synthesized 44.1 kHz .WAV SFX samples ready for 1-click free download',
+      'Pro GameForge Kit includes 100 studio-clean WAV SFX (-1 dBFS) + 60 transparent HUD PNGs across 3 themes',
+      'Full CC0 free starter samples + royalty-free commercial license in Pro',
+      'Save 69% with the 19 EUR 6-Pack Mega Bundle on Payhip & itch.io',
+    ],
+  },
+  {
+    filename: 'free-pixel-art-rpg-icons-tileset.html',
+    kind: 'gamedev',
+    title: 'Free 16x16 & 32x32 Pixel Art RPG Icons & Dungeon Tileset (Godot / Unity)',
+    description:
+      'Inspect crisp 16x16 & 32x32 pixel-art swords, shields, potions, gems & dungeon/overworld tiles live in your browser and export free CC0 PNGs.',
+    h1: 'Free Pixel Art RPG Icons & Seamless Dungeon Tileset (16×16 / 32×32)',
+    lead: 'Razor-sharp nearest-neighbor pixel art RPG icons and tileable Dungeon Stone & Overworld Forest tilesets with atlas.json ready for Godot TileMap & Unity.',
+    ctaHref: './pixelforge/index.html',
+    ctaLabel: 'Inspect & Export Free Pixel PNGs',
+    proHref: 'https://payhip.com/b/n17Ro',
+    proLabel: 'Unlock All 128 RPG Sprites (7€)',
+    image: './pixelforge/sprites-showcase.png',
+    bullets: [
+      '80 unique RPG Icons at 16x16, 32x32 & 64x64 transparent PNG (Weapons, Armor, Potions, Gems, Props)',
+      '48 seamless 16x16 & 32x32 Dungeon Stone & Overworld Forest tiles with master spritesheets',
+      'Includes atlas.json sprite coordinate map and CC0 free sample downloads in browser',
+      'Available individually (7€) or inside the 19€ 6-Pack Mega Bundle',
+    ],
+  },
+  {
+    filename: 'free-2d-explosion-vfx-spritesheet.html',
+    kind: 'gamedev',
+    title: 'Free 2D Explosion, Slash & Spell VFX Spritesheets (512x64 RGBA PNG)',
+    description:
+      'Preview 12 live 8-frame 2D VFX animations (fireballs, sword slashes, lightning, heal auras) and download free 512x64 transparent spritesheets.',
+    h1: 'Free 2D Explosion, Sword Slash & Magic VFX Spritesheets',
+    lead: 'Test 8-frame 512×64 transparent RGBA particle & spell animations live at any FPS and download CC0 spritesheets for Godot AnimatedSprite2D & Unity.',
+    ctaHref: './vfxforge/index.html',
+    ctaLabel: 'Preview & Export Free VFX Strips',
+    proHref: 'https://payhip.com/b/Kmu0x',
+    proLabel: 'Unlock All 30 VFX Strips (8€)',
+    image: './vfxforge/vfx-showcase.png',
+    bullets: [
+      '30 × 8-frame 512x64 transparent PNG strips + 240 single 64x64 frames + 30 GIFs',
+      'Covers Fireballs, Retro Pixel Booms, Sword Slashes, Lightning Bolts, Heal Auras & Water Splashes',
+      'Includes free online Sprite Sheet Slicer & Animation Previewer tool',
+      'Commercial license included — Save 69% inside the 19€ 6-Pack Mega Bundle',
+    ],
+  },
+  {
+    filename: 'free-seamless-game-music-loops-wav.html',
+    kind: 'gamedev',
+    title: 'Free Seamless Indie Game Music Loops (.WAV CC0 — Chiptune, Lo-Fi, RPG)',
+    description:
+      'Listen to seamless circular-wrapped Chiptune, Cozy Lo-Fi, RPG Dungeon & Sci-Fi Synth game loops live in browser and download free 44.1 kHz .WAV tracks.',
+    h1: 'Free Seamless Game Music Loops (.WAV — Zero-Click Wrapping)',
+    lead: 'Zero-click circular stereo 44.1 kHz game music loops that wrap effortlessly from bar 8 back to bar 1 without gaps or YouTube Content-ID claims.',
+    ctaHref: './loopforge/index.html',
+    ctaLabel: 'Play & Download Seamless Loops Free',
+    proHref: 'https://payhip.com/b/Vn057',
+    proLabel: 'Unlock All 20 Stereo Loops (9€)',
+    image: './loopforge/tracklist-showcase.png',
+    bullets: [
+      '20 studio-clean 44.1 kHz 16-bit Stereo .WAV loops across Chiptune, Cozy Lo-Fi, RPG Dungeon & Sci-Fi',
+      'Exact BPM & key metadata in TRACKLIST_BPM_KEY.txt + free browser Audio Loop Seam Tester',
+      '100% Content-ID safe for YouTube trailers, Twitch streams & commercial indie releases',
+      'Included inside the 19 EUR All-6-Packs Mega Bundle on Payhip & itch.io',
+    ],
+  },
+  {
+    filename: 'free-game-ui-hud-menu-kit.html',
+    kind: 'gamedev',
+    title: 'Free 9-Slice Game UI, HP/MP Bars & RPG Menu Kit (120 RGBA PNGs)',
+    description:
+      'Customize 9-slice dialogue panels, glowing HP/MP bars & game buttons across 4 themes live in browser and export free transparent CC0 PNGs.',
+    h1: 'Free Game UI HUD & 9-Slice Menu Kit (Godot / Unity / RPG Maker)',
+    lead: 'Drop cohesive 9-slice modals, inventory grids, HP/MP/XP bars, hotbars & vector HUD icons across Cyberpunk, Fantasy Gold, Cozy Pastel & Tactical themes.',
+    ctaHref: './uiforge/index.html',
+    ctaLabel: 'Customize & Export Free UI PNGs',
+    proHref: 'https://payhip.com/b/ivjMY',
+    proLabel: 'Get All 6 Packs (19€ Mega Bundle)',
+    image: './uiforge/ui-showcase.png',
+    bullets: [
+      '120 transparent RGBA Game UI components across 4 themes (30 elements per theme)',
+      'Clean 9-slice panels, modal dialogs, inventory slots, hotbars, toggles, sliders & 8 HUD icons',
+      'Download Cyberpunk Slate theme components free (CC0) right inside the live customizer',
+      'Commercial license ready — included in the 19 EUR 6-Pack Mega Bundle',
+    ],
+  },
 ];
 
 function renderSeoPage(page) {
   const canonical = `${STUDIO_CONFIG.links.liveSiteUrl}${page.filename}`;
+  const isGamedev = page.kind === 'gamedev';
+  const primaryHref = page.ctaHref || `./index.html?widget=${page.widgetId}&theme=${page.themeId}#studio`;
+  const proHref = page.proHref || STUDIO_CONFIG.links.payhipPro;
+  const proLabel = page.proLabel || 'Unlock All 6 Pro Themes (19€)';
+  const pill = isGamedev ? 'Indie Game Assets • CC0 Samples + Commercial' : 'StreamCraft OBS Guide • Zero Cloud Lag';
+  const whyTitle = isGamedev ? 'What Is Included & Why Indie Devs Use It' : 'Why Streamers Use StreamCraft Local HTML Widgets';
+  const howHtml = isGamedev
+    ? `<h2>Quick Integration in Godot, Unity &amp; GameMaker</h2>
+        <p>1. Open the <a href="${primaryHref}" style="color: var(--accent);">Live Interactive Previewer</a> above to audition or export CC0 starter files directly.</p>
+        <p>2. Unlock all 400+ assets across all 6 packs (saving 69%) via the <a href="https://payhip.com/b/ivjMY" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Payhip Mega Bundle (19€)</a> or <a href="https://itch.io/s/232880/streamcraft-studio-launch-sale-25-off-all-packs" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">itch.io Launch Sale</a>.</p>
+        <p>3. Use our <a href="./tools/index.html" style="color: var(--accent);">14 Free Browser Dev Tools</a> (Sprite Slicer, Palette Maker, Audio Loop Tester, Emote Resizer) anytime with zero sign-up.</p>`
+    : `<h2>How to Add to OBS Studio in 30 Seconds</h2>
+        <p>1. Open the <a href="./index.html?widget=${page.widgetId}&theme=${page.themeId}#studio" style="color: var(--accent);">Live Customizer</a> and edit your text, timer, or handles.</p>
+        <p>2. Click Download (.html) for free Minimal Glass, or grab all 6 themes via <a href="${STUDIO_CONFIG.links.payhipPro}" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Payhip</a> or <a href="${STUDIO_CONFIG.links.itchPro}" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">itch.io</a>.</p>
+        <p>3. In OBS Studio, click <strong>+ → Browser → Local file</strong> and pick your saved <code>.html</code> file.</p>`;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -206,9 +321,9 @@ function renderSeoPage(page) {
         <span class="brand-text">StreamCraft <small>Studio</small></span>
       </a>
       <div class="topbar-actions">
-        <a href="./tools/index.html" class="btn btn-ghost btn-sm">Free Tools</a>
-        <a href="./index.html?widget=${page.widgetId}&theme=${page.themeId}#studio" class="btn btn-secondary btn-sm">Open Studio</a>
-        <a href="${STUDIO_CONFIG.links.payhipPro}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get Pro — 19€</a>
+        <a href="./tools/index.html" class="btn btn-ghost btn-sm">14 Free Tools</a>
+        <a href="${primaryHref}" class="btn btn-secondary btn-sm">Open Previewer</a>
+        <a href="${proHref}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${escapeHtml(proLabel)}</a>
       </div>
     </div>
   </header>
@@ -216,12 +331,12 @@ function renderSeoPage(page) {
   <main>
     <section class="seo-hero">
       <div class="container">
-        <div class="hero-pill">StreamCraft OBS Guide • Zero Cloud Lag</div>
+        <div class="hero-pill">${pill}</div>
         <h1>${escapeHtml(page.h1)}</h1>
         <p class="hero-sub">${escapeHtml(page.lead)}</p>
         <div class="hero-cta">
-          <a href="./index.html?widget=${page.widgetId}&theme=${page.themeId}#studio" class="btn btn-primary btn-lg">${escapeHtml(page.ctaLabel)}</a>
-          <a href="${STUDIO_CONFIG.links.payhipPro}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">Unlock All 6 Pro Themes (19€)</a>
+          <a href="${primaryHref}" class="btn btn-primary btn-lg">${escapeHtml(page.ctaLabel)}</a>
+          <a href="${proHref}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">${escapeHtml(proLabel)}</a>
         </div>
       </div>
     </section>
@@ -229,14 +344,11 @@ function renderSeoPage(page) {
     <section class="container">
       <div class="seo-box">
         <img src="${page.image}" alt="${escapeHtml(page.h1)}" class="seo-showcase-img" loading="lazy" />
-        <h2>Why Streamers Use StreamCraft Local HTML Widgets</h2>
+        <h2>${whyTitle}</h2>
         <ul>
           ${page.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n          ')}
         </ul>
-        <h2>How to Add to OBS Studio in 30 Seconds</h2>
-        <p>1. Open the <a href="./index.html?widget=${page.widgetId}&theme=${page.themeId}#studio" style="color: var(--accent);">Live Customizer</a> and edit your text, timer, or handles.</p>
-        <p>2. Click Download (.html) for free Minimal Glass, or grab all 6 themes via <a href="${STUDIO_CONFIG.links.payhipPro}" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Payhip</a> or <a href="${STUDIO_CONFIG.links.itchPro}" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">itch.io</a>.</p>
-        <p>3. In OBS Studio, click <strong>+ → Browser → Local file</strong> and pick your saved <code>.html</code> file.</p>
+        ${howHtml}
       </div>
     </section>
   </main>
@@ -613,6 +725,7 @@ function buildSitemapXml(niches) {
     `${base}pixelforge/index.html`,
     `${base}loopforge/index.html`,
     `${base}vfxforge/index.html`,
+    `${base}uiforge/index.html`,
     `${base}es/overlays-obs-gratis.html`,
     `${base}pt/overlays-obs-gratis.html`,
     `${base}fr/overlays-obs-gratuits.html`,
@@ -632,6 +745,11 @@ function buildRssFeedXml(niches) {
   const base = STUDIO_CONFIG.links.liveSiteUrl;
   const now = new Date().toUTCString();
   const items = [
+    {
+      title: 'UIForge Modern Indie HUD & Menu Kit — 120 Game UI PNGs Across 4 Themes',
+      link: `${base}uiforge/index.html`,
+      desc: 'Customize 9-slice panels, HP/MP bars & buttons live and export transparent UI PNGs.',
+    },
     {
       title: 'VFXForge 2D Pack — 30 Animated 8-Frame Particle & Spell Spritesheets',
       link: `${base}vfxforge/index.html`,
@@ -777,6 +895,7 @@ function buildLlmsTxt(niches) {
 - [PixelForge RPG Pack Interactive Inspector](${base}pixelforge/index.html): 80 Pixel RPG Icons + 48 Seamless Dungeon/Forest Tiles (16x16 & 32x32).
 - [LoopForge Indie Music Pack Seamless Player](${base}loopforge/index.html): 20 seamless 44.1kHz stereo .WAV loops across Chiptune, Lo-Fi, RPG & Sci-Fi.
 - [VFXForge 2D Animated Spritesheet Player](${base}vfxforge/index.html): 30 8-frame 512x64 transparent particle & spell effects + atlas.json.
+- [UIForge Modern Indie HUD & Menu Kit](${base}uiforge/index.html): 120 transparent 9-slice UI PNGs across 4 themes + atlas.json.
 
 ## Multilingual Hubs (5 Languages)
 - [Español: Overlays OBS Gratis y Widgets](${base}es/overlays-obs-gratis.html)
@@ -816,6 +935,7 @@ function build() {
   copyRecursive(path.join(SITE_DIR, 'pixelforge'), path.join(DOCS_DIR, 'pixelforge'));
   copyRecursive(path.join(SITE_DIR, 'loopforge'), path.join(DOCS_DIR, 'loopforge'));
   copyRecursive(path.join(SITE_DIR, 'vfxforge'), path.join(DOCS_DIR, 'vfxforge'));
+  copyRecursive(path.join(SITE_DIR, 'uiforge'), path.join(DOCS_DIR, 'uiforge'));
   fs.writeFileSync(path.join(DOCS_DIR, '.nojekyll'), '');
 
   for (const page of SEO_PAGES) {
@@ -1008,7 +1128,7 @@ function build() {
   if (fs.existsSync(path.join(DOCS_DIR, 'status.json'))) {
     fs.copyFileSync(path.join(DOCS_DIR, 'status.json'), path.join(ROOT, 'status.json'));
   }
-  for (const dirName of ['assets', 'tools', 'gameforge', 'pixelforge', 'loopforge', 'vfxforge', 'niches', 'es', 'pt', 'fr', 'de']) {
+  for (const dirName of ['assets', 'tools', 'gameforge', 'pixelforge', 'loopforge', 'vfxforge', 'uiforge', 'niches', 'es', 'pt', 'fr', 'de']) {
     const srcSub = path.join(DOCS_DIR, dirName);
     const destSub = path.join(ROOT, dirName);
     fs.rmSync(destSub, { recursive: true, force: true });

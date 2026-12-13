@@ -110,6 +110,13 @@ function verifyDocsSiteToolsNichesAndSeo() {
     path.join(DOCS_DIR, 'loopforge', 'tracklist-showcase.png'),
     path.join(DOCS_DIR, 'vfxforge', 'index.html'),
     path.join(DOCS_DIR, 'vfxforge', 'vfx-showcase.png'),
+    path.join(DOCS_DIR, 'uiforge', 'index.html'),
+    path.join(DOCS_DIR, 'uiforge', 'ui-showcase.png'),
+    path.join(DOCS_DIR, 'free-godot-sound-effects-wav.html'),
+    path.join(DOCS_DIR, 'free-pixel-art-rpg-icons-tileset.html'),
+    path.join(DOCS_DIR, 'free-2d-explosion-vfx-spritesheet.html'),
+    path.join(DOCS_DIR, 'free-seamless-game-music-loops-wav.html'),
+    path.join(DOCS_DIR, 'free-game-ui-hud-menu-kit.html'),
     path.join(DOCS_DIR, 'es', 'overlays-obs-gratis.html'),
     path.join(DOCS_DIR, 'pt', 'overlays-obs-gratis.html'),
     path.join(DOCS_DIR, 'fr', 'overlays-obs-gratuits.html'),
@@ -147,6 +154,12 @@ function verifyDocsSiteToolsNichesAndSeo() {
     path.join('pixelforge', 'index.html'),
     path.join('loopforge', 'index.html'),
     path.join('vfxforge', 'index.html'),
+    path.join('uiforge', 'index.html'),
+    'free-godot-sound-effects-wav.html',
+    'free-pixel-art-rpg-icons-tileset.html',
+    'free-2d-explosion-vfx-spritesheet.html',
+    'free-seamless-game-music-loops-wav.html',
+    'free-game-ui-hud-menu-kit.html',
     path.join('niches', 'index.html'),
   ];
   for (const rel of rootMirrorFiles) {
@@ -170,6 +183,7 @@ function verifyDocsSiteToolsNichesAndSeo() {
     path.join(DOCS_DIR, 'pixelforge', 'index.html'),
     path.join(DOCS_DIR, 'loopforge', 'index.html'),
     path.join(DOCS_DIR, 'vfxforge', 'index.html'),
+    path.join(DOCS_DIR, 'uiforge', 'index.html'),
     path.join(DOCS_DIR, 'niches', 'index.html'),
   ]) {
     verifyInlineScriptsInHtml(tf);
@@ -195,6 +209,12 @@ function verifyDocsSiteToolsNichesAndSeo() {
   assert.ok(sitemap.includes('pixelforge/index.html'), 'sitemap missing pixelforge showcase');
   assert.ok(sitemap.includes('loopforge/index.html'), 'sitemap missing loopforge showcase');
   assert.ok(sitemap.includes('vfxforge/index.html'), 'sitemap missing vfxforge showcase');
+  assert.ok(sitemap.includes('uiforge/index.html'), 'sitemap missing uiforge showcase');
+  assert.ok(sitemap.includes('free-godot-sound-effects-wav.html'), 'sitemap missing gamedev SFX SEO');
+  assert.ok(sitemap.includes('free-pixel-art-rpg-icons-tileset.html'), 'sitemap missing gamedev RPG SEO');
+  assert.ok(sitemap.includes('free-2d-explosion-vfx-spritesheet.html'), 'sitemap missing gamedev VFX SEO');
+  assert.ok(sitemap.includes('free-seamless-game-music-loops-wav.html'), 'sitemap missing gamedev music SEO');
+  assert.ok(sitemap.includes('free-game-ui-hud-menu-kit.html'), 'sitemap missing gamedev UI SEO');
   assert.ok(sitemap.includes('fr/overlays-obs-gratuits.html'), 'sitemap missing FR hub');
   assert.ok(sitemap.includes('de/kostenlose-obs-overlays.html'), 'sitemap missing DE hub');
   assert.ok(sitemap.includes(`niches/${niches[0].slug}.html`), 'sitemap missing niche pages');
@@ -224,7 +244,7 @@ function verifyDocsSiteToolsNichesAndSeo() {
   }
 
   console.log(
-    `[PASS] GSC+Bing tags, IndexNow, 14 tools, GameForge/PixelForge/LoopForge/VFXForge, ${niches.length} niches (+${queue.length} queued), 4 ES/PT/FR/DE hubs, sitemap/RSS/llms.txt & ${jsFiles.length} ES modules verified.`
+    `[PASS] GSC+Bing tags, IndexNow, 14 tools, 5 indie kits + OBS, 5 GameDev SEO pages, ${niches.length} niches (+${queue.length} queued), 4 ES/PT/FR/DE hubs & ${jsFiles.length} ES modules verified.`
   );
 }
 

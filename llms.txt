@@ -27,6 +27,7 @@
 - [PixelForge RPG Pack Interactive Inspector](https://oscarinusz.github.io/streamcraft-studio/pixelforge/index.html): 80 Pixel RPG Icons + 48 Seamless Dungeon/Forest Tiles (16x16 & 32x32).
 - [LoopForge Indie Music Pack Seamless Player](https://oscarinusz.github.io/streamcraft-studio/loopforge/index.html): 20 seamless 44.1kHz stereo .WAV loops across Chiptune, Lo-Fi, RPG & Sci-Fi.
 - [VFXForge 2D Animated Spritesheet Player](https://oscarinusz.github.io/streamcraft-studio/vfxforge/index.html): 30 8-frame 512x64 transparent particle & spell effects + atlas.json.
+- [UIForge Modern Indie HUD & Menu Kit](https://oscarinusz.github.io/streamcraft-studio/uiforge/index.html): 120 transparent 9-slice UI PNGs across 4 themes + atlas.json.
 
 ## Multilingual Hubs (5 Languages)
 - [Español: Overlays OBS Gratis y Widgets](https://oscarinusz.github.io/streamcraft-studio/es/overlays-obs-gratis.html)
