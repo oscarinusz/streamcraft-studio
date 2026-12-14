@@ -83,6 +83,7 @@ function verifyDocsSiteToolsNichesAndSeo() {
     path.join(DOCS_DIR, 'tools', 'spritesheet-slicer-previewer.html'),
     path.join(DOCS_DIR, 'tools', 'color-palette-generator.html'),
     path.join(DOCS_DIR, 'tools', 'audio-loop-tester.html'),
+    path.join(DOCS_DIR, 'tools', 'tileset-map-previewer.html'),
   ];
 
   const requiredFiles = [
@@ -117,6 +118,11 @@ function verifyDocsSiteToolsNichesAndSeo() {
     path.join(DOCS_DIR, 'free-2d-explosion-vfx-spritesheet.html'),
     path.join(DOCS_DIR, 'free-seamless-game-music-loops-wav.html'),
     path.join(DOCS_DIR, 'free-game-ui-hud-menu-kit.html'),
+    path.join(DOCS_DIR, 'free-16x16-dungeon-tileset-pixel-art.html'),
+    path.join(DOCS_DIR, 'free-8bit-chiptune-boss-music-loops.html'),
+    path.join(DOCS_DIR, 'free-local-obs-stream-alerts-html.html'),
+    path.join(DOCS_DIR, 'free-no-ai-indie-game-assets-cc0.html'),
+    path.join(DOCS_DIR, 'free-pixel-tileset-map-previewer-online.html'),
     path.join(DOCS_DIR, 'es', 'overlays-obs-gratis.html'),
     path.join(DOCS_DIR, 'pt', 'overlays-obs-gratis.html'),
     path.join(DOCS_DIR, 'fr', 'overlays-obs-gratuits.html'),
@@ -160,6 +166,12 @@ function verifyDocsSiteToolsNichesAndSeo() {
     'free-2d-explosion-vfx-spritesheet.html',
     'free-seamless-game-music-loops-wav.html',
     'free-game-ui-hud-menu-kit.html',
+    'free-16x16-dungeon-tileset-pixel-art.html',
+    'free-8bit-chiptune-boss-music-loops.html',
+    'free-local-obs-stream-alerts-html.html',
+    'free-no-ai-indie-game-assets-cc0.html',
+    'free-pixel-tileset-map-previewer-online.html',
+    path.join('tools', 'tileset-map-previewer.html'),
     path.join('niches', 'index.html'),
   ];
   for (const rel of rootMirrorFiles) {
@@ -205,6 +217,7 @@ function verifyDocsSiteToolsNichesAndSeo() {
   assert.ok(sitemap.includes('tools/spritesheet-slicer-previewer.html'), 'sitemap missing spritesheet slicer');
   assert.ok(sitemap.includes('tools/color-palette-generator.html'), 'sitemap missing color palette maker');
   assert.ok(sitemap.includes('tools/audio-loop-tester.html'), 'sitemap missing audio loop tester');
+  assert.ok(sitemap.includes('tools/tileset-map-previewer.html'), 'sitemap missing tileset previewer');
   assert.ok(sitemap.includes('gameforge/index.html'), 'sitemap missing gameforge showcase');
   assert.ok(sitemap.includes('pixelforge/index.html'), 'sitemap missing pixelforge showcase');
   assert.ok(sitemap.includes('loopforge/index.html'), 'sitemap missing loopforge showcase');
@@ -215,6 +228,11 @@ function verifyDocsSiteToolsNichesAndSeo() {
   assert.ok(sitemap.includes('free-2d-explosion-vfx-spritesheet.html'), 'sitemap missing gamedev VFX SEO');
   assert.ok(sitemap.includes('free-seamless-game-music-loops-wav.html'), 'sitemap missing gamedev music SEO');
   assert.ok(sitemap.includes('free-game-ui-hud-menu-kit.html'), 'sitemap missing gamedev UI SEO');
+  assert.ok(sitemap.includes('free-16x16-dungeon-tileset-pixel-art.html'), 'sitemap missing dungeon tileset SEO');
+  assert.ok(sitemap.includes('free-8bit-chiptune-boss-music-loops.html'), 'sitemap missing chiptune SEO');
+  assert.ok(sitemap.includes('free-local-obs-stream-alerts-html.html'), 'sitemap missing stream alerts SEO');
+  assert.ok(sitemap.includes('free-no-ai-indie-game-assets-cc0.html'), 'sitemap missing no-ai CC0 SEO');
+  assert.ok(sitemap.includes('free-pixel-tileset-map-previewer-online.html'), 'sitemap missing tileset previewer SEO');
   assert.ok(sitemap.includes('fr/overlays-obs-gratuits.html'), 'sitemap missing FR hub');
   assert.ok(sitemap.includes('de/kostenlose-obs-overlays.html'), 'sitemap missing DE hub');
   assert.ok(sitemap.includes(`niches/${niches[0].slug}.html`), 'sitemap missing niche pages');
@@ -244,7 +262,7 @@ function verifyDocsSiteToolsNichesAndSeo() {
   }
 
   console.log(
-    `[PASS] GSC+Bing tags, IndexNow, 14 tools, 5 indie kits + OBS, 5 GameDev SEO pages, ${niches.length} niches (+${queue.length} queued), 4 ES/PT/FR/DE hubs & ${jsFiles.length} ES modules verified.`
+    `[PASS] GSC+Bing tags, IndexNow, 15 tools, 9 product lines (5 indie hubs + 3 Day7 kits + OBS), 10 GameDev SEO pages, ${niches.length} niches (+${queue.length} queued), 4 ES/PT/FR/DE hubs & ${jsFiles.length} ES modules verified.`
   );
 }
 

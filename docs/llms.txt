@@ -1,13 +1,14 @@
 # StreamCraft Studio
-> Zero-lag, 100% local HTML Browser Source widgets & 8 free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, and Kick streamers.
+> Zero-lag, 100% local HTML Browser Source widgets & 15 free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, Kick & Indie Game Developers.
 
 ## Core Resources
 - [Live OBS Widget Studio (Free Minimal Glass + 6 Themes Preview)](https://oscarinusz.github.io/streamcraft-studio/): Customize and download 7 widget types locally without cloud lag.
-- [Pro All-Access Suite on Payhip (19 EUR)](https://payhip.com/b/7YU1j): 42 OBS HTML widgets across 6 themes + 6 StreamElements Custom Chat CSS files + Commercial License.
-- [itch.io Bundle ($19 + Free Demo)](https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets)
+- [All-9-Packs Commercial Mega Bundle (550+ Assets — 19 EUR / Save 74%)](https://payhip.com/b/ivjMY): StreamCraft Pro + GameForge + PixelForge + LoopForge + VFXForge + UIForge + DungeonForge + ChiptuneForge + StreamAlerts Pro.
+- [Pro All-Access OBS Suite on Payhip (19 EUR)](https://payhip.com/b/7YU1j): 42 OBS HTML widgets across 6 themes + 6 StreamElements Custom Chat CSS files + Commercial License.
+- [itch.io Sale & 9-Pack Bundle (19 EUR + 25% Off)](https://itch.io/s/232880/streamcraft-studio-launch-sale-25-off-all-packs)
 
-## 10 Free Browser Tools
-- [Free Creator Tools Hub](https://oscarinusz.github.io/streamcraft-studio/tools/index.html)
+## 15 Free Browser Tools
+- [Free Creator & GameDev Tools Hub](https://oscarinusz.github.io/streamcraft-studio/tools/index.html)
 - [Twitch & Kick Panel PNG Maker](https://oscarinusz.github.io/streamcraft-studio/tools/twitch-panel-generator.html)
 - [OBS Alert Sound .WAV Synthesizer](https://oscarinusz.github.io/streamcraft-studio/tools/obs-alert-sound-generator.html)
 - [OBS Bitrate, Earnings & Subathon Calculators](https://oscarinusz.github.io/streamcraft-studio/tools/stream-calculators.html)
@@ -21,13 +22,17 @@
 - [Sprite Sheet Slicer & Animation Previewer](https://oscarinusz.github.io/streamcraft-studio/tools/spritesheet-slicer-previewer.html)
 - [Pixel Art & Game Color Palette Generator](https://oscarinusz.github.io/streamcraft-studio/tools/color-palette-generator.html)
 - [Seamless Audio Loop Seam & BPM Tester](https://oscarinusz.github.io/streamcraft-studio/tools/audio-loop-tester.html)
+- [Pixel Tileset Map & Seam Previewer](https://oscarinusz.github.io/streamcraft-studio/tools/tileset-map-previewer.html)
 
-## Indie Game Asset Lines (GameForge, PixelForge, LoopForge, VFXForge)
+## Indie Game Asset Lines (9 Commercial + CC0 Free Kits)
 - [GameForge Kit Interactive HTML5 SFX & UI Showcase](https://oscarinusz.github.io/streamcraft-studio/gameforge/index.html): 100 44.1kHz .WAV SFX + 60 transparent Game UI PNGs across 3 themes.
 - [PixelForge RPG Pack Interactive Inspector](https://oscarinusz.github.io/streamcraft-studio/pixelforge/index.html): 80 Pixel RPG Icons + 48 Seamless Dungeon/Forest Tiles (16x16 & 32x32).
 - [LoopForge Indie Music Pack Seamless Player](https://oscarinusz.github.io/streamcraft-studio/loopforge/index.html): 20 seamless 44.1kHz stereo .WAV loops across Chiptune, Lo-Fi, RPG & Sci-Fi.
 - [VFXForge 2D Animated Spritesheet Player](https://oscarinusz.github.io/streamcraft-studio/vfxforge/index.html): 30 8-frame 512x64 transparent particle & spell effects + atlas.json.
 - [UIForge Modern Indie HUD & Menu Kit](https://oscarinusz.github.io/streamcraft-studio/uiforge/index.html): 120 transparent 9-slice UI PNGs across 4 themes + atlas.json.
+- [DungeonForge 16x16 Dungeon Tileset & Traps](https://oscarinusz.github.io/streamcraft-studio/free-16x16-dungeon-tileset-pixel-art.html): 64 seamless tiles + animated torch, spikes & chest strips.
+- [ChiptuneForge 15 Seamless 8-Bit Music Loops](https://oscarinusz.github.io/streamcraft-studio/free-8bit-chiptune-boss-music-loops.html): 15 circular Boss, Town & Dungeon .WAV tracks.
+- [StreamAlerts Pro — 12 Local OBS Alerts](https://oscarinusz.github.io/streamcraft-studio/free-local-obs-stream-alerts-html.html): 12 local HTML + WebAudio Follow/Sub/Raid/Tip alerts.
 
 ## Multilingual Hubs (5 Languages)
 - [Español: Overlays OBS Gratis y Widgets](https://oscarinusz.github.io/streamcraft-studio/es/overlays-obs-gratis.html)

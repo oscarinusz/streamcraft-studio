@@ -270,13 +270,113 @@ const SEO_PAGES = [
     ctaHref: './uiforge/index.html',
     ctaLabel: 'Customize & Export Free UI PNGs',
     proHref: 'https://payhip.com/b/ivjMY',
-    proLabel: 'Get All 6 Packs (19€ Mega Bundle)',
+    proLabel: 'Get All 9 Packs (19€ Mega Bundle)',
     image: './uiforge/ui-showcase.png',
     bullets: [
       '120 transparent RGBA Game UI components across 4 themes (30 elements per theme)',
       'Clean 9-slice panels, modal dialogs, inventory slots, hotbars, toggles, sliders & 8 HUD icons',
       'Download Cyberpunk Slate theme components free (CC0) right inside the live customizer',
-      'Commercial license ready — included in the 19 EUR 6-Pack Mega Bundle',
+      'Commercial license ready — included in the 19 EUR 9-Pack Mega Bundle (Save 74%)',
+    ],
+  },
+  {
+    filename: 'free-16x16-dungeon-tileset-pixel-art.html',
+    kind: 'gamedev',
+    title: 'Free 16x16 & 32x32 Dungeon Pixel Tileset & Animated Traps (CC0 + Pro)',
+    description:
+      'Paint dungeon tilemaps live in your browser, test tile seams at 4x zoom & get 64 seamless 16x16/32x32 RPG tiles + animated torch, spikes & chest strips.',
+    h1: 'DungeonForge 16×16 & 32×32 RPG Dungeon Tileset & Traps',
+    lead: 'Seamless stone floors, mossy corridors, autotile brick walls, red carpets, lava, doors & animated 4-frame wall torch, floor spikes & treasure chest strips with atlas.json.',
+    ctaHref: './tools/tileset-map-previewer.html',
+    ctaLabel: 'Open Live Tileset Map Previewer',
+    proHref: 'https://payhip.com/b/zM3XR',
+    proLabel: 'Unlock DungeonForge Pro (3.99€)',
+    image: './pixelforge/sprites-showcase.png',
+    bullets: [
+      '64 crisp nearest-neighbor 16x16 & 32x32 dungeon tiles + 3 animated 4-frame trap/prop strips',
+      'Includes master tilesets + atlas.json coordinate map for Godot TileMap, Unity & RPG Maker',
+      '100% No-AI handcrafted pixel palettes — 16 CC0 starter tiles + Pro Pack (3.99 EUR)',
+      'Also included inside the All-9-Packs 19 EUR Mega Bundle (Save 74%)',
+    ],
+  },
+  {
+    filename: 'free-8bit-chiptune-boss-music-loops.html',
+    kind: 'gamedev',
+    title: 'Free Seamless 8-Bit Chiptune Boss & Town Music Loops (.WAV CC0)',
+    description:
+      'Test circular zero-click 8-bit chiptune loops live and unlock 15 seamless 44.1 kHz stereo .WAV Boss Battle, Town & Dungeon retro tracks.',
+    h1: 'ChiptuneForge — 15 Seamless 8-Bit Boss, Town & Dungeon Loops (.WAV)',
+    lead: 'Zero-click circular 44.1 kHz 16-bit Stereo .WAV chiptune soundtrack featuring Boss Battles (148-164 BPM), cozy Towns & Dungeon tracks — 100% Content-ID free.',
+    ctaHref: './tools/audio-loop-tester.html',
+    ctaLabel: 'Test Loop Seams Live in Browser',
+    proHref: 'https://payhip.com/b/CzJW7',
+    proLabel: 'Unlock 15 8-Bit Loops (3.99€)',
+    image: './loopforge/tracklist-showcase.png',
+    bullets: [
+      '15 seamless circular-wrapped NES/GB chiptune .WAV loops across Boss, Town & Dungeon',
+      'Includes exact BPM & key sheet (TRACKLIST_BPM_KEY.txt) + Commercial License',
+      '3 CC0 starter loops free + all 15 commercial loops for 3.99 EUR (or -25% LAUNCH25)',
+      'Zero YouTube Content-ID strikes on game trailers, live streams & commercial titles',
+    ],
+  },
+  {
+    filename: 'free-local-obs-stream-alerts-html.html',
+    kind: 'gamedev',
+    title: 'Free Local OBS Stream Alerts (.HTML + WebAudio Synth — Zero Cloud)',
+    description:
+      'Run lag-free local Follower, Subscriber, Raid & Donation OBS Browser Source alerts with built-in WebAudio chimes across 3 themes.',
+    h1: 'StreamAlerts Pro — 12 Local HTML + WebAudio OBS Event Alerts',
+    lead: 'Drop self-contained 640×220 HTML alerts straight into OBS Browser -> Local file with ?user=, ?amount= & ?demo=1 URL controls and built-in WebAudio SFX.',
+    ctaHref: './tools/obs-alert-sound-generator.html',
+    ctaLabel: 'Generate Custom Alert SFX Free',
+    proHref: 'https://payhip.com/b/aIgWo',
+    proLabel: 'Unlock 12 Local Alerts (4.99€)',
+    image: './assets/shot-1-themes-grid.png',
+    bullets: [
+      '12 standalone HTML alerts (Follower, Sub, Raid, Donation) in Minimal Glass, Cyberpunk & Cozy',
+      'Zero external servers, zero monthly fees & built-in WebAudio synthesized chimes',
+      'Supports ?user=Name&amount=5&msg=Hello&demo=1 testing and instant OBS reload triggering',
+      'Available standalone (4.99€) or bundled inside the 19 EUR 9-Pack Mega Bundle',
+    ],
+  },
+  {
+    filename: 'free-no-ai-indie-game-assets-cc0.html',
+    kind: 'gamedev',
+    title: 'Free No-AI CC0 Indie Game Assets Vault (SFX, RPG Tiles, Chiptune, VFX, UI)',
+    description:
+      'Browse 15 free zero-signup GameDev tools and download 100% No-AI CC0 WAV sound effects, 16x16 pixel art, 2D VFX & seamless 8-bit loops.',
+    h1: '100% No-AI CC0 Indie Game Assets & 15 Free Dev Browser Tools',
+    lead: 'Clean, deterministic human & procedural assets (no blurry AI artifacts, consistent palettes, exact 16x16/32x32 pixels & -1 dBFS normalized .WAV audio) ready for Godot & Unity.',
+    ctaHref: './tools/index.html',
+    ctaLabel: 'Browse All 15 Free Browser Tools',
+    proHref: 'https://payhip.com/b/ivjMY',
+    proLabel: 'Get All 9 Packs (550+ Assets — 19€)',
+    image: './assets/og-banner.png',
+    bullets: [
+      'Instant CC0 free starters across SFX, 16x16 RPG tiles, 8-bit music, 2D VFX & UI panels',
+      '15 zero-signup client-side tools (Tileset Previewer, Sprite Slicer, Palette Maker, Loop Tester)',
+      'Every asset follows strict uniform resolution, alpha transparency & zero-click loop standards',
+      'Commercial Mega Bundle includes all 9 packs (74€ value) for 19€ — Save 74%',
+    ],
+  },
+  {
+    filename: 'free-pixel-tileset-map-previewer-online.html',
+    kind: 'gamedev',
+    title: 'Free Online Pixel Tileset Map & Seam Previewer (16x16 / 32x32)',
+    description:
+      'Preview tileable pixel art textures & dungeon rooms right in your browser, zoom up to 4x nearest-neighbor and export tilemap PNG + JSON.',
+    h1: 'Free Pixel Tileset Map & Seam Alignment Previewer (In-Browser)',
+    lead: 'Paint an interactive 16×10 dungeon or overworld room with your custom PNG spritesheet or our built-in 16×16 palette, toggle gridlines to spot seams & export PNG/JSON.',
+    ctaHref: './tools/tileset-map-previewer.html',
+    ctaLabel: 'Launch Tileset Previewer Now',
+    proHref: 'https://payhip.com/b/zM3XR',
+    proLabel: 'Get 64 Dungeon Tiles (3.99€)',
+    image: './pixelforge/sprites-showcase.png',
+    bullets: [
+      'Paint 16x16 or 32x32 dungeon & RPG tiles live with click-and-drag editing',
+      'Toggle pixel grid overlay off to verify seamless brick, floor & lava texture joints',
+      'Upload your own PNG tileset spritesheet from Aseprite, Piskel, Godot or PixelForge',
+      'Export 1:1 clean pixel PNG map renders and tilemap JSON layers with zero sign-up',
     ],
   },
 ];
@@ -292,8 +392,8 @@ function renderSeoPage(page) {
   const howHtml = isGamedev
     ? `<h2>Quick Integration in Godot, Unity &amp; GameMaker</h2>
         <p>1. Open the <a href="${primaryHref}" style="color: var(--accent);">Live Interactive Previewer</a> above to audition or export CC0 starter files directly.</p>
-        <p>2. Unlock all 400+ assets across all 6 packs (saving 69%) via the <a href="https://payhip.com/b/ivjMY" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Payhip Mega Bundle (19€)</a> or <a href="https://itch.io/s/232880/streamcraft-studio-launch-sale-25-off-all-packs" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">itch.io Launch Sale</a>.</p>
-        <p>3. Use our <a href="./tools/index.html" style="color: var(--accent);">14 Free Browser Dev Tools</a> (Sprite Slicer, Palette Maker, Audio Loop Tester, Emote Resizer) anytime with zero sign-up.</p>`
+        <p>2. Unlock all 550+ assets across all 9 packs (saving 74%) via the <a href="https://payhip.com/b/ivjMY" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Payhip Mega Bundle (19€)</a> or <a href="https://itch.io/s/232880/streamcraft-studio-launch-sale-25-off-all-packs" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">itch.io Launch Sale</a>.</p>
+        <p>3. Use our <a href="./tools/index.html" style="color: var(--accent);">15 Free Browser Dev Tools</a> (Tileset Map Previewer, Sprite Slicer, Palette Maker, Audio Loop Tester, Emote Resizer) anytime with zero sign-up.</p>`
     : `<h2>How to Add to OBS Studio in 30 Seconds</h2>
         <p>1. Open the <a href="./index.html?widget=${page.widgetId}&theme=${page.themeId}#studio" style="color: var(--accent);">Live Customizer</a> and edit your text, timer, or handles.</p>
         <p>2. Click Download (.html) for free Minimal Glass, or grab all 6 themes via <a href="${STUDIO_CONFIG.links.payhipPro}" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Payhip</a> or <a href="${STUDIO_CONFIG.links.itchPro}" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">itch.io</a>.</p>
@@ -721,6 +821,7 @@ function buildSitemapXml(niches) {
     `${base}tools/spritesheet-slicer-previewer.html`,
     `${base}tools/color-palette-generator.html`,
     `${base}tools/audio-loop-tester.html`,
+    `${base}tools/tileset-map-previewer.html`,
     `${base}gameforge/index.html`,
     `${base}pixelforge/index.html`,
     `${base}loopforge/index.html`,
@@ -745,6 +846,16 @@ function buildRssFeedXml(niches) {
   const base = STUDIO_CONFIG.links.liveSiteUrl;
   const now = new Date().toUTCString();
   const items = [
+    {
+      title: 'Free Pixel Tileset Map & Seam Previewer (16x16 / 32x32)',
+      link: `${base}tools/tileset-map-previewer.html`,
+      desc: 'Paint 16x10 dungeon rooms live, test seamless edges at 4x zoom, and export PNG + JSON.',
+    },
+    {
+      title: 'DungeonForge — 64 Seamless 16x16 Dungeon Tiles & Animated Traps',
+      link: `${base}free-16x16-dungeon-tileset-pixel-art.html`,
+      desc: 'No-AI dungeon walls, cobble floors, chests, spikes, torches & atlas.json for Godot & Unity.',
+    },
     {
       title: 'UIForge Modern Indie HUD & Menu Kit — 120 Game UI PNGs Across 4 Themes',
       link: `${base}uiforge/index.html`,
@@ -867,15 +978,16 @@ ${items
 function buildLlmsTxt(niches) {
   const base = STUDIO_CONFIG.links.liveSiteUrl;
   return `# StreamCraft Studio
-> Zero-lag, 100% local HTML Browser Source widgets & 8 free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, and Kick streamers.
+> Zero-lag, 100% local HTML Browser Source widgets & 15 free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, Kick & Indie Game Developers.
 
 ## Core Resources
 - [Live OBS Widget Studio (Free Minimal Glass + 6 Themes Preview)](${base}): Customize and download 7 widget types locally without cloud lag.
-- [Pro All-Access Suite on Payhip (19 EUR)](${STUDIO_CONFIG.links.payhipPro}): 42 OBS HTML widgets across 6 themes + 6 StreamElements Custom Chat CSS files + Commercial License.
-- [itch.io Bundle ($19 + Free Demo)](${STUDIO_CONFIG.links.itchPro})
+- [All-9-Packs Commercial Mega Bundle (550+ Assets — 19 EUR / Save 74%)](${STUDIO_CONFIG.links.megaBundlePayhip}): StreamCraft Pro + GameForge + PixelForge + LoopForge + VFXForge + UIForge + DungeonForge + ChiptuneForge + StreamAlerts Pro.
+- [Pro All-Access OBS Suite on Payhip (19 EUR)](${STUDIO_CONFIG.links.payhipPro}): 42 OBS HTML widgets across 6 themes + 6 StreamElements Custom Chat CSS files + Commercial License.
+- [itch.io Sale & 9-Pack Bundle (19 EUR + 25% Off)](${STUDIO_CONFIG.links.itchMegaBundleSale})
 
-## 10 Free Browser Tools
-- [Free Creator Tools Hub](${base}tools/index.html)
+## 15 Free Browser Tools
+- [Free Creator & GameDev Tools Hub](${base}tools/index.html)
 - [Twitch & Kick Panel PNG Maker](${base}tools/twitch-panel-generator.html)
 - [OBS Alert Sound .WAV Synthesizer](${base}tools/obs-alert-sound-generator.html)
 - [OBS Bitrate, Earnings & Subathon Calculators](${base}tools/stream-calculators.html)
@@ -889,13 +1001,17 @@ function buildLlmsTxt(niches) {
 - [Sprite Sheet Slicer & Animation Previewer](${base}tools/spritesheet-slicer-previewer.html)
 - [Pixel Art & Game Color Palette Generator](${base}tools/color-palette-generator.html)
 - [Seamless Audio Loop Seam & BPM Tester](${base}tools/audio-loop-tester.html)
+- [Pixel Tileset Map & Seam Previewer](${base}tools/tileset-map-previewer.html)
 
-## Indie Game Asset Lines (GameForge, PixelForge, LoopForge, VFXForge)
+## Indie Game Asset Lines (9 Commercial + CC0 Free Kits)
 - [GameForge Kit Interactive HTML5 SFX & UI Showcase](${base}gameforge/index.html): 100 44.1kHz .WAV SFX + 60 transparent Game UI PNGs across 3 themes.
 - [PixelForge RPG Pack Interactive Inspector](${base}pixelforge/index.html): 80 Pixel RPG Icons + 48 Seamless Dungeon/Forest Tiles (16x16 & 32x32).
 - [LoopForge Indie Music Pack Seamless Player](${base}loopforge/index.html): 20 seamless 44.1kHz stereo .WAV loops across Chiptune, Lo-Fi, RPG & Sci-Fi.
 - [VFXForge 2D Animated Spritesheet Player](${base}vfxforge/index.html): 30 8-frame 512x64 transparent particle & spell effects + atlas.json.
 - [UIForge Modern Indie HUD & Menu Kit](${base}uiforge/index.html): 120 transparent 9-slice UI PNGs across 4 themes + atlas.json.
+- [DungeonForge 16x16 Dungeon Tileset & Traps](${base}free-16x16-dungeon-tileset-pixel-art.html): 64 seamless tiles + animated torch, spikes & chest strips.
+- [ChiptuneForge 15 Seamless 8-Bit Music Loops](${base}free-8bit-chiptune-boss-music-loops.html): 15 circular Boss, Town & Dungeon .WAV tracks.
+- [StreamAlerts Pro — 12 Local OBS Alerts](${base}free-local-obs-stream-alerts-html.html): 12 local HTML + WebAudio Follow/Sub/Raid/Tip alerts.
 
 ## Multilingual Hubs (5 Languages)
 - [Español: Overlays OBS Gratis y Widgets](${base}es/overlays-obs-gratis.html)

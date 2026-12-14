@@ -1,12 +1,12 @@
 /**
  * Central storefront & product configuration for StreamCraft Studio.
- * Wired with live GitHub Pages, Payhip, itch.io, pure-hex IndexNow, 14 free tools & 6 product lines.
+ * Wired with live GitHub Pages, Payhip, itch.io, pure-hex IndexNow, 15 free tools & 9 product lines.
  */
 export const STUDIO_CONFIG = {
   brandName: 'StreamCraft Studio',
-  taglineEn: 'Zero-lag animated OBS Browser Source widgets & 14 free creator tools. Customize live, drop straight into OBS.',
-  taglineEs: 'Widgets animados para OBS sin lag y 14 herramientas gratis para creadores. Personaliza en vivo y arrastra directo a OBS.',
-  version: '8.0.0',
+  taglineEn: 'Zero-lag animated OBS Browser Source widgets & 15 free creator tools. Customize live, drop straight into OBS.',
+  taglineEs: 'Widgets animados para OBS sin lag y 15 herramientas gratis para creadores. Personaliza en vivo y arrastra directo a OBS.',
+  version: '9.0.0',
   indexNowKey: 'a4f8c2e19b7d4063851a2e9c7f0b3d64',
   pricing: {
     freePrice: '0€',
@@ -27,6 +27,12 @@ export const STUDIO_CONFIG = {
     vfxforgeItch: 'https://streamcraftstudio.itch.io/vfxforge-2d-particle-spell-vfx',
     uiforgePayhip: 'https://payhip.com/b/ZTcJt',
     uiforgeItch: 'https://streamcraftstudio.itch.io/uiforge-modern-game-hud-menu-ui-kit',
+    dungeonforgePayhip: 'https://payhip.com/b/zM3XR',
+    dungeonforgeItch: 'https://streamcraftstudio.itch.io/dungeonforge-16x16-dungeon-tileset-animated-traps-free-cc0-pro',
+    chiptuneforgePayhip: 'https://payhip.com/b/CzJW7',
+    chiptuneforgeItch: 'https://streamcraftstudio.itch.io/chiptuneforge-15-seamless-8-bit-boss-town-music-loops-wav',
+    streamalertsPayhip: 'https://payhip.com/b/aIgWo',
+    streamalertsItch: 'https://streamcraftstudio.itch.io/streamalerts-pro-12-local-htmlwebaudio-obs-event-alerts',
     starterVaultItch: 'https://streamcraftstudio.itch.io/indie-dev-starter-vault-free-cc0',
     freeRpgMicroItch: 'https://streamcraftstudio.itch.io/free-16x16-rpg-potions-weapons-cc0',
     freeSfxMicroItch: 'https://streamcraftstudio.itch.io/free-25-retro-combat-ui-sfx-cc0',
@@ -51,6 +57,7 @@ export const STUDIO_CONFIG = {
     spriteSlicer: './tools/spritesheet-slicer-previewer.html',
     colorPalette: './tools/color-palette-generator.html',
     audioLoopTester: './tools/audio-loop-tester.html',
+    tilesetPreviewer: './tools/tileset-map-previewer.html',
     gameforgeHub: './gameforge/index.html',
     pixelforgeHub: './pixelforge/index.html',
     loopforgeHub: './loopforge/index.html',

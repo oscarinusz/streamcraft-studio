@@ -20,21 +20,25 @@ Ready-to-publish titles, bodies & CTAs for **Gumroad Discover**, **Dev.to**, and
 ---
 
 ## 2. Dev.to Article Ready-to-Post
-**Title:** `I Built 14 Free Browser Tools & 60+ CC0 Game Assets for Indie Devs (No Sign-Up)`
+**Title:** `I Built 15 Free Browser Tools & 60+ No-AI CC0 Game Assets for Indie Devs (Zero Sign-Up)`
 **Tags:** `gamedev, godot, opensource, webdev`
 **Body:**
-> Most browser utilities for indie devs and streamers throw paywalls or watermarks at you just to slice a spritesheet, test an audio loop seam, or resize Twitch emotes.
+> Most browser utilities for indie devs and streamers throw paywalls or watermarks at you just to slice a spritesheet, preview a dungeon tilemap, test an audio loop seam, or resize Twitch emotes.
 >
 > So I built a 100% client-side suite running cleanly in plain HTML/Canvas/WebAudio (hosted on GitHub Pages with zero tracking or sign-ups):
+> - **Pixel Tileset Map & Seam Previewer (16×16 / 32×32 PNG + JSON):** https://oscarinusz.github.io/streamcraft-studio/tools/tileset-map-previewer.html
 > - **Sprite Sheet Slicer & FPS Animator (`atlas.json` export):** https://oscarinusz.github.io/streamcraft-studio/tools/spritesheet-slicer-previewer.html
 > - **Seamless Audio Loop Seam & BPM Tester:** https://oscarinusz.github.io/streamcraft-studio/tools/audio-loop-tester.html
 > - **Pixel Art Palette Generator (`.GPL` Aseprite/GIMP + CSS):** https://oscarinusz.github.io/streamcraft-studio/tools/color-palette-generator.html
 > - **Twitch Emote Resizer (112/56/28px Nearest-Neighbor):** https://oscarinusz.github.io/streamcraft-studio/tools/twitch-emote-resizer.html
-> - **All 14 Tools Hub:** https://oscarinusz.github.io/streamcraft-studio/tools/index.html
+> - **All 15 Free Tools Hub:** https://oscarinusz.github.io/streamcraft-studio/tools/index.html
 >
-> I also released the **Indie Dev Starter Vault (60+ CC0 WAV SFX, Pixel RPG Sprites, Music Loops, 2D VFX & OBS Overlays)** completely free:
+> I also released **No-AI CC0 Starter Packs** (SFX, 16×16 Dungeon & RPG Pixel Art, Seamless 8-Bit Chiptune Loops, 2D VFX, UI Kits & Local OBS Overlays):
 > - GitHub Release v7.0.0: https://github.com/oscarinusz/streamcraft-studio/releases/tag/v7.0.0
-> - itch.io Free Vault: https://streamcraftstudio.itch.io/indie-dev-starter-vault-free-cc0
+> - itch.io 60+ CC0 Starter Vault: https://streamcraftstudio.itch.io/indie-dev-starter-vault-free-cc0
+> - DungeonForge 16×16 Tileset (Free CC0 Demo + Traps): https://streamcraftstudio.itch.io/dungeonforge-16x16-dungeon-tileset-animated-traps-free-cc0-pro
+> - ChiptuneForge 15 Seamless 8-Bit Loops (3 Free CC0): https://streamcraftstudio.itch.io/chiptuneforge-15-seamless-8-bit-boss-town-music-loops-wav
+> - 9-Pack Commercial Mega Bundle (550+ Assets — 19€ / Save 74%): https://payhip.com/b/ivjMY
 
 ---
 

@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Pixel Tileset Map &amp; Seam Previewer (16x16 / 32x32) | StreamCraft Studio</title>
+  <meta name="description" content="Paint 16x16 or 32x32 RPG tilemaps live in your browser, test tile seam alignment at 2x-4x nearest-neighbor zoom, upload custom spritesheets &amp; export PNG + JSON." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/tools/tileset-map-previewer.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .tool-layout { display: grid; grid-template-columns: 330px 1fr; gap: 22px; margin: 28px 0 48px; align-items: start; }
+    .form-box, .out-box { padding: 22px; border-radius: 16px; background: var(--panel); border: 1px solid var(--border); }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 13px; color: var(--muted); font-weight: 600; margin-bottom: 5px; }
+    .field input, .field select { width: 100%; padding: 8px 10px; border-radius: 9px; border: 1px solid var(--border); background: #070b14; color: var(--text); font-family: inherit; }
+    .palette-grid { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px; border-radius: 10px; background: #070b14; border: 1px solid var(--border); max-height: 200px; overflow-y: auto; margin-top: 8px; }
+    .tile-btn { padding: 2px; border: 2px solid transparent; border-radius: 6px; background: #0f172a; cursor: pointer; display: inline-flex; }
+    .tile-btn.active { border-color: #38bdf8; box-shadow: 0 0 0 2px rgba(56,189,248,0.35); }
+    canvas { image-rendering: pixelated; }
+    .map-stage { background: #070b14; border: 1px solid var(--border); border-radius: 12px; padding: 14px; overflow: auto; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+    @media (max-width: 900px) { .tool-layout { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand"><span class="brand-mark">SC</span><span class="brand-text">StreamCraft <small>Tools</small></span></a>
+      <nav class="nav-links">
+        <a href="./index.html">All 15 Tools</a>
+        <a href="../pixelforge/index.html">PixelForge RPG</a>
+        <a href="../uiforge/index.html">UIForge HUD</a>
+        <a href="../index.html#studio">OBS Studio</a>
+      </nav>
+      <a href="https://payhip.com/b/zM3XR" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">DungeonForge Kit (3.99€)</a>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:40px;">
+    <div class="section-head">
+      <div class="hero-pill">Godot TileMap • Unity • RPG Maker • 100% Client-Side</div>
+      <h1>Free Pixel Tileset Map &amp; Seam Previewer</h1>
+      <p>Paint a 16×10 dungeon or overworld room from our built-in 16×16 procedural tile palette (or upload any PNG tileset), inspect seams at 2×–4× nearest-neighbor zoom, and export PNG + JSON.</p>
+    </div>
+
+    <div class="tool-layout">
+      <div class="form-box">
+        <div class="field">
+          <label for="sheet-upload">Load Custom Tileset PNG (Optional)</label>
+          <input type="file" id="sheet-upload" accept="image/png,image/*" />
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+          <div class="field">
+            <label for="tile-size">Tile Size (px)</label>
+            <select id="tile-size">
+              <option value="16" selected>16 × 16 px</option>
+              <option value="32">32 × 32 px</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="zoom-sel">Zoom Scale</label>
+            <select id="zoom-sel">
+              <option value="2">2× Zoom</option>
+              <option value="3" selected>3× Zoom</option>
+              <option value="4">4× Zoom</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label><input type="checkbox" id="show-grid" checked style="width:auto; margin-right:6px;" /> Show Tile Grid &amp; Seams</label>
+        </div>
+        <div class="field">
+          <label>Select Tile to Paint (<span id="tile-name">Cobble Floor</span>)</label>
+          <div id="palette-grid" class="palette-grid"></div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:8px; margin-top:14px;">
+          <button type="button" id="dl-png" class="btn btn-primary btn-sm">Export Rendered Map (.PNG)</button>
+          <button type="button" id="dl-json" class="btn btn-secondary btn-sm">Export Tilemap Data (.JSON)</button>
+          <button type="button" id="reset-room" class="btn btn-secondary btn-sm">Load Sample Dungeon Room</button>
+        </div>
+      </div>
+
+      <div class="out-box">
+        <div class="map-stage">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; width:100%; align-items:center; gap:8px;">
+            <strong style="font-size:14px;">Interactive 16×10 Tilemap Canvas (Click or Drag to Paint)</strong>
+            <span id="status-line" style="font-size:12px; color:var(--muted);">Uncheck grid to test exact seamless edges</span>
+          </div>
+          <canvas id="map-canvas" width="768" height="480" style="border-radius:8px; cursor:crosshair;"></canvas>
+        </div>
+
+        <section class="card-panel" style="margin-top:18px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; border-color:rgba(250,204,21,0.45);">
+          <div>
+            <span class="tier-badge pro" style="margin-bottom:4px; display:inline-block;">DUNGEONFORGE PRO (64 TILES + TRAPS)</span>
+            <p style="font-size:13.5px; color:var(--muted);">Need 64 seamless dungeon tiles + animated torch, spikes &amp; chest strips + atlas.json? Grab DungeonForge for <strong>3.99€</strong> or get all 9 packs for <strong>19€ (-74%)</strong>!</p>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <a href="https://payhip.com/b/zM3XR" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">DungeonForge (3.99€)</a>
+            <a href="https://payhip.com/b/ivjMY" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">9-Pack Bundle (19€) →</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft Studio — <a href="./index.html">15 Free Browser Tools</a></span>
+      <a href="../index.html">Back to Main Studio ↑</a>
+    </div>
+  </footer>
+
+<script>
+(function () {
+  var COLS = 16;
+  var ROWS = 10;
+  var mapCanvas = document.getElementById('map-canvas');
+  var ctx = mapCanvas.getContext('2d');
+  var paletteGrid = document.getElementById('palette-grid');
+  var tileSizeSel = document.getElementById('tile-size');
+  var zoomSel = document.getElementById('zoom-sel');
+  var showGridEl = document.getElementById('show-grid');
+  var tileNameEl = document.getElementById('tile-name');
+  var statusEl = document.getElementById('status-line');
+
+  var tiles = [];
+  var selectedTile = 0;
+  var mapData = [];
+  var isPainting = false;
+
+  function makeBuiltInSheet() {
+    var names = [
+      'Cobble Floor', 'Mossy Stone', 'Cracked Floor', 'Brick Wall',
+      'Red Carpet', 'Magma Lava', 'Deep Water', 'Wooden Plank',
+      'Crate Prop', 'Gold Chest', 'Wall Torch', 'Dungeon Void'
+    ];
+    var c = document.createElement('canvas');
+    c.width = 16 * names.length;
+    c.height = 16;
+    var g = c.getContext('2d');
+
+    function rect(tx, x, y, w, h, col) {
+      g.fillStyle = col;
+      g.fillRect(tx * 16 + x, y, w, h);
+    }
+
+    for (var i = 0; i < names.length; i++) {
+      if (i <= 2) {
+        rect(i, 0, 0, 16, 16, '#2e364e');
+        rect(i, 0, 0, 16, 1, '#1c2234');
+        rect(i, 0, 8, 16, 1, '#1c2234');
+        rect(i, 0, 0, 1, 8, '#1c2234');
+        rect(i, 8, 8, 1, 8, '#1c2234');
+        rect(i, 1, 1, 6, 1, '#4a5676');
+        rect(i, 9, 9, 6, 1, '#4a5676');
+        if (i === 1) { rect(i, 3, 3, 3, 2, '#3ea85c'); rect(i, 11, 11, 3, 2, '#186034'); }
+        if (i === 2) { rect(i, 4, 3, 2, 1, '#0c0e18'); rect(i, 5, 4, 2, 2, '#0c0e18'); }
+      } else if (i === 3) {
+        rect(i, 0, 0, 16, 16, '#363e58');
+        for (var r = 0; r < 16; r += 4) {
+          rect(i, 0, r, 16, 1, '#161a2a');
+          rect(i, 0, r + 1, 16, 1, '#5c688a');
+          var off = (r / 4) % 2 === 0 ? 0 : 4;
+          rect(i, off, r, 1, 4, '#161a2a');
+          rect(i, (off + 8) % 16, r, 1, 4, '#161a2a');
+        }
+      } else if (i === 4) {
+        rect(i, 0, 0, 16, 16, '#7c1624');
+        rect(i, 1, 0, 14, 16, '#e0364a');
+        rect(i, 2, 0, 1, 16, '#facc15');
+        rect(i, 13, 0, 1, 16, '#facc15');
+      } else if (i === 5) {
+        rect(i, 0, 0, 16, 16, '#b02a0e');
+        rect(i, 2, 3, 4, 3, '#f67218');
+        rect(i, 9, 9, 5, 3, '#f67218');
+        rect(i, 4, 4, 2, 1, '#fee04c');
+        rect(i, 11, 10, 2, 1, '#fee04c');
+      } else if (i === 6) {
+        rect(i, 0, 0, 16, 16, '#144894');
+        rect(i, 2, 4, 4, 1, '#38a4ec');
+        rect(i, 9, 11, 5, 1, '#38a4ec');
+      } else if (i === 7) {
+        rect(i, 0, 0, 16, 16, '#844e24');
+        rect(i, 0, 0, 16, 1, '#522e16');
+        rect(i, 0, 5, 16, 1, '#522e16');
+        rect(i, 0, 10, 16, 1, '#522e16');
+        rect(i, 6, 1, 4, 1, '#b6763e');
+      } else if (i === 8) {
+        rect(i, 0, 0, 16, 16, '#2e364e');
+        rect(i, 2, 2, 12, 12, '#844e24');
+        rect(i, 2, 2, 12, 1, '#522e16');
+        rect(i, 2, 13, 12, 1, '#522e16');
+        rect(i, 4, 4, 8, 8, '#b6763e');
+      } else if (i === 9) {
+        rect(i, 0, 0, 16, 16, '#2e364e');
+        rect(i, 2, 4, 12, 10, '#844e24');
+        rect(i, 2, 6, 12, 2, '#facc15');
+        rect(i, 7, 7, 2, 2, '#fee04c');
+      } else if (i === 10) {
+        rect(i, 0, 0, 16, 16, '#363e58');
+        rect(i, 6, 8, 4, 6, '#844e24');
+        rect(i, 5, 6, 6, 2, '#9cacbf');
+        rect(i, 6, 2, 4, 4, '#f67218');
+        rect(i, 7, 3, 2, 3, '#fee04c');
+      } else {
+        rect(i, 0, 0, 16, 16, '#0c0e18');
+      }
+    }
+    return { image: c, names: names, tileSize: 16 };
+  }
+
+  function sliceSheet(img, size, customNames) {
+    var cols = Math.floor(img.width / size);
+    var rows = Math.floor(img.height / size);
+    tiles = [];
+    for (var r = 0; r < rows; r++) {
+      for (var c = 0; c < cols; c++) {
+        var tc = document.createElement('canvas');
+        tc.width = size;
+        tc.height = size;
+        var tg = tc.getContext('2d');
+        tg.imageSmoothingEnabled = false;
+        tg.drawImage(img, c * size, r * size, size, size, 0, 0, size, size);
+        var idx = tiles.length;
+        tiles.push({
+          canvas: tc,
+          size: size,
+          name: (customNames && customNames[idx]) ? customNames[idx] : ('Tile #' + (idx + 1))
+        });
+      }
+    }
+    selectedTile = 0;
+    renderPalette();
+    drawMap();
+  }
+
+  function loadSampleRoom() {
+    mapData = [];
+    for (var r = 0; r < ROWS; r++) {
+      var row = [];
+      for (var c = 0; c < COLS; c++) {
+        if (r === 0 || r === ROWS - 1 || c === 0 || c === COLS - 1) {
+          row.push((r === 0 && (c === 4 || c === 11) && tiles.length > 10) ? 10 : 3);
+        } else if ((c === 7 || c === 8) && tiles.length > 4) {
+          row.push(4);
+        } else if ((r === 7 && (c === 2 || c === 3)) && tiles.length > 5) {
+          row.push(5);
+        } else if ((r === 2 && c === 13) && tiles.length > 9) {
+          row.push(9);
+        } else if ((r === 2 && c === 2) && tiles.length > 8) {
+          row.push(8);
+        } else {
+          row.push(((r + c) % 4 === 0 && tiles.length > 1) ? 1 : 0);
+        }
+      }
+      mapData.push(row);
+    }
+    drawMap();
+  }
+
+  function renderPalette() {
+    paletteGrid.innerHTML = '';
+    tiles.forEach(function (t, idx) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'tile-btn' + (idx === selectedTile ? ' active' : '');
+      btn.title = t.name;
+      var thumb = document.createElement('canvas');
+      thumb.width = 32;
+      thumb.height = 32;
+      var tg = thumb.getContext('2d');
+      tg.imageSmoothingEnabled = false;
+      tg.drawImage(t.canvas, 0, 0, 32, 32);
+      btn.appendChild(thumb);
+      btn.addEventListener('click', function () {
+        selectedTile = idx;
+        tileNameEl.textContent = t.name;
+        Array.prototype.forEach.call(paletteGrid.children, function (el, j) {
+          el.classList.toggle('active', j === idx);
+        });
+      });
+      paletteGrid.appendChild(btn);
+    });
+    if (tiles[selectedTile]) tileNameEl.textContent = tiles[selectedTile].name;
+  }
+
+  function drawMap() {
+    if (!tiles.length) return;
+    var ts = parseInt(tileSizeSel.value, 10) || 16;
+    var zoom = parseInt(zoomSel.value, 10) || 3;
+    var cellPx = ts * zoom;
+    mapCanvas.width = COLS * cellPx;
+    mapCanvas.height = ROWS * cellPx;
+    ctx.imageSmoothingEnabled = false;
+    ctx.fillStyle = '#070b14';
+    ctx.fillRect(0, 0, mapCanvas.width, mapCanvas.height);
+
+    for (var r = 0; r < ROWS; r++) {
+      for (var c = 0; c < COLS; c++) {
+        var tid = (mapData[r] && mapData[r][c]) || 0;
+        var tile = tiles[tid] || tiles[0];
+        ctx.drawImage(tile.canvas, c * cellPx, r * cellPx, cellPx, cellPx);
+      }
+    }
+    if (showGridEl.checked) {
+      ctx.strokeStyle = 'rgba(56, 189, 248, 0.28)';
+      ctx.lineWidth = 1;
+      for (var x = 0; x <= COLS; x++) {
+        ctx.beginPath();
+        ctx.moveTo(x * cellPx + 0.5, 0);
+        ctx.lineTo(x * cellPx + 0.5, mapCanvas.height);
+        ctx.stroke();
+      }
+      for (var y = 0; y <= ROWS; y++) {
+        ctx.beginPath();
+        ctx.moveTo(0, y * cellPx + 0.5);
+        ctx.lineTo(mapCanvas.width, y * cellPx + 0.5);
+        ctx.stroke();
+      }
+    }
+  }
+
+  function paintFromEvent(ev) {
+    var rect = mapCanvas.getBoundingClientRect();
+    var ts = parseInt(tileSizeSel.value, 10) || 16;
+    var zoom = parseInt(zoomSel.value, 10) || 3;
+    var cellPx = ts * zoom;
+    var c = Math.floor((ev.clientX - rect.left) * (mapCanvas.width / rect.width) / cellPx);
+    var r = Math.floor((ev.clientY - rect.top) * (mapCanvas.height / rect.height) / cellPx);
+    if (r >= 0 && r < ROWS && c >= 0 && c < COLS) {
+      mapData[r][c] = selectedTile;
+      drawMap();
+    }
+  }
+
+  mapCanvas.addEventListener('mousedown', function (e) { isPainting = true; paintFromEvent(e); });
+  mapCanvas.addEventListener('mousemove', function (e) { if (isPainting) paintFromEvent(e); });
+  window.addEventListener('mouseup', function () { isPainting = false; });
+
+  zoomSel.addEventListener('change', drawMap);
+  showGridEl.addEventListener('change', drawMap);
+
+  var currentSheetImg = null;
+  var currentCustomNames = null;
+  tileSizeSel.addEventListener('change', function () {
+    if (currentSheetImg) {
+      sliceSheet(currentSheetImg, parseInt(tileSizeSel.value, 10) || 16, currentCustomNames);
+    }
+  });
+
+  document.getElementById('sheet-upload').addEventListener('change', function (e) {
+    var file = e.target.files && e.target.files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function (ev) {
+      var img = new Image();
+      img.onload = function () {
+        currentSheetImg = img;
+        currentCustomNames = null;
+        sliceSheet(img, parseInt(tileSizeSel.value, 10) || 16, null);
+        statusEl.textContent = 'Loaded custom sheet (' + img.width + 'x' + img.height + ', ' + tiles.length + ' tiles)';
+      };
+      img.src = ev.target.result;
+    };
+    reader.readAsDataURL(file);
+  });
+
+  document.getElementById('reset-room').addEventListener('click', loadSampleRoom);
+
+  document.getElementById('dl-png').addEventListener('click', function () {
+    var ts = parseInt(tileSizeSel.value, 10) || 16;
+    var out = document.createElement('canvas');
+    out.width = COLS * ts;
+    out.height = ROWS * ts;
+    var og = out.getContext('2d');
+    og.imageSmoothingEnabled = false;
+    for (var r = 0; r < ROWS; r++) {
+      for (var c = 0; c < COLS; c++) {
+        var t = tiles[mapData[r][c]] || tiles[0];
+        og.drawImage(t.canvas, c * ts, r * ts, ts, ts);
+      }
+    }
+    var a = document.createElement('a');
+    a.download = 'streamcraft-tilemap-' + (COLS * ts) + 'x' + (ROWS * ts) + '.png';
+    a.href = out.toDataURL('image/png');
+    a.click();
+  });
+
+  document.getElementById('dl-json').addEventListener('click', function () {
+    var ts = parseInt(tileSizeSel.value, 10) || 16;
+    var data = {
+      width: COLS,
+      height: ROWS,
+      tileSize: ts,
+      layers: [{ name: 'dungeon_room', grid: mapData }]
+    };
+    var blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    var a = document.createElement('a');
+    a.download = 'streamcraft-tilemap.json';
+    a.href = URL.createObjectURL(blob);
+    a.click();
+  });
+
+  var builtIn = makeBuiltInSheet();
+  currentSheetImg = builtIn.image;
+  currentCustomNames = builtIn.names;
+  sliceSheet(builtIn.image, 16, builtIn.names);
+  loadSampleRoom();
+})();
+</script>
+</body>
+</html>
