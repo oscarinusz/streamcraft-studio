@@ -2230,5 +2230,67 @@
         "a": "Yes."
       }
     ]
+  },
+  {
+    "slug": "final-fantasy-xiv-ff14-obs",
+    "title": "Final Fantasy XIV (FFXIV) Cozy & RPG OBS Overlay + Chat Cover",
+    "h1": "Final Fantasy XIV OBS Chat Box Cover & Cozy/RPG Overlay",
+    "metaDescription": "Protect party chat privacy cleanly with themed FFXIV OBS Chat Boxes, Duty Finder Starting Soon scenes, and matching webcam frames.",
+    "category": "Gaming",
+    "recommendedWidget": "chat-box-theme",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "480 × 620"
+    },
+    "presetQuery": "?widget=chat-box-theme&theme=rpg-fantasy#studio",
+    "tips": [
+      "Place our styled StreamElements Chat Box neatly over your bottom-left in-game chat log so whispers stay private.",
+      "Use Cozy Lofi Café for housing/venue streams or Obsidian RPG for Savage/Ultimate raid prog.",
+      "Track raid wipes or clear milestones in the Goal Bar."
+    ],
+    "faqs": [
+      {
+        "q": "Great for hiding in-game whispers/FC chat?",
+        "a": "Yes, a dark frosted Chat Box over the bottom-left corner keeps stream chat clean."
+      },
+      {
+        "q": "Both Cozy and RPG themes included in Pro?",
+        "a": "Yes, all 6 themes!"
+      }
+    ]
+  },
+  {
+    "slug": "palworld-minimal-glass-obs",
+    "title": "Palworld & Survival Crafting OBS Overlay & Paldeck Goal Bar",
+    "h1": "Palworld Clean Minimal Glass OBS Overlay & Goal Bar",
+    "metaDescription": "Keep Palworld base UI and Pal party slots unobstructed with frosted Minimal Glass OBS overlays and Paldeck progress bars.",
+    "category": "Gaming",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=minimal-glass#studio",
+    "tips": [
+      "Track Paldeck captures or server boss clears in the Goal Bar.",
+      "Keep bottom-right clear for weapon/Pal sphere indicators.",
+      "Minimal Glass is 100% free to download and customize."
+    ],
+    "faqs": [
+      {
+        "q": "Works on dedicated server co-op streams?",
+        "a": "Yes!"
+      },
+      {
+        "q": "Free starter available?",
+        "a": "Yes."
+      }
+    ]
   }
 ]
