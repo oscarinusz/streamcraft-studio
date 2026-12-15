@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 14:55:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:52:26 GMT</lastBuildDate>
     <item>
       <title>Free Pixel Tileset Map &amp; Seam Previewer (16x16 / 32x32)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/tileset-map-previewer.html</link>
@@ -126,6 +126,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>Indie JRPG &amp; Pixel Art Retro CRT OBS Overlay</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/sea-of-stars-retro-crt-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/sea-of-stars-retro-crt-obs.html</guid>
+      <description>Frame turn-based JRPG battles cleanly with Retro CRT Arcade or Obsidian RPG overlays and custom 8-bit alert WAVs.</description>
+    </item>
+    <item>
+      <title>Phasmophobia Dark Minimal OBS Overlay &amp; Ghost Goal Bar</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/phasmophobia-horror-obs-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/phasmophobia-horror-obs-overlay.html</guid>
+      <description>Preserve dark haunted-house visibility while framing your scare-cam cleanly with Minimal Glass or Tactical Esports overlays.</description>
+    </item>
+    <item>
       <title>Palworld &amp; Survival Crafting OBS Overlay &amp; Paldeck Goal Bar</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/palworld-minimal-glass-obs.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/palworld-minimal-glass-obs.html</guid>
@@ -172,18 +184,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/elgato-stream-deck-obs-workflow.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/elgato-stream-deck-obs-workflow.html</guid>
       <description>Pair crisp 144x144 Stream Deck hotkey icons with instant local HTML Starting Soon, BRB, and Subathon OBS Browser Sources.</description>
-    </item>
-    <item>
-      <title>Kostenlose OBS Overlays &amp; Widgets (Deutsch, Ohne Abo)</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/kostenlose-obs-overlays-deutsch.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/kostenlose-obs-overlays-deutsch.html</guid>
-      <description>Erstelle animierte Starting-Soon-Screens, Goal-Bars, Subathon-Timer und Webcam-Rahmen als lokale HTML-Dateien für OBS ohne monatliche Kosten.</description>
-    </item>
-    <item>
-      <title>Overlays OBS Gratuits en Français — Widgets HTML Sans Lag</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/overlays-obs-twitch-fr.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/overlays-obs-twitch-fr.html</guid>
-      <description>Créez gratuitement vos écrans Starting Soon, barres d&apos;objectifs, minuteurs Subathon et cadres webcam en HTML local pour OBS Studio.</description>
     </item>
   </channel>
 </rss>

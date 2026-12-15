@@ -40,7 +40,7 @@
 - [Français: Overlays OBS Gratuits et Widgets](https://oscarinusz.github.io/streamcraft-studio/fr/overlays-obs-gratuits.html)
 - [Deutsch: Kostenlose OBS Overlays & Widgets](https://oscarinusz.github.io/streamcraft-studio/de/kostenlose-obs-overlays.html)
 
-## Niche OBS Setup Guides (74)
+## Niche OBS Setup Guides (76)
 - [Niche Setups Directory](https://oscarinusz.github.io/streamcraft-studio/niches/index.html)
 - [Zero-Lag Valorant OBS Overlay & Tactical Esports HUD](https://oscarinusz.github.io/streamcraft-studio/niches/valorant-obs-overlay.html): Run a sharp Tactical Esports webcam frame, goal bar, and Starting Soon timer in OBS for Valorant without dropping a single in-game frame.
 - [Minecraft OBS Stream Overlay, Subathon Clock & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/minecraft-stream-overlay.html): Build a distraction-free Minecraft OBS overlay with transparent webcam borders, SMP event tickers, and zero-lag Starting Soon screens.
@@ -116,3 +116,5 @@
 - [Diablo 4 Obsidian RPG OBS Overlay Suite](https://oscarinusz.github.io/streamcraft-studio/niches/diablo-4-obsidian-rpg-overlay.html): Dark obsidian & antique gold frames, ember Starting Soon screens, and Pit/paragon Goal Bars crafted for Diablo 4.
 - [Final Fantasy XIV OBS Chat Box Cover & Cozy/RPG Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/final-fantasy-xiv-ff14-obs.html): Protect party chat privacy cleanly with themed FFXIV OBS Chat Boxes, Duty Finder Starting Soon scenes, and matching webcam frames.
 - [Palworld Clean Minimal Glass OBS Overlay & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/palworld-minimal-glass-obs.html): Keep Palworld base UI and Pal party slots unobstructed with frosted Minimal Glass OBS overlays and Paldeck progress bars.
+- [Phasmophobia Dark Minimal OBS Webcam Frame & Ticker](https://oscarinusz.github.io/streamcraft-studio/niches/phasmophobia-horror-obs-overlay.html): Preserve dark haunted-house visibility while framing your scare-cam cleanly with Minimal Glass or Tactical Esports overlays.
+- [Indie JRPG & Turn-Based Retro CRT OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/sea-of-stars-retro-crt-obs.html): Frame turn-based JRPG battles cleanly with Retro CRT Arcade or Obsidian RPG overlays and custom 8-bit alert WAVs.

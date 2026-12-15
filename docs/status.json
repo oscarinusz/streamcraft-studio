@@ -1,11 +1,11 @@
 {
   "brand": "StreamCraft Studio",
-  "version": "8.0.0",
-  "lastCloudRunUtc": "2026-12-14T03:27:37.650Z",
-  "lastPublishDate": "2026-12-14",
-  "publishedNichesCount": 74,
-  "queuedNichesRemaining": 26,
-  "totalStaticPages": 95,
+  "version": "9.0.0",
+  "lastCloudRunUtc": "2026-12-15T00:52:27.542Z",
+  "lastPublishDate": "2026-12-15",
+  "publishedNichesCount": 76,
+  "queuedNichesRemaining": 24,
+  "totalStaticPages": 97,
   "indexNowKey": "a4f8c2e19b7d4063851a2e9c7f0b3d64",
   "indexNowPostDeployStep": "Runs after git push via scripts/ping-indexnow.mjs",
   "endpoints": [
@@ -21,7 +21,7 @@
     },
     {
       "url": "https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets",
-      "status": 200,
+      "status": 429,
       "reachable": true
     }
   ]
