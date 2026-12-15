@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Godot 4 2D Shader Playground (.gdshader Generator &amp; Live Preview) | StreamCraft</title>
+  <meta name="description" content="Preview 6 Godot 4.3+ canvas_item shaders live in browser (Hit-Flash, Pixel Outline, Fire Dissolve, Water Ripple, Retro CRT, Aura Glow) and copy or download ready-to-paste .gdshader code free." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/tools/godot-shader-playground.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .tool-layout { display: grid; grid-template-columns: 340px 1fr; gap: 22px; margin: 28px 0 48px; align-items: start; }
+    .form-box, .out-box { padding: 22px; border-radius: 16px; background: var(--panel); border: 1px solid var(--border); }
+    .shader-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 16px; }
+    .shader-btn { padding: 10px; border-radius: 10px; border: 1px solid var(--border); background: #070b14; color: var(--text); font-weight: 700; font-size: 13px; cursor: pointer; text-align: left; }
+    .shader-btn.active { border-color: #38bdf8; background: rgba(56,189,248,0.14); color: #fff; }
+    .field { margin-bottom: 14px; }
+    .field label { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); font-weight: 600; margin-bottom: 5px; }
+    .field input[type="range"], .field input[type="color"] { width: 100%; }
+    .stage-row { display: grid; grid-template-columns: 240px 1fr; gap: 18px; align-items: stretch; }
+    .canvas-card { background: #070b14; border: 1px solid var(--border); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; }
+    canvas { image-rendering: pixelated; border-radius: 10px; background: radial-gradient(circle, #18233d 0%, #090d16 100%); }
+    pre.code-view { margin: 0; padding: 16px; border-radius: 12px; background: #070b14; border: 1px solid var(--border); color: #e2e8f0; font-family: Consolas, monospace; font-size: 12.5px; line-height: 1.5; overflow: auto; max-height: 360px; white-space: pre; }
+    @media (max-width: 920px) { .tool-layout, .stage-row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand"><span class="brand-mark">SC</span><span class="brand-text">StreamCraft <small>Godot 4</small></span></a>
+      <nav class="nav-links">
+        <a href="./index.html">All 16 Tools</a>
+        <a href="./tileset-map-previewer.html">Tileset Previewer</a>
+        <a href="./spritesheet-slicer-previewer.html">Sprite Slicer</a>
+        <a href="../index.html#studio">OBS Studio</a>
+      </nav>
+      <a id="nav-godotforge" href="https://payhip.com/b/Ua1PY" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">GodotForge 4 Kit (14€)</a>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:40px;">
+    <div class="section-head">
+      <div class="hero-pill">Godot 4.3+ • MIT Free .gdshader Code • Zero Sign-Up</div>
+      <h1>Godot 4 2D Shader Playground &amp; Code Generator</h1>
+      <p>Pick any of the 6 battle-tested <code>canvas_item</code> shaders below, test live intensity/speed/color in HTML5 Canvas, and copy or download the exact ready-to-use <code>.gdshader</code> file.</p>
+    </div>
+
+    <div class="tool-layout">
+      <div class="form-box">
+        <strong style="display:block; font-size:13px; color:var(--muted); margin-bottom:8px;">1. Select Godot 4 Shader</strong>
+        <div id="shader-tabs" class="shader-tabs"></div>
+
+        <div class="field">
+          <label for="param-intensity"><span>Effect Intensity</span><span id="lbl-intensity">0.65</span></label>
+          <input type="range" id="param-intensity" min="0" max="100" value="65" />
+        </div>
+        <div class="field">
+          <label for="param-speed"><span>Animation Speed</span><span id="lbl-speed">2.5x</span></label>
+          <input type="range" id="param-speed" min="0" max="60" value="25" />
+        </div>
+        <div class="field">
+          <label for="param-color"><span>Accent / Flash Color</span><span id="lbl-color">#38bdf8</span></label>
+          <input type="color" id="param-color" value="#38bdf8" />
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:8px; margin-top:16px;">
+          <button type="button" id="copy-code" class="btn btn-primary btn-sm">Copy .gdshader to Clipboard</button>
+          <button type="button" id="dl-shader" class="btn btn-secondary btn-sm">Download .gdshader File</button>
+          <a id="free-zip-cta" href="https://streamcraftstudio.itch.io/godotforge-4-6-free-2d-shaders-mit-complete-rpg-systems-kit" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="text-align:center;">Download 6-Shader MIT ZIP Free</a>
+        </div>
+        <p id="copy-msg" style="margin-top:8px; font-size:12.5px; color:#86efac; min-height:18px;"></p>
+      </div>
+
+      <div class="out-box">
+        <div class="stage-row">
+          <div class="canvas-card">
+            <strong id="active-title" style="font-size:15px;">hit_flash.gdshader</strong>
+            <canvas id="shader-canvas" width="192" height="192"></canvas>
+            <span style="font-size:12px; color:var(--muted); text-align:center;">Canvas simulation of Godot 4 fragment() uniforms</span>
+          </div>
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <strong style="font-size:14px;">Godot 4.3+ Shader Source</strong>
+              <span style="font-size:12px; color:var(--muted);">shader_type canvas_item;</span>
+            </div>
+            <pre id="code-view" class="code-view"></pre>
+          </div>
+        </div>
+
+        <section class="card-panel" style="margin-top:18px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; border-color:rgba(250,204,21,0.45);">
+          <div>
+            <span class="tier-badge pro" style="margin-bottom:4px; display:inline-block;">GODOTFORGE 4 COMPLETE KIT (14€ OR 19€ ALL-10-PACKS BUNDLE)</span>
+            <p style="font-size:13.5px; color:var(--muted);">Want plug-and-play GDScript 2.0 <strong>Inventory, Branching Dialogue, Hitbox/Hurtbox Combat, Trauma Camera Shake &amp; JSON Save/Load</strong> wired with these shaders? Grab GodotForge 4 or the All-10-Packs Mega Bundle (-78%)!</p>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <a id="pro-kit-cta" href="https://payhip.com/b/Ua1PY" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GodotForge 4 Kit (14€)</a>
+            <a href="https://payhip.com/b/ivjMY" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">All 10 Packs Bundle (19€) →</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft Studio — <a href="./index.html">16 Free Browser Tools</a></span>
+      <a href="../index.html">Back to Main Studio ↑</a>
+    </div>
+  </footer>
+
+<script>
+(function () {
+  var SHADERS = [
+    {
+      id: 'hit_flash',
+      name: 'Hit-Flash',
+      defaultColor: '#ffffff',
+      code: 'shader_type canvas_item;\n\nuniform vec4 flash_color : source_color = vec4(1.0, 1.0, 1.0, 1.0);\nuniform float flash_amount : hint_range(0.0, 1.0) = 0.0;\n\nvoid fragment() {\n\tvec4 col = COLOR;\n\tvec3 flashed = mix(col.rgb, flash_color.rgb, flash_amount);\n\tCOLOR = vec4(flashed, col.a);\n}'
+    },
+    {
+      id: 'pixel_outline',
+      name: 'Pixel Outline',
+      defaultColor: '#38bdf8',
+      code: 'shader_type canvas_item;\n\nuniform vec4 outline_color : source_color = vec4(0.22, 0.74, 0.97, 1.0);\nuniform float line_thickness : hint_range(0.0, 8.0) = 1.0;\nuniform bool include_corners = false;\n\nvoid fragment() {\n\tvec2 px = TEXTURE_PIXEL_SIZE * line_thickness;\n\tvec4 col = texture(TEXTURE, UV);\n\tfloat na = 0.0;\n\tna = max(na, texture(TEXTURE, UV + vec2(px.x, 0.0)).a);\n\tna = max(na, texture(TEXTURE, UV + vec2(-px.x, 0.0)).a);\n\tna = max(na, texture(TEXTURE, UV + vec2(0.0, px.y)).a);\n\tna = max(na, texture(TEXTURE, UV + vec2(0.0, -px.y)).a);\n\tif (include_corners) {\n\t\tna = max(na, texture(TEXTURE, UV + vec2(px.x, px.y)).a);\n\t\tna = max(na, texture(TEXTURE, UV + vec2(-px.x, px.y)).a);\n\t\tna = max(na, texture(TEXTURE, UV + vec2(px.x, -px.y)).a);\n\t\tna = max(na, texture(TEXTURE, UV + vec2(-px.x, -px.y)).a);\n\t}\n\tCOLOR = mix(col, outline_color, clamp(na - col.a, 0.0, 1.0));\n}'
+    },
+    {
+      id: 'dissolve_burn',
+      name: 'Fire Dissolve',
+      defaultColor: '#f97316',
+      code: 'shader_type canvas_item;\n\nuniform float dissolve_amount : hint_range(0.0, 1.0) = 0.0;\nuniform float burn_size : hint_range(0.01, 0.35) = 0.09;\nuniform vec4 burn_color : source_color = vec4(1.0, 0.42, 0.08, 1.0);\nuniform float noise_scale : hint_range(4.0, 64.0) = 18.0;\n\nfloat hash21(vec2 p) {\n\tp = fract(p * vec2(123.34, 456.21));\n\tp += dot(p, p + 45.32);\n\treturn fract(p.x * p.y);\n}\n\nfloat value_noise(vec2 uv) {\n\tvec2 i = floor(uv);\n\tvec2 f = fract(uv);\n\tf = f * f * (3.0 - 2.0 * f);\n\treturn mix(mix(hash21(i), hash21(i + vec2(1.0, 0.0)), f.x),\n\t           mix(hash21(i + vec2(0.0, 1.0)), hash21(i + vec2(1.0, 1.0)), f.x), f.y);\n}\n\nvoid fragment() {\n\tvec4 tex = texture(TEXTURE, UV);\n\tfloat n = value_noise(UV * noise_scale);\n\tfloat t = dissolve_amount * (1.0 + burn_size);\n\tif (n < t - burn_size) discard;\n\tfloat edge = smoothstep(t - burn_size, t, n);\n\tCOLOR = vec4(mix(burn_color.rgb * 1.4, tex.rgb, edge), tex.a);\n}'
+    },
+    {
+      id: 'water_ripple',
+      name: 'Water Ripple',
+      defaultColor: '#60a5fa',
+      code: 'shader_type canvas_item;\n\nuniform float speed : hint_range(0.1, 8.0) = 2.6;\nuniform float frequency : hint_range(2.0, 40.0) = 16.0;\nuniform float amplitude : hint_range(0.0, 0.08) = 0.015;\nuniform vec4 tint : source_color = vec4(0.86, 0.96, 1.0, 1.0);\n\nvoid fragment() {\n\tvec2 uv = UV;\n\tuv.x += sin(uv.y * frequency + TIME * speed) * amplitude;\n\tuv.y += cos(uv.x * (frequency * 0.8) + TIME * (speed * 1.15)) * (amplitude * 0.5);\n\tCOLOR = texture(TEXTURE, uv) * tint;\n}'
+    },
+    {
+      id: 'retro_crt',
+      name: 'Retro CRT',
+      defaultColor: '#a855f7',
+      code: 'shader_type canvas_item;\n\nuniform sampler2D SCREEN_TEXTURE : hint_screen_texture, filter_linear_mipmap;\nuniform float scanline_strength : hint_range(0.0, 0.6) = 0.22;\nuniform float chroma_offset : hint_range(0.0, 0.008) = 0.0022;\n\nvoid fragment() {\n\tvec2 uv = SCREEN_UV;\n\tvec3 col = vec3(\n\t\ttexture(SCREEN_TEXTURE, uv + vec2(chroma_offset, 0.0)).r,\n\t\ttexture(SCREEN_TEXTURE, uv).g,\n\t\ttexture(SCREEN_TEXTURE, uv - vec2(chroma_offset, 0.0)).b\n\t);\n\tfloat scan = sin(uv.y * 540.0 * PI) * 0.5 + 0.5;\n\tcol *= 1.0 - scanline_strength * (1.0 - scan);\n\tCOLOR = vec4(col, 1.0);\n}'
+    },
+    {
+      id: 'aura_glow',
+      name: 'Aura Glow',
+      defaultColor: '#facc15',
+      code: 'shader_type canvas_item;\n\nuniform vec4 glow_color : source_color = vec4(0.98, 0.80, 0.08, 1.0);\nuniform float pulse_speed : hint_range(0.5, 10.0) = 3.2;\nuniform float glow_strength : hint_range(0.0, 2.0) = 0.85;\nuniform float edge_radius : hint_range(1.0, 6.0) = 2.0;\n\nvoid fragment() {\n\tvec4 base = texture(TEXTURE, UV);\n\tvec2 px = TEXTURE_PIXEL_SIZE * edge_radius;\n\tfloat ba = (texture(TEXTURE, UV + vec2(px.x, 0.0)).a + texture(TEXTURE, UV - vec2(px.x, 0.0)).a + texture(TEXTURE, UV + vec2(0.0, px.y)).a + texture(TEXTURE, UV - vec2(0.0, px.y)).a) * 0.25;\n\tfloat pulse = 0.65 + 0.35 * sin(TIME * pulse_speed);\n\tfloat halo = clamp(ba - base.a, 0.0, 1.0) * glow_strength * pulse;\n\tCOLOR = vec4(base.rgb + glow_color.rgb * halo, max(base.a, halo));\n}'
+    }
+  ];
+
+  var SPRITE_GRID = [
+    '................',
+    '......HHHH......',
+    '.....HHHHHH.....',
+    '.....HEEEHH.....',
+    '.....HHHHHH..S..',
+    '.....BBBBBB..S..',
+    '....BBBBBBBB.S..',
+    '....BBBBBBBBGS..',
+    '.....BBBBBB.....',
+    '.....LLLLLL.....',
+    '.....LL..LL.....',
+    '.....BB..BB.....',
+    '.....BB..BB.....',
+    '................',
+    '................',
+    '................'
+  ];
+  var PALETTE = {
+    'H': '#cbd5e1',
+    'E': '#38bdf8',
+    'B': '#2563eb',
+    'L': '#92400e',
+    'S': '#f1f5f9',
+    'G': '#facc15'
+  };
+
+  var tabsEl = document.getElementById('shader-tabs');
+  var canvas = document.getElementById('shader-canvas');
+  var ctx = canvas.getContext('2d');
+  var intEl = document.getElementById('param-intensity');
+  var spdEl = document.getElementById('param-speed');
+  var colEl = document.getElementById('param-color');
+  var codeView = document.getElementById('code-view');
+  var activeTitle = document.getElementById('active-title');
+  var copyMsg = document.getElementById('copy-msg');
+
+  var activeIdx = 0;
+
+  function selectShader(idx) {
+    activeIdx = idx;
+    var s = SHADERS[idx];
+    activeTitle.textContent = s.id + '.gdshader';
+    codeView.textContent = s.code;
+    colEl.value = s.defaultColor;
+    document.getElementById('lbl-color').textContent = s.defaultColor;
+    Array.prototype.forEach.call(tabsEl.children, function (b, j) {
+      b.classList.toggle('active', j === idx);
+    });
+  }
+
+  SHADERS.forEach(function (s, idx) {
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'shader-btn' + (idx === 0 ? ' active' : '');
+    btn.textContent = (idx + 1) + '. ' + s.name;
+    btn.addEventListener('click', function () { selectShader(idx); });
+    tabsEl.appendChild(btn);
+  });
+
+  function hexRgb(hex) {
+    var n = parseInt(hex.slice(1), 16);
+    return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+  }
+
+  function frame(ts) {
+    var t = (ts || 0) * 0.001 * (parseInt(spdEl.value, 10) / 10);
+    var amt = parseInt(intEl.value, 10) / 100;
+    document.getElementById('lbl-intensity').textContent = amt.toFixed(2);
+    document.getElementById('lbl-speed').textContent = (parseInt(spdEl.value, 10) / 10).toFixed(1) + 'x';
+    document.getElementById('lbl-color').textContent = colEl.value;
+
+    var rgb = hexRgb(colEl.value);
+    var sid = SHADERS[activeIdx].id;
+    ctx.clearRect(0, 0, 192, 192);
+    ctx.fillStyle = '#090d16';
+    ctx.fillRect(0, 0, 192, 192);
+
+    var sz = 10;
+    var ox = 16;
+    var oy = 20;
+
+    for (var y = 0; y < 16; y++) {
+      for (var x = 0; x < 16; x++) {
+        var ch = SPRITE_GRID[y][x];
+        var waveX = sid === 'water_ripple' ? Math.round(Math.sin(y * 0.7 + t * 2.5) * amt * 1.6) * 4 : 0;
+        if (ch === '.') {
+          if (sid === 'pixel_outline' || sid === 'aura_glow') {
+            var hasNb = false;
+            var dirs = [[-1, 0], [1, 0], [0, -1], [0, 1]];
+            for (var d = 0; d < dirs.length; d++) {
+              var nx = x + dirs[d][0];
+              var ny = y + dirs[d][1];
+              if (nx >= 0 && nx < 16 && ny >= 0 && ny < 16 && SPRITE_GRID[ny][nx] !== '.') hasNb = true;
+            }
+            if (hasNb) {
+              var pulse = sid === 'aura_glow' ? (0.45 + 0.55 * Math.sin(t * 3.0)) * amt : Math.min(1, amt + 0.25);
+              ctx.fillStyle = 'rgba(' + rgb[0] + ',' + rgb[1] + ',' + rgb[2] + ',' + pulse.toFixed(2) + ')';
+              ctx.fillRect(ox + x * sz, oy + y * sz, sz, sz);
+            }
+          }
+          continue;
+        }
+        if (sid === 'dissolve_burn') {
+          var noise = ((Math.sin(x * 12.98 + y * 78.23) * 43758.54) % 1 + 1) % 1;
+          var thresh = amt * (0.55 + 0.45 * Math.sin(t * 1.4));
+          if (noise < thresh) continue;
+          if (noise < thresh + 0.16) {
+            ctx.fillStyle = colEl.value;
+            ctx.fillRect(ox + x * sz, oy + y * sz, sz, sz);
+            continue;
+          }
+        }
+        ctx.fillStyle = PALETTE[ch];
+        ctx.fillRect(ox + x * sz + waveX, oy + y * sz, sz, sz);
+        if (sid === 'hit_flash') {
+          var flash = (0.5 + 0.5 * Math.sin(t * 4.0)) * amt;
+          ctx.fillStyle = 'rgba(' + rgb[0] + ',' + rgb[1] + ',' + rgb[2] + ',' + flash.toFixed(2) + ')';
+          ctx.fillRect(ox + x * sz, oy + y * sz, sz, sz);
+        }
+      }
+    }
+
+    if (sid === 'retro_crt') {
+      ctx.fillStyle = 'rgba(0, 0, 0, ' + (amt * 0.55).toFixed(2) + ')';
+      for (var sy = 0; sy < 192; sy += 4) {
+        ctx.fillRect(0, sy, 192, 2);
+      }
+    }
+
+    window.requestAnimationFrame(frame);
+  }
+
+  document.getElementById('copy-code').addEventListener('click', function () {
+    var code = SHADERS[activeIdx].code;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code);
+    }
+    copyMsg.textContent = 'Copied ' + SHADERS[activeIdx].id + '.gdshader!';
+  });
+
+  document.getElementById('dl-shader').addEventListener('click', function () {
+    var s = SHADERS[activeIdx];
+    var blob = new Blob([s.code], { type: 'text/plain;charset=utf-8' });
+    var a = document.createElement('a');
+    a.download = s.id + '.gdshader';
+    a.href = URL.createObjectURL(blob);
+    a.click();
+    copyMsg.textContent = 'Downloaded ' + s.id + '.gdshader!';
+  });
+
+  selectShader(0);
+  window.requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

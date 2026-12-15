@@ -379,6 +379,66 @@ const SEO_PAGES = [
       'Export 1:1 clean pixel PNG map renders and tilemap JSON layers with zero sign-up',
     ],
   },
+  {
+    filename: 'free-godot-4-2d-shaders-gdshader.html',
+    kind: 'gamedev',
+    title: 'Free Godot 4 2D Shaders (.gdshader MIT — Hit-Flash, Outline, Dissolve, CRT)',
+    description:
+      'Copy-paste or download 6 production-ready Godot 4.3+ canvas_item shaders (Hit-Flash, Pixel Outline, Procedural Dissolve Burn, Water Ripple, Retro CRT, Aura Glow) MIT licensed.',
+    h1: '6 Copy-Paste 2D Shaders for Godot 4 (.gdshader MIT Free)',
+    lead: 'Test all 6 Godot 4.3+ shaders live in our HTML5 Canvas playground and drop clean, texture-free .gdshader code directly onto Sprite2D or ColorRect.',
+    ctaHref: './tools/godot-shader-playground.html',
+    ctaLabel: 'Open Godot 4 Shader Playground',
+    proHref: 'https://payhip.com/b/Ua1PY',
+    proLabel: 'Unlock GodotForge 4 RPG Code Kit (14€)',
+    image: './uiforge/ui-showcase.png',
+    bullets: [
+      'Hit-Flash, 1-8px Pixel Outline, Hash-Noise Fire Dissolve, Water Ripple, Screen Retro CRT & Aura Glow',
+      '100% copy-pasteable Godot 4.3+ .gdshader files under permissive MIT license',
+      'Zero blurry AI bloat — pure deterministic shader uniforms with @hint_range sliders',
+      'Pair with GodotForge 4 (14€) or All-10-Packs Mega Bundle (19€ — Save 78%)',
+    ],
+  },
+  {
+    filename: 'godot-4-inventory-dialogue-combat-template.html',
+    kind: 'gamedev',
+    title: 'Godot 4 2D RPG Systems Kit (Inventory, Dialogue, Hitbox Combat & Save JSON)',
+    description:
+      'Ship your Godot 4.3+ 2D RPG faster with typed GDScript 2.0 stackable InventorySystem, branching JSON DialogueManager, Hitbox2D/Hurtbox2D Combat & SaveManager.',
+    h1: 'GodotForge 4 — Complete 2D RPG Systems & Shaders Kit (GDScript 2.0)',
+    lead: 'Plug-and-play typed GDScript 2.0 modules cleanly decoupled via signals: stackable bags, typewriter branching dialogue, combat i-frames & versioned JSON save slots.',
+    ctaHref: './tools/godot-shader-playground.html',
+    ctaLabel: 'Preview 6 Included MIT Shaders Live',
+    proHref: 'https://payhip.com/b/Ua1PY',
+    proLabel: 'Get Full GodotForge 4 Code Kit (14€)',
+    image: './pixelforge/sprites-showcase.png',
+    bullets: [
+      'InventorySystem: 20-slot stacking, swap, consume & JSON dictionary serialization',
+      'DialogueManager: Branching choices loaded from readable JSON + typewriter text signals',
+      'CombatComponents: Hitbox2D, Hurtbox2D, HealthComponent, invulnerability frames & knockback',
+      'SaveManager + JuiceController + runnable Godot 4.3 project.godot (78% OFF in 19€ Bundle)',
+    ],
+  },
+  {
+    filename: 'godot-4-camera-shake-hitstop-script.html',
+    kind: 'gamedev',
+    title: 'Free Godot 4 Camera Shake, Hit-Stop & Flash Juice Script (GDScript 2.0)',
+    description:
+      'Add instant trauma-based Camera2D shake, crisp combat hit-stop freeze frames & sprite shader flash in Godot 4.3+ with JuiceController (MIT free).',
+    h1: 'Free Godot 4 Trauma Camera Shake, Hit-Stop & Hit-Flash Script',
+    lead: 'Drop JuiceController into any Godot 4 2D game to trigger exponential trauma Camera2D shake, non-blocking Engine.time_scale hit-stop & Tween sprite flash.',
+    ctaHref: './tools/godot-shader-playground.html',
+    ctaLabel: 'Test Flash Shader & Copy Code',
+    proHref: 'https://payhip.com/b/ivjMY',
+    proLabel: 'Grab All 10 Packs Mega Bundle (19€)',
+    image: './vfxforge/vfx-showcase.png',
+    bullets: [
+      'Trauma-squared Camera2D offset & rotation shake with configurable decay speed',
+      'Clean async hit_stop(duration, time_scale) using process_always timers',
+      'Direct flash_sprite() Tween helper wired for hit_flash.gdshader',
+      'Included free under MIT inside GodotForge 4 Free Starter + full RPG systems in Pro',
+    ],
+  },
 ];
 
 function renderSeoPage(page) {
@@ -391,9 +451,9 @@ function renderSeoPage(page) {
   const whyTitle = isGamedev ? 'What Is Included & Why Indie Devs Use It' : 'Why Streamers Use StreamCraft Local HTML Widgets';
   const howHtml = isGamedev
     ? `<h2>Quick Integration in Godot, Unity &amp; GameMaker</h2>
-        <p>1. Open the <a href="${primaryHref}" style="color: var(--accent);">Live Interactive Previewer</a> above to audition or export CC0 starter files directly.</p>
-        <p>2. Unlock all 550+ assets across all 9 packs (saving 74%) via the <a href="https://payhip.com/b/ivjMY" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Payhip Mega Bundle (19€)</a> or <a href="https://itch.io/s/232880/streamcraft-studio-launch-sale-25-off-all-packs" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">itch.io Launch Sale</a>.</p>
-        <p>3. Use our <a href="./tools/index.html" style="color: var(--accent);">15 Free Browser Dev Tools</a> (Tileset Map Previewer, Sprite Slicer, Palette Maker, Audio Loop Tester, Emote Resizer) anytime with zero sign-up.</p>`
+        <p>1. Open the <a href="${primaryHref}" style="color: var(--accent);">Live Interactive Previewer</a> above to audition or export free MIT / CC0 starter files directly.</p>
+        <p>2. Unlock GodotForge 4 Code + all 550+ assets across all 10 packs (saving 78%) via the <a href="https://payhip.com/b/ivjMY" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Payhip 10-Pack Mega Bundle (19€)</a> or <a href="https://itch.io/s/232880/streamcraft-studio-launch-sale-25-off-all-packs" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">itch.io Launch Sale</a>.</p>
+        <p>3. Use our <a href="./tools/index.html" style="color: var(--accent);">16 Free Browser Dev Tools</a> (Godot 4 Shader Playground, Tileset Previewer, Sprite Slicer, Palette Maker, Audio Loop Tester) anytime with zero sign-up.</p>`
     : `<h2>How to Add to OBS Studio in 30 Seconds</h2>
         <p>1. Open the <a href="./index.html?widget=${page.widgetId}&theme=${page.themeId}#studio" style="color: var(--accent);">Live Customizer</a> and edit your text, timer, or handles.</p>
         <p>2. Click Download (.html) for free Minimal Glass, or grab all 6 themes via <a href="${STUDIO_CONFIG.links.payhipPro}" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Payhip</a> or <a href="${STUDIO_CONFIG.links.itchPro}" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">itch.io</a>.</p>
@@ -822,6 +882,7 @@ function buildSitemapXml(niches) {
     `${base}tools/color-palette-generator.html`,
     `${base}tools/audio-loop-tester.html`,
     `${base}tools/tileset-map-previewer.html`,
+    `${base}tools/godot-shader-playground.html`,
     `${base}gameforge/index.html`,
     `${base}pixelforge/index.html`,
     `${base}loopforge/index.html`,
@@ -846,6 +907,16 @@ function buildRssFeedXml(niches) {
   const base = STUDIO_CONFIG.links.liveSiteUrl;
   const now = new Date().toUTCString();
   const items = [
+    {
+      title: 'Free Godot 4 2D Shader Playground (.gdshader MIT Generator)',
+      link: `${base}tools/godot-shader-playground.html`,
+      desc: 'Test Hit-Flash, Pixel Outline, Dissolve, Water Ripple, Retro CRT & Aura Glow live and copy Godot 4 .gdshader code free.',
+    },
+    {
+      title: 'GodotForge 4 — Complete 2D RPG Systems Kit (Inventory, Dialogue, Combat, Save)',
+      link: `${base}godot-4-inventory-dialogue-combat-template.html`,
+      desc: 'Modular GDScript 2.0 InventorySystem, DialogueManager, Hitbox/Hurtbox Combat, SaveManager & 6 Shaders.',
+    },
     {
       title: 'Free Pixel Tileset Map & Seam Previewer (16x16 / 32x32)',
       link: `${base}tools/tileset-map-previewer.html`,
@@ -978,16 +1049,18 @@ ${items
 function buildLlmsTxt(niches) {
   const base = STUDIO_CONFIG.links.liveSiteUrl;
   return `# StreamCraft Studio
-> Zero-lag, 100% local HTML Browser Source widgets & 15 free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, Kick & Indie Game Developers.
+> Zero-lag, 100% local HTML Browser Source widgets & 16 free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, Kick & Godot 4 Game Developers.
 
 ## Core Resources
 - [Live OBS Widget Studio (Free Minimal Glass + 6 Themes Preview)](${base}): Customize and download 7 widget types locally without cloud lag.
-- [All-9-Packs Commercial Mega Bundle (550+ Assets — 19 EUR / Save 74%)](${STUDIO_CONFIG.links.megaBundlePayhip}): StreamCraft Pro + GameForge + PixelForge + LoopForge + VFXForge + UIForge + DungeonForge + ChiptuneForge + StreamAlerts Pro.
+- [All-10-Packs Commercial Mega Bundle (Godot 4 Code + 550+ Assets — 19 EUR / Save 78%)](${STUDIO_CONFIG.links.megaBundlePayhip}): GodotForge 4 + StreamCraft Pro + GameForge + PixelForge + LoopForge + VFXForge + UIForge + DungeonForge + ChiptuneForge + StreamAlerts Pro.
+- [GodotForge 4 — 2D RPG Systems & 6 Shaders Kit (14 EUR / MIT Shaders Free)](${STUDIO_CONFIG.links.godotforgePayhip}): Inventory, Dialogue, Combat Hitbox/Hurtbox, Camera Shake & SaveManager in GDScript 2.0.
 - [Pro All-Access OBS Suite on Payhip (19 EUR)](${STUDIO_CONFIG.links.payhipPro}): 42 OBS HTML widgets across 6 themes + 6 StreamElements Custom Chat CSS files + Commercial License.
-- [itch.io Sale & 9-Pack Bundle (19 EUR + 25% Off)](${STUDIO_CONFIG.links.itchMegaBundleSale})
+- [itch.io Sale & Bundle (19 EUR + 25% Off)](${STUDIO_CONFIG.links.itchMegaBundleSale})
 
-## 15 Free Browser Tools
+## 16 Free Browser Tools
 - [Free Creator & GameDev Tools Hub](${base}tools/index.html)
+- [Godot 4 2D Shader Playground (.gdshader MIT Generator)](${base}tools/godot-shader-playground.html)
 - [Twitch & Kick Panel PNG Maker](${base}tools/twitch-panel-generator.html)
 - [OBS Alert Sound .WAV Synthesizer](${base}tools/obs-alert-sound-generator.html)
 - [OBS Bitrate, Earnings & Subathon Calculators](${base}tools/stream-calculators.html)
@@ -1003,7 +1076,8 @@ function buildLlmsTxt(niches) {
 - [Seamless Audio Loop Seam & BPM Tester](${base}tools/audio-loop-tester.html)
 - [Pixel Tileset Map & Seam Previewer](${base}tools/tileset-map-previewer.html)
 
-## Indie Game Asset Lines (9 Commercial + CC0 Free Kits)
+## 10 Indie Dev & Streamer Asset Lines (MIT / CC0 Free + Commercial)
+- [GodotForge 4 — 2D RPG Systems & 6 Shaders (GDScript 2.0)](${base}godot-4-inventory-dialogue-combat-template.html): 6 copy-pasteable .gdshader effects (MIT) + Inventory, Dialogue, Combat & Save scripts.
 - [GameForge Kit Interactive HTML5 SFX & UI Showcase](${base}gameforge/index.html): 100 44.1kHz .WAV SFX + 60 transparent Game UI PNGs across 3 themes.
 - [PixelForge RPG Pack Interactive Inspector](${base}pixelforge/index.html): 80 Pixel RPG Icons + 48 Seamless Dungeon/Forest Tiles (16x16 & 32x32).
 - [LoopForge Indie Music Pack Seamless Player](${base}loopforge/index.html): 20 seamless 44.1kHz stereo .WAV loops across Chiptune, Lo-Fi, RPG & Sci-Fi.

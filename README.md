@@ -1,25 +1,26 @@
-# StreamCraft Studio v9.0 — 24/7 Autonomous Creator Tools, OBS Widgets & 9 Indie Game Asset Kits
+# StreamCraft Studio v10.0 — Godot 4 Code Kits, 16 Free Browser Tools & 10 Indie Asset Packs
 
 ![StreamCraft Studio Animated Showcase](./docs/assets/preview-animated-showcase.gif)
 
-**A zero-cost, 100% client-side ecosystem featuring 15 free zero-signup browser tools, 74+ niche OBS setup guides, 10 GameDev SEO asset hubs, 5 language hubs, 42 animated OBS `.html` widgets + 6 StreamElements CSS packs, and 9 Indie Game & Streamer Asset Kits — expanding automatically 24/7 via GitHub Actions.**
+**A zero-cost, 100% client-side ecosystem featuring 16 free zero-signup browser tools (including a live Godot 4 2D Shader Playground), 76+ niche OBS setup guides, 13 GameDev SEO asset hubs, 5 language hubs, 42 animated OBS `.html` widgets + 6 StreamElements CSS packs, and 10 Indie Game & Streamer Products — expanding automatically 24/7 via GitHub Actions.**
 
-- **Launch Sale (`-25%`, Payhip coupon `LAUNCH25`) & All-9-Packs Mega Bundle (`19€` — 550+ Assets, Save 74%):** [Payhip 9-Pack Bundle](https://payhip.com/b/ivjMY) | [itch.io Sale & Bundle](https://itch.io/s/232880/streamcraft-studio-launch-sale-25-off-all-packs)
-- **Free CC0 Starters on itch.io:** [60+ Starter Vault](https://streamcraftstudio.itch.io/indie-dev-starter-vault-free-cc0) | [24 RPG Potions & Weapons](https://streamcraftstudio.itch.io/free-16x16-rpg-potions-weapons-cc0) | [25 Retro Combat & UI SFX](https://streamcraftstudio.itch.io/free-25-retro-combat-ui-sfx-cc0)
-- **Live Web Studio & 15 Free Tools Hub:** https://oscarinusz.github.io/streamcraft-studio/
+- **Launch Sale (`-25%`, Payhip coupon `LAUNCH25`) & All-10-Packs Mega Bundle (`19€` — Godot 4 Code + 550+ Assets, Save 78%):** [Payhip 10-Pack Bundle](https://payhip.com/b/ivjMY) | [itch.io Sale & Bundle](https://itch.io/s/232880/streamcraft-studio-launch-sale-25-off-all-packs)
+- **Free MIT & CC0 Starters on itch.io:** [GodotForge 4 MIT Shaders](https://streamcraftstudio.itch.io/godotforge-4-6-free-2d-shaders-mit-complete-rpg-systems-kit) | [60+ Starter Vault](https://streamcraftstudio.itch.io/indie-dev-starter-vault-free-cc0) | [24 RPG Potions & Weapons](https://streamcraftstudio.itch.io/free-16x16-rpg-potions-weapons-cc0) | [25 Retro Combat & UI SFX](https://streamcraftstudio.itch.io/free-25-retro-combat-ui-sfx-cc0)
+- **Live Web Studio & 16 Free Tools Hub:** https://oscarinusz.github.io/streamcraft-studio/
 
-## 9 Product Lines (Free CC0 Starters + Commercial Pro Licenses)
-1. **StreamCraft Studio Pro** (`19€`, 42 OBS `.HTML` Widgets + 6 Themes + 6 Chat CSS): [Payhip](https://payhip.com/b/7YU1j) | [itch.io](https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets)
-2. **GameForge Kit** (`9€`, 100 `.WAV` SFX + 60 Transparent UI PNGs): [Live Auditioner](https://oscarinusz.github.io/streamcraft-studio/gameforge/index.html) | [Payhip](https://payhip.com/b/ZMULl) | [itch.io](https://streamcraftstudio.itch.io/gameforge-kit-sfx-ui-pack)
-3. **PixelForge RPG Pack** (`7€`, 80 Pixel Icons + 48 Seamless Dungeon/Forest Tiles + `atlas.json`): [Inspector](https://oscarinusz.github.io/streamcraft-studio/pixelforge/index.html) | [Payhip](https://payhip.com/b/n17Ro) | [itch.io](https://streamcraftstudio.itch.io/pixelforge-rpg-icons-tileset-pack)
-4. **LoopForge Indie Music Pack** (`9€`, 20 Seamless 44.1kHz Stereo `.WAV` Loops): [Loop Player](https://oscarinusz.github.io/streamcraft-studio/loopforge/index.html) | [Payhip](https://payhip.com/b/Vn057) | [itch.io](https://streamcraftstudio.itch.io/loopforge-indie-music-seamless-wav)
-5. **VFXForge 2D Particle & Spell Effects Pack** (`8€`, 30 × 8-Frame 512×64 Strips + `atlas.json`): [Live Animator](https://oscarinusz.github.io/streamcraft-studio/vfxforge/index.html) | [Payhip](https://payhip.com/b/Kmu0x) | [itch.io](https://streamcraftstudio.itch.io/vfxforge-2d-particle-spell-vfx)
-6. **UIForge Modern Indie HUD & Menu Kit** (`9€`, 120 Transparent RGBA UI PNGs across 4 Themes + `atlas.json`): [Live HUD Studio](https://oscarinusz.github.io/streamcraft-studio/uiforge/index.html) | [Payhip](https://payhip.com/b/ZTcJt) | [itch.io](https://streamcraftstudio.itch.io/uiforge-modern-game-hud-menu-ui-kit)
-7. **DungeonForge 16×16 Dungeon Tileset & Traps** (`3.99€`, 64 Seamless Tiles + Animated Torch/Spikes/Chest): [Tileset Previewer](https://oscarinusz.github.io/streamcraft-studio/tools/tileset-map-previewer.html) | [Payhip](https://payhip.com/b/zM3XR) | [itch.io](https://streamcraftstudio.itch.io/dungeonforge-16x16-dungeon-tileset-animated-traps-free-cc0-pro)
-8. **ChiptuneForge 15 Seamless 8-Bit Music Loops** (`3.99€`, 5 Boss + 5 Town + 5 Dungeon `.WAV`s): [Loop Tester](https://oscarinusz.github.io/streamcraft-studio/tools/audio-loop-tester.html) | [Payhip](https://payhip.com/b/CzJW7) | [itch.io](https://streamcraftstudio.itch.io/chiptuneforge-15-seamless-8-bit-boss-town-music-loops-wav)
-9. **StreamAlerts Pro — 12 Local OBS Event Alerts** (`4.99€`, HTML + WebAudio Follow/Sub/Raid/Tip): [Alert Synth](https://oscarinusz.github.io/streamcraft-studio/tools/obs-alert-sound-generator.html) | [Payhip](https://payhip.com/b/aIgWo) | [itch.io](https://streamcraftstudio.itch.io/streamalerts-pro-12-local-htmlwebaudio-obs-event-alerts)
+## 10 Product Lines (MIT / CC0 Free Starters + Commercial Pro Licenses)
+1. **GodotForge 4 — 2D RPG Systems & 6 Shaders Kit** (`14€`, Inventory, Dialogue, Hitbox/Hurtbox Combat, Save & 6 Shaders — Shaders MIT Free): [Shader Playground](https://oscarinusz.github.io/streamcraft-studio/tools/godot-shader-playground.html) | [Payhip](https://payhip.com/b/Ua1PY) | [itch.io](https://streamcraftstudio.itch.io/godotforge-4-6-free-2d-shaders-mit-complete-rpg-systems-kit)
+2. **StreamCraft Studio Pro** (`19€`, 42 OBS `.HTML` Widgets + 6 Themes + 6 Chat CSS): [Payhip](https://payhip.com/b/7YU1j) | [itch.io](https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets)
+3. **GameForge Kit** (`9€`, 100 `.WAV` SFX + 60 Transparent UI PNGs): [Live Auditioner](https://oscarinusz.github.io/streamcraft-studio/gameforge/index.html) | [Payhip](https://payhip.com/b/ZMULl) | [itch.io](https://streamcraftstudio.itch.io/gameforge-kit-sfx-ui-pack)
+4. **PixelForge RPG Pack** (`7€`, 80 Pixel Icons + 48 Seamless Dungeon/Forest Tiles + `atlas.json`): [Inspector](https://oscarinusz.github.io/streamcraft-studio/pixelforge/index.html) | [Payhip](https://payhip.com/b/n17Ro) | [itch.io](https://streamcraftstudio.itch.io/pixelforge-rpg-icons-tileset-pack)
+5. **LoopForge Indie Music Pack** (`9€`, 20 Seamless 44.1kHz Stereo `.WAV` Loops): [Loop Player](https://oscarinusz.github.io/streamcraft-studio/loopforge/index.html) | [Payhip](https://payhip.com/b/Vn057) | [itch.io](https://streamcraftstudio.itch.io/loopforge-indie-music-seamless-wav)
+6. **VFXForge 2D Particle & Spell Effects Pack** (`8€`, 30 × 8-Frame 512×64 Strips + `atlas.json`): [Live Animator](https://oscarinusz.github.io/streamcraft-studio/vfxforge/index.html) | [Payhip](https://payhip.com/b/Kmu0x) | [itch.io](https://streamcraftstudio.itch.io/vfxforge-2d-particle-spell-vfx)
+7. **UIForge Modern Indie HUD & Menu Kit** (`9€`, 120 Transparent RGBA UI PNGs across 4 Themes + `atlas.json`): [Live HUD Studio](https://oscarinusz.github.io/streamcraft-studio/uiforge/index.html) | [Payhip](https://payhip.com/b/ZTcJt) | [itch.io](https://streamcraftstudio.itch.io/uiforge-modern-game-hud-menu-ui-kit)
+8. **DungeonForge 16×16 Dungeon Tileset & Traps** (`3.99€`, 64 Seamless Tiles + Animated Torch/Spikes/Chest): [Tileset Previewer](https://oscarinusz.github.io/streamcraft-studio/tools/tileset-map-previewer.html) | [Payhip](https://payhip.com/b/zM3XR) | [itch.io](https://streamcraftstudio.itch.io/dungeonforge-16x16-dungeon-tileset-animated-traps-free-cc0-pro)
+9. **ChiptuneForge 15 Seamless 8-Bit Music Loops** (`3.99€`, 5 Boss + 5 Town + 5 Dungeon `.WAV`s): [Loop Tester](https://oscarinusz.github.io/streamcraft-studio/tools/audio-loop-tester.html) | [Payhip](https://payhip.com/b/CzJW7) | [itch.io](https://streamcraftstudio.itch.io/chiptuneforge-15-seamless-8-bit-boss-town-music-loops-wav)
+10. **StreamAlerts Pro — 12 Local OBS Event Alerts** (`4.99€`, HTML + WebAudio Follow/Sub/Raid/Tip): [Alert Synth](https://oscarinusz.github.io/streamcraft-studio/tools/obs-alert-sound-generator.html) | [Payhip](https://payhip.com/b/aIgWo) | [itch.io](https://streamcraftstudio.itch.io/streamalerts-pro-12-local-htmlwebaudio-obs-event-alerts)
 
-## 15 Free Interactive Browser Tools (Traffic Funnels)
+## 16 Free Interactive Browser Tools (Traffic Funnels)
 1. **[Live OBS HTML Widget Studio](https://oscarinusz.github.io/streamcraft-studio/#studio)**
 2. **[Twitch & Kick Panel Banner Maker](https://oscarinusz.github.io/streamcraft-studio/tools/twitch-panel-generator.html)**
 3. **[OBS Alert Sound Synthesizer (.WAV)](https://oscarinusz.github.io/streamcraft-studio/tools/obs-alert-sound-generator.html)**
@@ -35,9 +36,10 @@
 13. **[Pixel Art & Game Color Palette Generator (.GPL/.HEX/CSS)](https://oscarinusz.github.io/streamcraft-studio/tools/color-palette-generator.html)**
 14. **[Seamless Audio Loop Seam & BPM Tester](https://oscarinusz.github.io/streamcraft-studio/tools/audio-loop-tester.html)**
 15. **[Pixel Tileset Map & Seam Previewer (16×16 / 32×32)](https://oscarinusz.github.io/streamcraft-studio/tools/tileset-map-previewer.html)**
+16. **[Godot 4 2D Shader Playground (.gdshader MIT Generator)](https://oscarinusz.github.io/streamcraft-studio/tools/godot-shader-playground.html)**
 
 ## 5-Language & Multi-Niche Network
-- **Niche OBS Guides Directory:** https://oscarinusz.github.io/streamcraft-studio/niches/index.html (**74+ active, expanding automatically 2/day via GitHub Actions**)
+- **Niche OBS Guides Directory:** https://oscarinusz.github.io/streamcraft-studio/niches/index.html (**76+ active, expanding automatically 2/day via GitHub Actions**)
 - **Español / Português / Français / Deutsch Hubs:** `es/`, `pt/`, `fr/`, `de/`
 - **Search & AI Discovery:** Google Search Console + Bing verified, post-deploy **IndexNow** auto-ping, `sitemap.xml`, `feed.xml`, `llms.txt`, `status.json`.
 

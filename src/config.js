@@ -1,12 +1,12 @@
 /**
  * Central storefront & product configuration for StreamCraft Studio.
- * Wired with live GitHub Pages, Payhip, itch.io, pure-hex IndexNow, 15 free tools & 9 product lines.
+ * Wired with live GitHub Pages, Payhip, itch.io, pure-hex IndexNow, 16 free tools & 10 product lines.
  */
 export const STUDIO_CONFIG = {
   brandName: 'StreamCraft Studio',
-  taglineEn: 'Zero-lag animated OBS Browser Source widgets & 15 free creator tools. Customize live, drop straight into OBS.',
-  taglineEs: 'Widgets animados para OBS sin lag y 15 herramientas gratis para creadores. Personaliza en vivo y arrastra directo a OBS.',
-  version: '9.0.0',
+  taglineEn: 'Zero-lag animated OBS Browser Source widgets & 16 free creator tools. Customize live, drop straight into OBS.',
+  taglineEs: 'Widgets animados para OBS sin lag y 16 herramientas gratis para creadores. Personaliza en vivo y arrastra directo a OBS.',
+  version: '10.0.0',
   indexNowKey: 'a4f8c2e19b7d4063851a2e9c7f0b3d64',
   pricing: {
     freePrice: '0€',
@@ -33,6 +33,8 @@ export const STUDIO_CONFIG = {
     chiptuneforgeItch: 'https://streamcraftstudio.itch.io/chiptuneforge-15-seamless-8-bit-boss-town-music-loops-wav',
     streamalertsPayhip: 'https://payhip.com/b/aIgWo',
     streamalertsItch: 'https://streamcraftstudio.itch.io/streamalerts-pro-12-local-htmlwebaudio-obs-event-alerts',
+    godotforgePayhip: 'https://payhip.com/b/Ua1PY',
+    godotforgeItch: 'https://streamcraftstudio.itch.io/godotforge-4-6-free-2d-shaders-mit-complete-rpg-systems-kit',
     starterVaultItch: 'https://streamcraftstudio.itch.io/indie-dev-starter-vault-free-cc0',
     freeRpgMicroItch: 'https://streamcraftstudio.itch.io/free-16x16-rpg-potions-weapons-cc0',
     freeSfxMicroItch: 'https://streamcraftstudio.itch.io/free-25-retro-combat-ui-sfx-cc0',
@@ -58,6 +60,7 @@ export const STUDIO_CONFIG = {
     colorPalette: './tools/color-palette-generator.html',
     audioLoopTester: './tools/audio-loop-tester.html',
     tilesetPreviewer: './tools/tileset-map-previewer.html',
+    godotShaders: './tools/godot-shader-playground.html',
     gameforgeHub: './gameforge/index.html',
     pixelforgeHub: './pixelforge/index.html',
     loopforgeHub: './loopforge/index.html',

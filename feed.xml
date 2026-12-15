@@ -4,7 +4,19 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 00:52:26 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:28:29 GMT</lastBuildDate>
+    <item>
+      <title>Free Godot 4 2D Shader Playground (.gdshader MIT Generator)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/tools/godot-shader-playground.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/tools/godot-shader-playground.html</guid>
+      <description>Test Hit-Flash, Pixel Outline, Dissolve, Water Ripple, Retro CRT &amp; Aura Glow live and copy Godot 4 .gdshader code free.</description>
+    </item>
+    <item>
+      <title>GodotForge 4 — Complete 2D RPG Systems Kit (Inventory, Dialogue, Combat, Save)</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/godot-4-inventory-dialogue-combat-template.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/godot-4-inventory-dialogue-combat-template.html</guid>
+      <description>Modular GDScript 2.0 InventorySystem, DialogueManager, Hitbox/Hurtbox Combat, SaveManager &amp; 6 Shaders.</description>
+    </item>
     <item>
       <title>Free Pixel Tileset Map &amp; Seam Previewer (16x16 / 32x32)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/tileset-map-previewer.html</link>

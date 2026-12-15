@@ -1,14 +1,16 @@
 # StreamCraft Studio
-> Zero-lag, 100% local HTML Browser Source widgets & 15 free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, Kick & Indie Game Developers.
+> Zero-lag, 100% local HTML Browser Source widgets & 16 free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, Kick & Godot 4 Game Developers.
 
 ## Core Resources
 - [Live OBS Widget Studio (Free Minimal Glass + 6 Themes Preview)](https://oscarinusz.github.io/streamcraft-studio/): Customize and download 7 widget types locally without cloud lag.
-- [All-9-Packs Commercial Mega Bundle (550+ Assets — 19 EUR / Save 74%)](https://payhip.com/b/ivjMY): StreamCraft Pro + GameForge + PixelForge + LoopForge + VFXForge + UIForge + DungeonForge + ChiptuneForge + StreamAlerts Pro.
+- [All-10-Packs Commercial Mega Bundle (Godot 4 Code + 550+ Assets — 19 EUR / Save 78%)](https://payhip.com/b/ivjMY): GodotForge 4 + StreamCraft Pro + GameForge + PixelForge + LoopForge + VFXForge + UIForge + DungeonForge + ChiptuneForge + StreamAlerts Pro.
+- [GodotForge 4 — 2D RPG Systems & 6 Shaders Kit (14 EUR / MIT Shaders Free)](https://payhip.com/b/Ua1PY): Inventory, Dialogue, Combat Hitbox/Hurtbox, Camera Shake & SaveManager in GDScript 2.0.
 - [Pro All-Access OBS Suite on Payhip (19 EUR)](https://payhip.com/b/7YU1j): 42 OBS HTML widgets across 6 themes + 6 StreamElements Custom Chat CSS files + Commercial License.
-- [itch.io Sale & 9-Pack Bundle (19 EUR + 25% Off)](https://itch.io/s/232880/streamcraft-studio-launch-sale-25-off-all-packs)
+- [itch.io Sale & Bundle (19 EUR + 25% Off)](https://itch.io/s/232880/streamcraft-studio-launch-sale-25-off-all-packs)
 
-## 15 Free Browser Tools
+## 16 Free Browser Tools
 - [Free Creator & GameDev Tools Hub](https://oscarinusz.github.io/streamcraft-studio/tools/index.html)
+- [Godot 4 2D Shader Playground (.gdshader MIT Generator)](https://oscarinusz.github.io/streamcraft-studio/tools/godot-shader-playground.html)
 - [Twitch & Kick Panel PNG Maker](https://oscarinusz.github.io/streamcraft-studio/tools/twitch-panel-generator.html)
 - [OBS Alert Sound .WAV Synthesizer](https://oscarinusz.github.io/streamcraft-studio/tools/obs-alert-sound-generator.html)
 - [OBS Bitrate, Earnings & Subathon Calculators](https://oscarinusz.github.io/streamcraft-studio/tools/stream-calculators.html)
@@ -24,7 +26,8 @@
 - [Seamless Audio Loop Seam & BPM Tester](https://oscarinusz.github.io/streamcraft-studio/tools/audio-loop-tester.html)
 - [Pixel Tileset Map & Seam Previewer](https://oscarinusz.github.io/streamcraft-studio/tools/tileset-map-previewer.html)
 
-## Indie Game Asset Lines (9 Commercial + CC0 Free Kits)
+## 10 Indie Dev & Streamer Asset Lines (MIT / CC0 Free + Commercial)
+- [GodotForge 4 — 2D RPG Systems & 6 Shaders (GDScript 2.0)](https://oscarinusz.github.io/streamcraft-studio/godot-4-inventory-dialogue-combat-template.html): 6 copy-pasteable .gdshader effects (MIT) + Inventory, Dialogue, Combat & Save scripts.
 - [GameForge Kit Interactive HTML5 SFX & UI Showcase](https://oscarinusz.github.io/streamcraft-studio/gameforge/index.html): 100 44.1kHz .WAV SFX + 60 transparent Game UI PNGs across 3 themes.
 - [PixelForge RPG Pack Interactive Inspector](https://oscarinusz.github.io/streamcraft-studio/pixelforge/index.html): 80 Pixel RPG Icons + 48 Seamless Dungeon/Forest Tiles (16x16 & 32x32).
 - [LoopForge Indie Music Pack Seamless Player](https://oscarinusz.github.io/streamcraft-studio/loopforge/index.html): 20 seamless 44.1kHz stereo .WAV loops across Chiptune, Lo-Fi, RPG & Sci-Fi.

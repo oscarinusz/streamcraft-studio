@@ -84,6 +84,7 @@ function verifyDocsSiteToolsNichesAndSeo() {
     path.join(DOCS_DIR, 'tools', 'color-palette-generator.html'),
     path.join(DOCS_DIR, 'tools', 'audio-loop-tester.html'),
     path.join(DOCS_DIR, 'tools', 'tileset-map-previewer.html'),
+    path.join(DOCS_DIR, 'tools', 'godot-shader-playground.html'),
   ];
 
   const requiredFiles = [
@@ -123,6 +124,9 @@ function verifyDocsSiteToolsNichesAndSeo() {
     path.join(DOCS_DIR, 'free-local-obs-stream-alerts-html.html'),
     path.join(DOCS_DIR, 'free-no-ai-indie-game-assets-cc0.html'),
     path.join(DOCS_DIR, 'free-pixel-tileset-map-previewer-online.html'),
+    path.join(DOCS_DIR, 'free-godot-4-2d-shaders-gdshader.html'),
+    path.join(DOCS_DIR, 'godot-4-inventory-dialogue-combat-template.html'),
+    path.join(DOCS_DIR, 'godot-4-camera-shake-hitstop-script.html'),
     path.join(DOCS_DIR, 'es', 'overlays-obs-gratis.html'),
     path.join(DOCS_DIR, 'pt', 'overlays-obs-gratis.html'),
     path.join(DOCS_DIR, 'fr', 'overlays-obs-gratuits.html'),
@@ -171,7 +175,11 @@ function verifyDocsSiteToolsNichesAndSeo() {
     'free-local-obs-stream-alerts-html.html',
     'free-no-ai-indie-game-assets-cc0.html',
     'free-pixel-tileset-map-previewer-online.html',
+    'free-godot-4-2d-shaders-gdshader.html',
+    'godot-4-inventory-dialogue-combat-template.html',
+    'godot-4-camera-shake-hitstop-script.html',
     path.join('tools', 'tileset-map-previewer.html'),
+    path.join('tools', 'godot-shader-playground.html'),
     path.join('niches', 'index.html'),
   ];
   for (const rel of rootMirrorFiles) {
@@ -218,6 +226,7 @@ function verifyDocsSiteToolsNichesAndSeo() {
   assert.ok(sitemap.includes('tools/color-palette-generator.html'), 'sitemap missing color palette maker');
   assert.ok(sitemap.includes('tools/audio-loop-tester.html'), 'sitemap missing audio loop tester');
   assert.ok(sitemap.includes('tools/tileset-map-previewer.html'), 'sitemap missing tileset previewer');
+  assert.ok(sitemap.includes('tools/godot-shader-playground.html'), 'sitemap missing godot shader playground');
   assert.ok(sitemap.includes('gameforge/index.html'), 'sitemap missing gameforge showcase');
   assert.ok(sitemap.includes('pixelforge/index.html'), 'sitemap missing pixelforge showcase');
   assert.ok(sitemap.includes('loopforge/index.html'), 'sitemap missing loopforge showcase');
@@ -233,6 +242,9 @@ function verifyDocsSiteToolsNichesAndSeo() {
   assert.ok(sitemap.includes('free-local-obs-stream-alerts-html.html'), 'sitemap missing stream alerts SEO');
   assert.ok(sitemap.includes('free-no-ai-indie-game-assets-cc0.html'), 'sitemap missing no-ai CC0 SEO');
   assert.ok(sitemap.includes('free-pixel-tileset-map-previewer-online.html'), 'sitemap missing tileset previewer SEO');
+  assert.ok(sitemap.includes('free-godot-4-2d-shaders-gdshader.html'), 'sitemap missing godot shaders SEO');
+  assert.ok(sitemap.includes('godot-4-inventory-dialogue-combat-template.html'), 'sitemap missing godot template SEO');
+  assert.ok(sitemap.includes('godot-4-camera-shake-hitstop-script.html'), 'sitemap missing godot juice SEO');
   assert.ok(sitemap.includes('fr/overlays-obs-gratuits.html'), 'sitemap missing FR hub');
   assert.ok(sitemap.includes('de/kostenlose-obs-overlays.html'), 'sitemap missing DE hub');
   assert.ok(sitemap.includes(`niches/${niches[0].slug}.html`), 'sitemap missing niche pages');
@@ -262,7 +274,7 @@ function verifyDocsSiteToolsNichesAndSeo() {
   }
 
   console.log(
-    `[PASS] GSC+Bing tags, IndexNow, 15 tools, 9 product lines (5 indie hubs + 3 Day7 kits + OBS), 10 GameDev SEO pages, ${niches.length} niches (+${queue.length} queued), 4 ES/PT/FR/DE hubs & ${jsFiles.length} ES modules verified.`
+    `[PASS] GSC+Bing tags, IndexNow, 16 tools, 10 product lines (GodotForge4 + 5 indie hubs + 3 Day7 kits + OBS), 13 GameDev SEO pages, ${niches.length} niches (+${queue.length} queued), 4 ES/PT/FR/DE hubs & ${jsFiles.length} ES modules verified.`
   );
 }
 
