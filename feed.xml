@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 18:28:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:59:44 GMT</lastBuildDate>
     <item>
       <title>Free Godot 4 2D Shader Playground (.gdshader MIT Generator)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/godot-shader-playground.html</link>
@@ -138,6 +138,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>EA Sports FC &amp; NBA 2K Tactical OBS Overlay &amp; Pack Goal Bar</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/nba-2k-fifa-fc-sports-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/nba-2k-fifa-fc-sports-obs.html</guid>
+      <description>Broadcast Ultimate Team &amp; MyCareer streams with sharp Tactical Esports webcam frames, win-streak goal bars, and ticker banners.</description>
+    </item>
+    <item>
+      <title>F1 &amp; Gran Turismo Sim Racing OBS Webcam Frame &amp; Lap Ticker</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/gran-turismo-f1-sim-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/gran-turismo-f1-sim-obs.html</guid>
+      <description>Clean Tactical Esports overlays and bottom lap-time tickers that never block F1 HUDs or steering wheel cams.</description>
+    </item>
+    <item>
       <title>Indie JRPG &amp; Pixel Art Retro CRT OBS Overlay</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/sea-of-stars-retro-crt-obs.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/sea-of-stars-retro-crt-obs.html</guid>
@@ -184,18 +196,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/helldivers-2-tactical-obs-overlay.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/helldivers-2-tactical-obs-overlay.html</guid>
       <description>High-contrast Tactical Esports OBS webcam frames and liberation goal bars that leave Helldivers 2 stratagem inputs completely clear.</description>
-    </item>
-    <item>
-      <title>Discord Server Banner &amp; Stream Alert Integration Guide</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/discord-community-stream-setup.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/discord-community-stream-setup.html</guid>
-      <description>Grow your stream Discord server with custom 960x540 welcome banners, Social Rotator OBS pills, and scheduled community nights.</description>
-    </item>
-    <item>
-      <title>Elgato Stream Deck &amp; OBS Hotkey Icon Pack + Scene Workflow</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/elgato-stream-deck-obs-workflow.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/elgato-stream-deck-obs-workflow.html</guid>
-      <description>Pair crisp 144x144 Stream Deck hotkey icons with instant local HTML Starting Soon, BRB, and Subathon OBS Browser Sources.</description>
     </item>
   </channel>
 </rss>
