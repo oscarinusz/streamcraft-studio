@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 23:50:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:58:51 GMT</lastBuildDate>
     <item>
       <title>Free Godot 4 2D Shader Playground (.gdshader MIT Generator)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/godot-shader-playground.html</link>
@@ -138,6 +138,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>Co-Working &amp; Deep Work Live Stream OBS Pomodoro Overlay</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/coworking-focus-pomodoro-youtube.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/coworking-focus-pomodoro-youtube.html</guid>
+      <description>Host structured deep-work co-working streams on YouTube &amp; Twitch with transparent Pomodoro timers, Cozy Lofi scenes, and task tickers.</description>
+    </item>
+    <item>
+      <title>YouTube Video Essay &amp; Offline Recording Minimal OBS Studio</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/podcast-youtube-video-essay-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/podcast-youtube-video-essay-obs.html</guid>
+      <description>Record polished YouTube talking-head tutorials and podcasts directly in OBS with pre-styled Minimal Glass webcam frames and live tickers.</description>
+    </item>
+    <item>
       <title>EA Sports FC &amp; NBA 2K Tactical OBS Overlay &amp; Pack Goal Bar</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/nba-2k-fifa-fc-sports-obs.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/nba-2k-fifa-fc-sports-obs.html</guid>
@@ -184,18 +196,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/rust-survival-obs-overlay.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/rust-survival-obs-overlay.html</guid>
       <description>Survive 24h Rust wipe marathons with crash-proof local HTML Subathon timers, Goal Bars, and sniper-safe map covers.</description>
-    </item>
-    <item>
-      <title>Escape from Tarkov Tactical OBS Overlay &amp; Stash Goal Bar</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/escape-from-tarkov-obs-overlay.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/escape-from-tarkov-obs-overlay.html</guid>
-      <description>Minimalist crimson Tactical Esports webcam borders and raid-value tickers built for Escape from Tarkov streamers.</description>
-    </item>
-    <item>
-      <title>Helldivers 2 Tactical Esports OBS Overlay &amp; Squad Frame</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/helldivers-2-tactical-obs-overlay.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/helldivers-2-tactical-obs-overlay.html</guid>
-      <description>High-contrast Tactical Esports OBS webcam frames and liberation goal bars that leave Helldivers 2 stratagem inputs completely clear.</description>
     </item>
   </channel>
 </rss>

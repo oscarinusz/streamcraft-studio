@@ -1,11 +1,11 @@
 {
   "brand": "StreamCraft Studio",
   "version": "10.0.0",
-  "lastCloudRunUtc": "2026-12-16T23:50:14.964Z",
-  "lastPublishDate": "2026-12-16",
-  "publishedNichesCount": 78,
-  "queuedNichesRemaining": 22,
-  "totalStaticPages": 99,
+  "lastCloudRunUtc": "2026-12-17T04:58:52.392Z",
+  "lastPublishDate": "2026-12-17",
+  "publishedNichesCount": 80,
+  "queuedNichesRemaining": 20,
+  "totalStaticPages": 101,
   "indexNowKey": "a4f8c2e19b7d4063851a2e9c7f0b3d64",
   "indexNowPostDeployStep": "Runs after git push via scripts/ping-indexnow.mjs",
   "endpoints": [
