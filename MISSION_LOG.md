@@ -1,24 +1,17 @@
-# StreamCraft Studio — Registro de Misión v5.0 (2 Líneas de Producto + IndexNow Reparado + 10 Herramientas)
+# StreamCraft Studio — Registro de Misión v11.0 (17 Herramientas + Motor Cloud 24/7 + 10 Líneas Comerciales)
 
-**Objetivo:** Maximizar la captación hacia **PayPal** (`19€`/`$19` StreamCraft + `$9`/`9€` GameForge Kit) operando **24/7 en la nube gratis** con **0 % CPU/RAM en tu PC**.
+**Objetivo:** Maximizar la captación orgánica hacia **PayPal** vía **Payhip** e **itch.io** operando **24/7 en GitHub Actions & GitHub Pages gratis** con **0 % CPU/RAM en tu PC**.
 
 ---
 
-## Avances Día 3 (v5.0)
-1. **Sincronizado con el motor cloud (`faf34a8`):**
-   - El workflow nocturno publicó automáticamente 2 nichos nuevos (`66` activos + `34` en cola automática).
-2. **Reparación permanente de IndexNow (`403` → `200/202`):**
-   - Clave hexadecimal limpia (`a4f8c2e19b7d4063851a2e9c7f0b3d64.txt`) publicada en raíz + `/docs`.
-   - Nuevo script post-despliegue `scripts/ping-indexnow.mjs` ejecutado en `.github/workflows/autonomous-engine.yml` 55 segundos después de cada push automático.
-3. **10 Herramientas Interactivas Gratuitas (`docs/tools/`):**
-   - Añadidas 2 herramientas de altísima búsqueda:
-     - **Generador de Comandos Twitch / Nightbot / StreamElements** (`twitch-command-generator.html`).
-     - **Generador de Títulos, Capítulos `00:00` y Etiquetas SEO YouTube/Twitch** (`youtube-title-tag-generator.html`).
-4. **Línea de Producto #2 construida y verificada (`C:\Users\oscar\.gemini\antigravity\scratch\gameforge-kit`):**
-   - **100 efectos de sonido reales `.WAV`** (44.1 kHz 16-bit PCM a `-1 dBFS`) en 6 categorías (`UI Clicks`, `Coins`, `Combat`, `Movement`, `Sci-Fi`, `RPG`).
-   - **60 sprites UI/HUD transparentes `.PNG`** en 3 estilos (`Sci-Fi Neon`, `Fantasy RPG Gold`, `Retro Arcade`).
-   - **Packs listos en `gameforge-kit/dist/`:**
-     - `GameForge-Free-Starter-25SFX-15UI.zip` (42 archivos — gancho gratis / demo en itch.io).
-     - `GameForge-Pro-100SFX-60UI-Commercial.zip` (162 archivos — **$9 / 9€** compra impulsiva).
-     - `GameForge-HTML5-Demo.zip` (player interactivo embebible en itch.io).
-   - **Demo Web HTML5 publicada en vivo:** `https://oscarinusz.github.io/streamcraft-studio/gameforge/index.html` (reproduce 18 SFX en navegador y descarga muestras `.WAV` gratis).
+## Hitotes Acumulados hasta Día 10 (v11.0)
+1. **Motor autónomo 24/7 en GitHub Actions (`.github/workflows/autonomous-engine.yml`):**
+   - Ejecuta cada 6 horas (`0 */6 * * *`), publica 2 páginas de nicho diarias de forma automática, regenera `sitemap.xml` / `feed.xml` / `llms.txt` / `status.json` y dispara ping automático a **IndexNow**.
+   - Cola ampliada con **+40 nuevos nichos evergreen** (`60` en cola -> ~30 días adicionales de publicación continua sin intervención manual).
+2. **17 Herramientas Interactivas Gratuitas (`site/tools/` -> `docs/tools/`):**
+   - Nueva herramienta #17 **RetroSFX Forge** (`tools/retro-sfx-generator.html`): sintetizador WebAudio retro 8-bit con 8 presets (`Jump`, `Laser`, `Coin`, `Explosion`, `Hit`, `Power-Up`, `UI Blip`, `Boss Alarm`), osciloscopio en vivo, mutación ±15 %, descarga CC0 `.WAV` (44.1 kHz 16-bit PCM) y exportador de pack de 5 variaciones `.ZIP`.
+   - Empaquetada también como aplicación HTML5 jugable para **itch.io** (`dist/RetroSFX-Forge-HTML5-WebTool.zip`) + Release **v11.0.0** en GitHub.
+3. **10 Líneas Comerciales + Imanes Gratuitos MIT/CC0:**
+   - Mega Bundle de 10 Packs (`19 €`, -78%): GodotForge 4 + StreamCraft Pro + GameForge + PixelForge + LoopForge + VFXForge + UIForge + DungeonForge + ChiptuneForge + StreamAlerts Pro.
+   - Tutoriales técnicos externos en **Hashnode** y **Dev.to** con enlace canonical hacia `oscarinusz.github.io/streamcraft-studio/`.
+   - Extensión `.vsix` MIT lista en Release `v10.0.0` (pendiente de firma del *Eclipse Publisher Agreement* por parte del usuario si desea publicarla también en Open VSX).

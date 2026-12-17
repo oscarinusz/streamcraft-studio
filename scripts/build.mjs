@@ -439,6 +439,26 @@ const SEO_PAGES = [
       'Included free under MIT inside GodotForge 4 Free Starter + full RPG systems in Pro',
     ],
   },
+  {
+    filename: 'free-8bit-retro-game-sfx-generator-wav.html',
+    kind: 'gamedev',
+    title: 'Free 8-Bit Retro Game SFX Generator & .WAV Synthesizer (CC0 WebAudio)',
+    description:
+      'Generate custom 8-bit jump, laser, coin, explosion, hit, power-up, UI blip & boss alarm SFX right in your browser and export CC0 44.1kHz .WAV or 5-variation ZIP packs.',
+    h1: 'RetroSFX Forge — Free 8-Bit Game SFX Generator (.WAV CC0)',
+    lead: 'Design crisp retro sound effects for Godot, Unity & GameMaker with live waveform synthesis, ±15% mutation, 44.1kHz 16-bit PCM .WAV export & 5-variation ZIP packs.',
+    ctaHref: './tools/retro-sfx-generator.html',
+    ctaLabel: 'Open RetroSFX Forge Synth',
+    proHref: 'https://payhip.com/b/ivjMY',
+    proLabel: 'Unlock All 10 Packs Mega Bundle (19€)',
+    image: './gameforge/ui-showcase.png',
+    bullets: [
+      '8 instant presets: Jump, Laser/Shoot, Pickup/Coin, Explosion, Hit/Hurt, Power-Up, UI Blip & Boss Alarm',
+      'Square, Sawtooth, Triangle & Noise oscillators with pitch slide, arpeggio, vibrato & bitcrush crunch',
+      'One-click ±15% Mutate, 6-slot sound history & 5-Variation CC0 .ZIP exporter',
+      'Pair with GameForge Kit (100 WAV SFX + 60 UI PNGs) or All-10-Packs Mega Bundle (-78%)',
+    ],
+  },
 ];
 
 function renderSeoPage(page) {
@@ -453,7 +473,7 @@ function renderSeoPage(page) {
     ? `<h2>Quick Integration in Godot, Unity &amp; GameMaker</h2>
         <p>1. Open the <a href="${primaryHref}" style="color: var(--accent);">Live Interactive Previewer</a> above to audition or export free MIT / CC0 starter files directly.</p>
         <p>2. Unlock GodotForge 4 Code + all 550+ assets across all 10 packs (saving 78%) via the <a href="https://payhip.com/b/ivjMY" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Payhip 10-Pack Mega Bundle (19€)</a> or <a href="https://itch.io/s/232880/streamcraft-studio-launch-sale-25-off-all-packs" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">itch.io Launch Sale</a>.</p>
-        <p>3. Use our <a href="./tools/index.html" style="color: var(--accent);">16 Free Browser Dev Tools</a> (Godot 4 Shader Playground, Tileset Previewer, Sprite Slicer, Palette Maker, Audio Loop Tester) anytime with zero sign-up.</p>`
+        <p>3. Use our <a href="./tools/index.html" style="color: var(--accent);">17 Free Browser Dev Tools</a> (RetroSFX Forge, Godot 4 Shader Playground, Tileset Previewer, Sprite Slicer, Palette Maker, Audio Loop Tester) anytime with zero sign-up.</p>`
     : `<h2>How to Add to OBS Studio in 30 Seconds</h2>
         <p>1. Open the <a href="./index.html?widget=${page.widgetId}&theme=${page.themeId}#studio" style="color: var(--accent);">Live Customizer</a> and edit your text, timer, or handles.</p>
         <p>2. Click Download (.html) for free Minimal Glass, or grab all 6 themes via <a href="${STUDIO_CONFIG.links.payhipPro}" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Payhip</a> or <a href="${STUDIO_CONFIG.links.itchPro}" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">itch.io</a>.</p>
@@ -883,6 +903,7 @@ function buildSitemapXml(niches) {
     `${base}tools/audio-loop-tester.html`,
     `${base}tools/tileset-map-previewer.html`,
     `${base}tools/godot-shader-playground.html`,
+    `${base}tools/retro-sfx-generator.html`,
     `${base}gameforge/index.html`,
     `${base}pixelforge/index.html`,
     `${base}loopforge/index.html`,
@@ -907,6 +928,11 @@ function buildRssFeedXml(niches) {
   const base = STUDIO_CONFIG.links.liveSiteUrl;
   const now = new Date().toUTCString();
   const items = [
+    {
+      title: 'RetroSFX Forge — Free 8-Bit Game SFX Synth & .WAV Generator (CC0)',
+      link: `${base}tools/retro-sfx-generator.html`,
+      desc: 'Synthesize 8-bit jump, laser, coin, explosion, hit, power-up, UI blip & boss alarm SFX live and export CC0 44.1kHz .WAV or 5-variation ZIP packs.',
+    },
     {
       title: 'Free Godot 4 2D Shader Playground (.gdshader MIT Generator)',
       link: `${base}tools/godot-shader-playground.html`,
@@ -1049,7 +1075,7 @@ ${items
 function buildLlmsTxt(niches) {
   const base = STUDIO_CONFIG.links.liveSiteUrl;
   return `# StreamCraft Studio
-> Zero-lag, 100% local HTML Browser Source widgets & 16 free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, Kick & Godot 4 Game Developers.
+> Zero-lag, 100% local HTML Browser Source widgets & 17 free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, Kick & Godot 4 Game Developers.
 
 ## Core Resources
 - [Live OBS Widget Studio (Free Minimal Glass + 6 Themes Preview)](${base}): Customize and download 7 widget types locally without cloud lag.
@@ -1058,8 +1084,9 @@ function buildLlmsTxt(niches) {
 - [Pro All-Access OBS Suite on Payhip (19 EUR)](${STUDIO_CONFIG.links.payhipPro}): 42 OBS HTML widgets across 6 themes + 6 StreamElements Custom Chat CSS files + Commercial License.
 - [itch.io Sale & Bundle (19 EUR + 25% Off)](${STUDIO_CONFIG.links.itchMegaBundleSale})
 
-## 16 Free Browser Tools
+## 17 Free Browser Tools
 - [Free Creator & GameDev Tools Hub](${base}tools/index.html)
+- [RetroSFX Forge — Free 8-Bit Game SFX Synth & .WAV Generator (CC0)](${base}tools/retro-sfx-generator.html)
 - [Godot 4 2D Shader Playground (.gdshader MIT Generator)](${base}tools/godot-shader-playground.html)
 - [Twitch & Kick Panel PNG Maker](${base}tools/twitch-panel-generator.html)
 - [OBS Alert Sound .WAV Synthesizer](${base}tools/obs-alert-sound-generator.html)

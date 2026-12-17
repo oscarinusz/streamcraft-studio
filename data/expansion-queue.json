@@ -618,5 +618,1245 @@
         "a": "Yes, via Payhip or itch.io."
       }
     ]
+  },
+  {
+    "slug": "godot-4-indie-gamedev-devlog-obs",
+    "title": "Godot 4 Indie GameDev Devlog OBS Overlay & Shader Setup",
+    "h1": "Godot 4 Devlog OBS Overlay, Live Ticker & Coding Webcam Frame",
+    "metaDescription": "Showcase live Godot 4 GDScript coding sessions with clean zero-lag OBS browser frames, shader dev tickers, and minimal overlays that keep the scene tree readable.",
+    "category": "GameDev",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps (Crisp Text)",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=minimal-glass#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "ludum-dare-48h-game-jam-timer",
+    "title": "Ludum Dare 48h Game Jam Countdown OBS Timer Overlay",
+    "h1": "Ludum Dare 48h Game Jam Countdown Timer & Milestone Ticker",
+    "metaDescription": "Track 48-hour and 72-hour Ludum Dare sprints directly in OBS with a transparent countdown clock and RetroSFX CC0 rapid prototyping links.",
+    "category": "Game Jam",
+    "recommendedWidget": "subathon-timer",
+    "recommendedTheme": "retro-crt",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "5000 kbps",
+      "sourceSize": "640 × 180"
+    },
+    "presetQuery": "?widget=subathon-timer&theme=retro-crt#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "gmtk-game-jam-stream-kit",
+    "title": "GMTK Game Jam Live Stream OBS HUD & Progress Goal Bar",
+    "h1": "GMTK Game Jam Countdown Clock & Feature Checklist Ticker",
+    "metaDescription": "Run clean GMTK Game Jam streams without blocking code editors using compact local HTML timers, pixel webcam frames, and itch.io submission links.",
+    "category": "Game Jam",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1920 × 76"
+    },
+    "presetQuery": "?widget=live-ticker&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "brackeys-game-jam-godot-obs",
+    "title": "Brackeys & Godot Wild Jam Dev Stream OBS Overlay",
+    "h1": "Brackeys & Godot Wild Jam Countdown & Playtest Goal Bar",
+    "metaDescription": "Host Godot Wild Jam or Brackeys Game Jam devlogs with a clean jam countdown clock, GitHub commit ticker, and MIT 2D shader links.",
+    "category": "Game Jam",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "5500 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=minimal-glass#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "aseprite-pixel-art-commission-obs",
+    "title": "Aseprite 2D Pixel Art Commission & Tileset Stream Overlay",
+    "h1": "Aseprite Pixel Art Stream Webcam Frame & Palette Ticker",
+    "metaDescription": "Keep your pixel grid sharp and readable during Aseprite sprite commissions with crisp 1080p lossless-text OBS layouts and transparent Minimal Glass frames.",
+    "category": "Pixel Art",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "cozy-lofi",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=cozy-lofi#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "metroidvania-2d-level-design-obs",
+    "title": "2D Metroidvania Level Design & Pixel Tileset Devlog OBS",
+    "h1": "2D Metroidvania Boss & Map Devlog OBS Setup",
+    "metaDescription": "Stream Metroidvania tilemap building, shader tests, and combat tuning with low-footprint local OBS overlays plus CC0 SFX & tileset kits.",
+    "category": "GameDev",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1920 × 1080"
+    },
+    "presetQuery": "?widget=scene-screen&theme=rpg-fantasy#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "roguelike-deckbuilder-indie-obs",
+    "title": "Roguelike Deckbuilder & Tactical UI Dev Stream OBS HUD",
+    "h1": "Roguelike Deckbuilder Playtest & Balance Ticker Overlay",
+    "metaDescription": "Preview card UI kits, run damage numbers, and patch notes live on stream using local HTML overlays and interactive GameForge HUD previews.",
+    "category": "GameDev",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1920 × 76"
+    },
+    "presetQuery": "?widget=live-ticker&theme=rpg-fantasy#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "survivors-like-bullet-heaven-obs",
+    "title": "Survivors-Like & Bullet Heaven Indie Stream OBS Overlay",
+    "h1": "Survivors-Like Wave Playtest Goal Bar & VFX Overlay",
+    "metaDescription": "Broadcast fast-paced Vampire Survivors-style playtests with 60fps zero-drop OBS frames, hit-stop showcases, and minimal corner tickers.",
+    "category": "Gaming",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "tactical-esports",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=tactical-esports#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "cozy-farming-sim-indie-devlog",
+    "title": "Cozy Farming Sim Devlog & Pixel RPG Asset OBS Overlay",
+    "h1": "Cozy Farming Sim Indie Devlog Scene & Pomodoro Clock",
+    "metaDescription": "Match Stardew-inspired cozy devlogs with warm amber Cozy Lofi OBS scenes, seasonal sprite showcases, and relaxing focus clocks.",
+    "category": "GameDev",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "cozy-lofi",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "4500 kbps",
+      "sourceSize": "1920 × 1080"
+    },
+    "presetQuery": "?widget=scene-screen&theme=cozy-lofi#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "dungeon-crawler-16x16-devlog-obs",
+    "title": "16x16 Dungeon Crawler & Traps Devlog OBS CRT Setup",
+    "h1": "16x16 Dungeon Tileset & Pixel Crawler Devlog Overlay",
+    "metaDescription": "Showcase crisp pixel dungeons and animated traps with Retro CRT OBS headers, compact camera borders, and itch.io wishlist goal bars.",
+    "category": "Pixel Art",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "retro-crt",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "5500 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=retro-crt#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "chiptune-8bit-famitracker-stream",
+    "title": "8-Bit Chiptune Music Production & BeepBox Stream Overlay",
+    "h1": "8-Bit Chiptune Composer & Retro SFX Live Stream HUD",
+    "metaDescription": "Show DAW piano rolls and hardware chiptune trackers cleanly with Retro CRT corner tickers, sub goals, and local WAV synth downloads.",
+    "category": "Music",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "retro-crt",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "5000 kbps (320k Audio)",
+      "sourceSize": "1920 × 76"
+    },
+    "presetQuery": "?widget=live-ticker&theme=retro-crt#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "game-audio-sfx-foley-obs",
+    "title": "Indie Game Sound Design & Retro SFX Synthesis Stream Kit",
+    "h1": "Game Audio Foley & .WAV SFX Synthesis Stream Overlay",
+    "metaDescription": "Design retro SFX, boss stingers, and looping town themes live without DAW CPU spikes using lightweight GPU-friendly local OBS overlays.",
+    "category": "Audio",
+    "recommendedWidget": "social-rotator",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps (320k Audio)",
+      "sourceSize": "520 × 110"
+    },
+    "presetQuery": "?widget=social-rotator&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "synthwave-retro-beatmaker-obs",
+    "title": "Synthwave & Cyberpunk Beatmaking OBS Starting Soon Screen",
+    "h1": "Synthwave & Vaporwave Producer Neon OBS Scene Kit",
+    "metaDescription": "Wrap modular synth sets and Ableton/FL Studio stems inside electric Cyberpunk Neon Starting Soon screens and transparent chat widgets.",
+    "category": "Music",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps (320k Audio)",
+      "sourceSize": "1920 × 1080"
+    },
+    "presetQuery": "?widget=scene-screen&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "unity-2d-csharp-gamedev-obs",
+    "title": "Unity 2D C# Indie Dev Stream & Asset Pipeline Overlay",
+    "h1": "Unity 2D C# Live Coding Webcam Frame & Milestone Bar",
+    "metaDescription": "Stream Unity 2D tilemaps, animator graphs, and 2D VFX shaders cleanly with distraction-free Minimal Glass widgets built for wide monitors.",
+    "category": "GameDev",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "2560 × 1440",
+      "fps": "60 FPS",
+      "bitrate": "7500 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=minimal-glass#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "gamemaker-studio-pixel-obs",
+    "title": "GameMaker Studio 2 Pixel Art RPG Dev Stream Overlay",
+    "h1": "GameMaker GML Coding & Spritesheet Live OBS Kit",
+    "metaDescription": "Keep GameMaker room editors unobscured while cycling wishlists, Discord handles, and current task tickers at 60fps.",
+    "category": "GameDev",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "5500 kbps",
+      "sourceSize": "1920 × 76"
+    },
+    "presetQuery": "?widget=live-ticker&theme=minimal-glass#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "steam-next-fest-indie-showcase",
+    "title": "Steam Next Fest Indie Demo Broadcast Loop & Wishlist Bar",
+    "h1": "Steam Next Fest Storefront Looping OBS Stream Kit",
+    "metaDescription": "Run an automated 24/7 Steam Next Fest demo loop cleanly inside OBS with Wishlist Goal Bars, social rotators, and zero cloud disconnects.",
+    "category": "GameDev",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=minimal-glass#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "pngtuber-reactive-cozy-obs",
+    "title": "PNGTuber & Reactive Avatar Cozy Minimal OBS Setup",
+    "h1": "PNGTuber Cozy Frame, Talk Ticker & Goal Bar Bundle",
+    "metaDescription": "Position reactive PNGTuber avatars beside warm Cozy Lofi goal bars and transparent chat CSS without eating RAM alongside OBS & Veadotube.",
+    "category": "VTuber",
+    "recommendedWidget": "chat-box-theme",
+    "recommendedTheme": "cozy-lofi",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "5000 kbps",
+      "sourceSize": "480 × 620"
+    },
+    "presetQuery": "?widget=chat-box-theme&theme=cozy-lofi#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "vtuber-lore-debut-countdown-obs",
+    "title": "VTuber Debut Countdown & Cyberpunk Schedule OBS Scene",
+    "h1": "VTuber Debut Starting Soon Countdown & Social Rotator",
+    "metaDescription": "Hype your VTuber debut or outfit reveal with animated Cyberpunk Neon countdown screens, custom social pills, and transparent follower bars.",
+    "category": "VTuber",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1920 × 1080"
+    },
+    "presetQuery": "?widget=scene-screen&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "kick-irl-mobile-minimal-obs",
+    "title": "Kick IRL Mobile Stream Low-Bandwidth OBS Overlay",
+    "h1": "Kick IRL Clean Corner Goal Bar & Minimal Glass Chat",
+    "metaDescription": "Keep bitrates lean on cellular connections with sub-50KB local HTML overlays, crisp live status pills, and subathon clocks.",
+    "category": "Kick",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1280 × 720",
+      "fps": "30 FPS",
+      "bitrate": "3500 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=minimal-glass#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "youtube-shorts-vertical-gaming-obs",
+    "title": "YouTube Shorts & TikTok Vertical 9:16 OBS Overlay Plugin",
+    "h1": "Vertical 9:16 Short-Form Replay & Dual-Output HUD",
+    "metaDescription": "Stack crisp webcam frames and goal bars cleanly inside 1080x1920 vertical OBS canvases for simultaneous TikTok Live & YouTube Shorts.",
+    "category": "Vertical",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "tactical-esports",
+    "obsSpec": {
+      "resolution": "1080 × 1920",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=tactical-esports#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "pair-programming-rust-ts-obs",
+    "title": "Pair Programming, Rust & TypeScript Coding Stream OBS",
+    "h1": "Software Engineering Coding Stream Minimal Timer & Ticker",
+    "metaDescription": "Display VS Code, terminal builds, and PR review tasks legibly with razor-sharp corner Pomodoro clocks and clean dark-glass chrome.",
+    "category": "Coding",
+    "recommendedWidget": "subathon-timer",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "640 × 180"
+    },
+    "presetQuery": "?widget=subathon-timer&theme=minimal-glass#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "exam-cram-pomodoro-50-10-obs",
+    "title": "Exam Cram & University Study With Me 50/10 OBS Timer",
+    "h1": "50/10 University Study Stream Pomodoro Clock & Goal Bar",
+    "metaDescription": "Anchor daily 8-hour study rooms on YouTube & Twitch with large readable HH:MM:SS timers, warm bokeh backgrounds, and silent chime alerts.",
+    "category": "Study & Focus",
+    "recommendedWidget": "subathon-timer",
+    "recommendedTheme": "cozy-lofi",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "30 FPS",
+      "bitrate": "3500 kbps",
+      "sourceSize": "640 × 180"
+    },
+    "presetQuery": "?widget=subathon-timer&theme=cozy-lofi#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "foundry-vtt-roll20-dnd-obs",
+    "title": "Foundry VTT & Roll20 Campaign Tabletop Stream Overlay",
+    "h1": "Foundry VTT Tabletop RPG Turn Tracker & Gold Frame",
+    "metaDescription": "Frame D&D, Pathfinder, or Daggerheart dice rollers cleanly with Obsidian RPG gold-trimmed webcam frames and session recap tickers.",
+    "category": "Tabletop RPG",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "5000 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=rpg-fantasy#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "fighting-game-arcade-stick-obs",
+    "title": "Fighting Game FGC Arcade Stick Cam & Set Score Overlay",
+    "h1": "FGC Street Fighter & Tekken 8 Stick-Cam & Bracket HUD",
+    "metaDescription": "Show controller inputs, frame data bars, and first-to-5 tournament scores using sharp Tactical Esports OBS layouts and zero input delay.",
+    "category": "Esports",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "tactical-esports",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1920 × 76"
+    },
+    "presetQuery": "?widget=live-ticker&theme=tactical-esports#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "ultrawide-21-9-1080p-obs-hud",
+    "title": "Ultrawide 21:9 Gaming to 16:9 1080p OBS Fill-Bar Setup",
+    "h1": "Ultrawide Letterbox Live Ticker, Chat & Social Bar Pack",
+    "metaDescription": "Fill the empty top/bottom letterbox space when streaming 3440x1440 ultrawide monitors inside standard 16:9 Twitch canvases cleanly.",
+    "category": "Streaming",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1920 × 76"
+    },
+    "presetQuery": "?widget=live-ticker&theme=minimal-glass#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "twitch-subathon-cap-marathon-obs",
+    "title": "Uncapped Twitch & Kick Subathon Clock + Milestone Goal",
+    "h1": "Subathon +5m Interactive Timer & Sub Cap Goal Bar",
+    "metaDescription": "Track active marathon countdowns with instant +5m hotbar interaction, sound-alert ready goals, and neon Starting Soon break screens.",
+    "category": "Subathon",
+    "recommendedWidget": "subathon-timer",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "640 × 180"
+    },
+    "presetQuery": "?widget=subathon-timer&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "indie-playtest-feedback-stream",
+    "title": "Indie Game Playtest & Bug-Triage Community Stream HUD",
+    "h1": "Live Playtest Bug Tracker Ticker & Feedback Form Link",
+    "metaDescription": "Collect live tester notes cleanly using bottom task marquees, Discord QR/link rotators, and itch.io build version banners.",
+    "category": "GameDev",
+    "recommendedWidget": "social-rotator",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "5500 kbps",
+      "sourceSize": "520 × 110"
+    },
+    "presetQuery": "?widget=social-rotator&theme=minimal-glass#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "shader-coding-glsl-godot-obs",
+    "title": "GLSL & Godot .gdshader Live Shader Art Coding OBS",
+    "h1": "GLSL & Godot Shader Coding Neon Grid & Frame Counter",
+    "metaDescription": "Keep fragment shader previews crisp without compression artifacts alongside compact Minimal Glass social handles and GitHub repo tickers.",
+    "category": "GameDev",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6500 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "hollow-knight-metroidvania-speedrun",
+    "title": "Hollow Knight & 2D Platformer Speedrun Splits Overlay",
+    "h1": "2D Platformer Speedrun Any% PB Ticker & Timer OBS Pack",
+    "metaDescription": "Pair LiveSplit with dark Obsidian RPG goal bars, death counters, and compact corner webcam borders that never hide boss tells.",
+    "category": "Speedrun",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=rpg-fantasy#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "celeste-retro-platformer-obs",
+    "title": "Celeste & Kaizo Mario Retro Platformer OBS CRT Overlay",
+    "h1": "Precision Platformer Retro CRT Frame & Death Counter",
+    "metaDescription": "Add crisp phosphor CRT styling, arcade borders, and chill synth tickers built around high-FPS platformer inputs.",
+    "category": "Gaming",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "retro-crt",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=retro-crt#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "balatro-roguelike-card-obs",
+    "title": "Balatro & Poker Roguelike Chill Cozy Stream Overlay",
+    "h1": "Card Roguelike Deck Strategy Chat Box & Goal Overlay",
+    "metaDescription": "Leave full screen real estate for cards, blind scores, and jokers while displaying clean corner chat & sub goals.",
+    "category": "Gaming",
+    "recommendedWidget": "chat-box-theme",
+    "recommendedTheme": "cozy-lofi",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "5000 kbps",
+      "sourceSize": "480 × 620"
+    },
+    "presetQuery": "?widget=chat-box-theme&theme=cozy-lofi#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "elden-ring-boss-challenge-obs",
+    "title": "Elden Ring Level 1 Challenge Run Death Goal & HUD",
+    "h1": "Soulsborne Challenge Run Death Bar & Obsidian RPG Frame",
+    "metaDescription": "Highlight No-Hit / RL1 challenge milestones with gold-trimmed Obsidian RPG frames, live attempt tickers, and custom raid chimes.",
+    "category": "RPG",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=rpg-fantasy#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "minecraft-hardcore-100-days-obs",
+    "title": "Minecraft Hardcore 100 Days Survival OBS Day Counter",
+    "h1": "Minecraft Hardcore Day Counter Ticker & Goal Overlay",
+    "metaDescription": "Display Day X / 100 challenge goals, coordinate disclaimers, and crisp pixel-friendly fonts without blocking heart or hunger bars.",
+    "category": "Gaming",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1920 × 76"
+    },
+    "presetQuery": "?widget=live-ticker&theme=minimal-glass#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "chess-bullet-blitz-arena-obs",
+    "title": "Chess.com & Lichess Blitz Arena Tournament OBS Setup",
+    "h1": "Chess Blitz Rating Climb Goal Bar & Webcam Border",
+    "metaDescription": "Keep 64 squares clean and legible with compact side webcam frames, ELO climb goal bars, and interactive chat match rules.",
+    "category": "Board & Strategy",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "4500 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=minimal-glass#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "roblox-ugc-creator-studio-obs",
+    "title": "Roblox Studio Scripting & UGC 3D Modeling Stream HUD",
+    "h1": "Roblox Creator Studio Webcam Frame & Giveaway Goal Bar",
+    "metaDescription": "Show explorer trees and Lua scripts clearly while driving Discord & itch/group engagement via lightweight local HTML rotators.",
+    "category": "GameDev",
+    "recommendedWidget": "social-rotator",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "520 × 110"
+    },
+    "presetQuery": "?widget=social-rotator&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "blender-lowpoly-game-asset-obs",
+    "title": "Blender Low-Poly Game Asset & UV Texture Stream Overlay",
+    "h1": "Blender 3D Indie Asset Modeling Corner HUD & Clock",
+    "metaDescription": "Stream 3D modeling, baking, and Godot glTF export sessions cleanly without hiding hotkeys or outliner panels.",
+    "category": "3D & Art",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "2560 × 1440",
+      "fps": "60 FPS",
+      "bitrate": "7500 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=minimal-glass#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "pixel-art-roguelite-early-access",
+    "title": "Pixel Art Roguelite Devlog & Kickstarter Launch Stream",
+    "h1": "Indie Game Launch & Kickstarter Milestone Goal Overlay",
+    "metaDescription": "Run launch-day countdowns, funding percentage bars, and interactive boss/SFX previews inside one offline-safe OBS scene bundle.",
+    "category": "GameDev",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "retro-crt",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1920 × 1080"
+    },
+    "presetQuery": "?widget=scene-screen&theme=retro-crt#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "twitch-raid-train-dj-event-obs",
+    "title": "Twitch DJ Raid Train Hand-Off Timer & Tracklist Ticker",
+    "h1": "DJ Raid Train Hand-Off Schedule & Track ID Marquee",
+    "metaDescription": "Keep raid trains seamless with oversized HH:MM:SS set countdowns, cycling social handles, and current/next DJ lineup tickers.",
+    "category": "Music",
+    "recommendedWidget": "subathon-timer",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps (320k Audio)",
+      "sourceSize": "640 × 180"
+    },
+    "presetQuery": "?widget=subathon-timer&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "spanish-gamedev-godot-espanol",
+    "title": "Desarrollo de Videojuegos en Godot 4 OBS Overlay Español",
+    "h1": "Stream de Desarrollo Indie Godot 4 y Pixel Art en Español",
+    "metaDescription": "Overlays locales en HTML sin lag ideales para devlogs en Twitch y YouTube en español, con código Godot 4 MIT y packs CC0.",
+    "category": "Español",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=minimal-glass#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "portuguese-gamedev-indie-brasil",
+    "title": "Overlay OBS Para Devlog Godot & Pixel Art Em Português",
+    "h1": "Kit Stream Dev Indie Brasil & Jogos Retro Sem Lag",
+    "metaDescription": "Layouts leves em HTML puro para criadores de jogos indie e streamers brasileiros no Twitch e Kick sem consumir CPU.",
+    "category": "Português",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
   }
 ]

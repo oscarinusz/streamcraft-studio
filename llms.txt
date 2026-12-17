@@ -1,5 +1,5 @@
 # StreamCraft Studio
-> Zero-lag, 100% local HTML Browser Source widgets & 16 free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, Kick & Godot 4 Game Developers.
+> Zero-lag, 100% local HTML Browser Source widgets & 17 free browser tools for OBS Studio, Streamlabs, Twitch, YouTube, Kick & Godot 4 Game Developers.
 
 ## Core Resources
 - [Live OBS Widget Studio (Free Minimal Glass + 6 Themes Preview)](https://oscarinusz.github.io/streamcraft-studio/): Customize and download 7 widget types locally without cloud lag.
@@ -8,8 +8,9 @@
 - [Pro All-Access OBS Suite on Payhip (19 EUR)](https://payhip.com/b/7YU1j): 42 OBS HTML widgets across 6 themes + 6 StreamElements Custom Chat CSS files + Commercial License.
 - [itch.io Sale & Bundle (19 EUR + 25% Off)](https://itch.io/s/232880/streamcraft-studio-launch-sale-25-off-all-packs)
 
-## 16 Free Browser Tools
+## 17 Free Browser Tools
 - [Free Creator & GameDev Tools Hub](https://oscarinusz.github.io/streamcraft-studio/tools/index.html)
+- [RetroSFX Forge — Free 8-Bit Game SFX Synth & .WAV Generator (CC0)](https://oscarinusz.github.io/streamcraft-studio/tools/retro-sfx-generator.html)
 - [Godot 4 2D Shader Playground (.gdshader MIT Generator)](https://oscarinusz.github.io/streamcraft-studio/tools/godot-shader-playground.html)
 - [Twitch & Kick Panel PNG Maker](https://oscarinusz.github.io/streamcraft-studio/tools/twitch-panel-generator.html)
 - [OBS Alert Sound .WAV Synthesizer](https://oscarinusz.github.io/streamcraft-studio/tools/obs-alert-sound-generator.html)

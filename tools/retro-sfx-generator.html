@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RetroSFX Forge — Free 8-Bit Game SFX Synth &amp; .WAV Generator (CC0) | StreamCraft Studio</title>
+  <meta name="description" content="Synthesize crisp 8-bit jump, laser, coin, explosion, hit, power-up, UI blip &amp; boss alarm SFX in your browser and export CC0 44.1kHz .WAV files or 5-variation ZIP packs free." />
+  <link rel="canonical" href="https://oscarinusz.github.io/streamcraft-studio/tools/retro-sfx-generator.html" />
+  <meta property="og:title" content="RetroSFX Forge — Free 8-Bit Game SFX Synth &amp; .WAV Generator" />
+  <meta property="og:description" content="Zero-signup WebAudio chiptune &amp; retro SFX generator for Godot, Unity &amp; GameMaker with 44.1kHz 16-bit PCM .WAV export and 5-variation ZIP packs." />
+  <meta property="og:image" content="https://oscarinusz.github.io/streamcraft-studio/assets/og-banner.png" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .sfx-wrap { padding: 34px 0 58px; }
+    .sfx-grid { display: grid; grid-template-columns: 380px 1fr; gap: 22px; align-items: start; }
+    .preset-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+    .preset-btn, .wave-btn {
+      padding: 9px 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #070b14;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      text-align: left;
+      transition: border-color .15s, background .15s;
+    }
+    .preset-btn.active, .wave-btn.active {
+      border-color: #38bdf8;
+      background: rgba(56, 189, 248, 0.16);
+      color: #ffffff;
+    }
+    .wave-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 14px; }
+    .wave-btn { text-align: center; font-size: 12px; padding: 8px 4px; }
+    .sliders-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; }
+    .range-field { display: flex; flex-direction: column; gap: 4px; }
+    .range-field label { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); font-weight: 600; }
+    .range-field label strong { color: #e2e8f0; font-family: Consolas, monospace; }
+    .range-field input[type="range"] { width: 100%; accent-color: #38bdf8; margin: 0; }
+    .scope-box {
+      padding: 16px;
+      border-radius: 14px;
+      background: radial-gradient(circle at top, #0d1527 0%, #050811 100%);
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+    }
+    #wave-canvas { width: 100%; height: 170px; display: block; border-radius: 8px; }
+    .action-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+    .history-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+    .history-item {
+      padding: 9px 10px;
+      border-radius: 10px;
+      background: #070b14;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 12px;
+    }
+    .history-play {
+      background: none;
+      border: none;
+      color: var(--text);
+      font-weight: 700;
+      cursor: pointer;
+      text-align: left;
+      padding: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      flex: 1;
+    }
+    .history-dl {
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      background: rgba(56, 189, 248, 0.12);
+      color: #7dd3fc;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .promo-grid {
+      margin-top: 20px;
+      padding: 18px 20px;
+      border-radius: 14px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    @media (max-width: 960px) {
+      .sfx-grid { grid-template-columns: 1fr; }
+      .history-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 540px) {
+      .sliders-grid, .history-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">StreamCraft <small>GameAudio</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="./index.html">All 17 Tools</a>
+        <a href="./godot-shader-playground.html">Godot 4 Shaders</a>
+        <a href="./tileset-map-previewer.html">Tileset Previewer</a>
+        <a href="../gameforge/index.html">GameForge Kit</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="https://payhip.com/b/ivjMY" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">10-Pack Bundle (19€)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="sfx-wrap">
+    <div class="container">
+      <div class="section-head">
+        <div class="hero-pill">CC0 Royalty-Free • WebAudio PCM Synth • 44.1 kHz 16-Bit .WAV + 5x ZIP</div>
+        <h1>RetroSFX Forge — 8-Bit Game SFX Synth &amp; .WAV Generator</h1>
+        <p>Design punchy retro game sound effects in your browser for Godot, Unity &amp; GameMaker. Tweak pitch slides, arpeggio, vibrato &amp; bitcrush, press <strong>Space</strong> to audition, and export single CC0 <code>.WAV</code> files or 5-variation ZIP packs free.</p>
+      </div>
+
+      <div class="sfx-grid">
+        <aside class="card-panel">
+          <div class="control-block">
+            <div class="control-label">1. One-Click Game SFX Presets</div>
+            <div id="preset-grid" class="preset-grid"></div>
+          </div>
+
+          <div class="control-block">
+            <div class="control-label">2. Oscillator Waveform</div>
+            <div id="wave-tabs" class="wave-tabs">
+              <button type="button" class="wave-btn active" data-wave="square">Square</button>
+              <button type="button" class="wave-btn" data-wave="sawtooth">Saw</button>
+              <button type="button" class="wave-btn" data-wave="triangle">Triangle</button>
+              <button type="button" class="wave-btn" data-wave="noise">Noise</button>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <div class="control-label">3. Shape Synthesis &amp; Crunch</div>
+            <div class="sliders-grid">
+              <div class="range-field">
+                <label for="s-duration"><span>Duration</span><strong id="v-duration">0.28s</strong></label>
+                <input id="s-duration" type="range" min="0.05" max="1.20" step="0.01" value="0.28" />
+              </div>
+              <div class="range-field">
+                <label for="s-volume"><span>Master Vol</span><strong id="v-volume">0.80</strong></label>
+                <input id="s-volume" type="range" min="0.10" max="1.00" step="0.02" value="0.80" />
+              </div>
+              <div class="range-field">
+                <label for="s-startFreq"><span>Start Freq</span><strong id="v-startFreq">260 Hz</strong></label>
+                <input id="s-startFreq" type="range" min="80" max="2400" step="5" value="260" />
+              </div>
+              <div class="range-field">
+                <label for="s-endFreq"><span>End Freq / Slide</span><strong id="v-endFreq">680 Hz</strong></label>
+                <input id="s-endFreq" type="range" min="40" max="2400" step="5" value="680" />
+              </div>
+              <div class="range-field">
+                <label for="s-attack"><span>Attack</span><strong id="v-attack">0.004s</strong></label>
+                <input id="s-attack" type="range" min="0.001" max="0.150" step="0.002" value="0.004" />
+              </div>
+              <div class="range-field">
+                <label for="s-decay"><span>Decay Curve</span><strong id="v-decay">3.2</strong></label>
+                <input id="s-decay" type="range" min="0.8" max="8.0" step="0.1" value="3.2" />
+              </div>
+              <div class="range-field">
+                <label for="s-arpSemis"><span>Arp Step</span><strong id="v-arpSemis">0 st</strong></label>
+                <input id="s-arpSemis" type="range" min="-12" max="24" step="1" value="0" />
+              </div>
+              <div class="range-field">
+                <label for="s-arpSpeed"><span>Arp Speed</span><strong id="v-arpSpeed">0 Hz</strong></label>
+                <input id="s-arpSpeed" type="range" min="0" max="32" step="1" value="0" />
+              </div>
+              <div class="range-field">
+                <label for="s-vibDepth"><span>Vibrato Depth</span><strong id="v-vibDepth">0%</strong></label>
+                <input id="s-vibDepth" type="range" min="0" max="18" step="1" value="0" />
+              </div>
+              <div class="range-field">
+                <label for="s-vibRate"><span>Vibrato Rate</span><strong id="v-vibRate">0 Hz</strong></label>
+                <input id="s-vibRate" type="range" min="0" max="30" step="1" value="0" />
+              </div>
+              <div class="range-field" style="grid-column: 1 / -1;">
+                <label for="s-crunch"><span>Bitcrush / Lowpass Crunch</span><strong id="v-crunch">18%</strong></label>
+                <input id="s-crunch" type="range" min="0" max="100" step="2" value="18" />
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <section class="card-panel">
+          <div class="preview-toolbar">
+            <div class="preview-meta">
+              <span class="tier-badge">CC0 FREE EXPORT</span>
+              <strong id="active-preset-name">Jump</strong>
+            </div>
+            <span id="audio-stats" class="size-chip">44.1 kHz • 16-bit PCM .WAV</span>
+          </div>
+
+          <div class="scope-box">
+            <canvas id="wave-canvas" width="780" height="170"></canvas>
+          </div>
+
+          <div class="action-row">
+            <button type="button" id="btn-play" class="btn btn-secondary">▶ Play (Space)</button>
+            <button type="button" id="btn-mutate" class="btn btn-secondary">Mutate ±15%</button>
+            <button type="button" id="btn-random" class="btn btn-secondary">Randomize</button>
+            <button type="button" id="btn-download-wav" class="btn btn-primary">Download .WAV (CC0)</button>
+            <button type="button" id="btn-download-pack" class="btn btn-primary">Download 5-Variation Pack (.ZIP)</button>
+          </div>
+          <p id="sfx-feedback" class="feedback-line" aria-live="polite"></p>
+
+          <div style="margin-top: 14px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong style="font-size:13px; color:var(--muted);">Recent Sounds History (Last 6 — Click to Replay / Export)</strong>
+              <span style="font-size:11.5px; color:var(--muted);">Spacebar replays active sound</span>
+            </div>
+            <div id="history-grid" class="history-grid"></div>
+          </div>
+
+          <div class="promo-grid">
+            <div>
+              <strong style="display:block; margin-bottom:4px;">Need 100+ Ready-Made Studio WAV SFX, Chiptune Loops &amp; Godot 4 Shaders?</strong>
+              <div style="color: var(--muted); font-size: 13.5px;">Grab our Free 25 Retro SFX CC0 pack, or unlock all 10 commercial asset &amp; Godot 4 packs (-78% Mega Bundle at 19€).</div>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <a href="https://streamcraftstudio.itch.io/free-25-retro-combat-ui-sfx-cc0" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Free 25 SFX CC0</a>
+              <a href="https://payhip.com/b/ZMULl" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GameForge Pro (9€)</a>
+              <a href="https://payhip.com/b/CzJW7" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">ChiptuneForge Loops</a>
+              <a href="./godot-shader-playground.html" class="btn btn-secondary btn-sm">Godot 4 Shaders</a>
+              <a href="./index.html" class="btn btn-secondary btn-sm">All 17 Tools</a>
+              <a href="https://payhip.com/b/ivjMY" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">All 10 Packs (19€) →</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 StreamCraft Studio — <a href="./index.html">17 Free Browser Tools</a></span>
+      <a href="../index.html#studio">OBS Widget Studio ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function initRetroSfxForge() {
+      const SAMPLE_RATE = 44100;
+      const PRESETS = [
+        { id: 'jump', name: 'Jump', wave: 'square', duration: 0.28, startFreq: 260, endFreq: 680, attack: 0.004, decay: 3.2, arpSemis: 0, arpSpeed: 0, vibDepth: 0, vibRate: 0, crunch: 16, volume: 0.78 },
+        { id: 'laser', name: 'Laser / Shoot', wave: 'sawtooth', duration: 0.24, startFreq: 1120, endFreq: 160, attack: 0.002, decay: 4.5, arpSemis: 0, arpSpeed: 0, vibDepth: 3, vibRate: 18, crunch: 26, volume: 0.78 },
+        { id: 'coin', name: 'Pickup / Coin', wave: 'square', duration: 0.34, startFreq: 988, endFreq: 988, attack: 0.002, decay: 2.6, arpSemis: 5, arpSpeed: 10, vibDepth: 0, vibRate: 0, crunch: 8, volume: 0.76 },
+        { id: 'explosion', name: 'Explosion', wave: 'noise', duration: 0.72, startFreq: 320, endFreq: 55, attack: 0.003, decay: 2.4, arpSemis: 0, arpSpeed: 0, vibDepth: 6, vibRate: 12, crunch: 62, volume: 0.88 },
+        { id: 'hit', name: 'Hit / Hurt', wave: 'noise', duration: 0.20, startFreq: 540, endFreq: 110, attack: 0.001, decay: 5.4, arpSemis: -5, arpSpeed: 14, vibDepth: 0, vibRate: 0, crunch: 48, volume: 0.84 },
+        { id: 'powerup', name: 'Power-Up', wave: 'triangle', duration: 0.52, startFreq: 340, endFreq: 1080, attack: 0.008, decay: 1.8, arpSemis: 7, arpSpeed: 16, vibDepth: 4, vibRate: 14, crunch: 10, volume: 0.82 },
+        { id: 'blip', name: 'UI Blip', wave: 'square', duration: 0.11, startFreq: 660, endFreq: 880, attack: 0.002, decay: 6.2, arpSemis: 4, arpSpeed: 18, vibDepth: 0, vibRate: 0, crunch: 6, volume: 0.72 },
+        { id: 'alarm', name: 'Boss Alarm', wave: 'sawtooth', duration: 0.65, startFreq: 420, endFreq: 420, attack: 0.010, decay: 1.2, arpSemis: 6, arpSpeed: 8, vibDepth: 10, vibRate: 20, crunch: 32, volume: 0.80 }
+      ];
+
+      const SLIDER_META = [
+        { key: 'duration', id: 's-duration', label: 'v-duration', fmt: (v) => v.toFixed(2) + 's', min: 0.05, max: 1.20, step: 0.01 },
+        { key: 'volume', id: 's-volume', label: 'v-volume', fmt: (v) => v.toFixed(2), min: 0.10, max: 1.00, step: 0.02 },
+        { key: 'startFreq', id: 's-startFreq', label: 'v-startFreq', fmt: (v) => Math.round(v) + ' Hz', min: 80, max: 2400, step: 5 },
+        { key: 'endFreq', id: 's-endFreq', label: 'v-endFreq', fmt: (v) => Math.round(v) + ' Hz', min: 40, max: 2400, step: 5 },
+        { key: 'attack', id: 's-attack', label: 'v-attack', fmt: (v) => v.toFixed(3) + 's', min: 0.001, max: 0.150, step: 0.002 },
+        { key: 'decay', id: 's-decay', label: 'v-decay', fmt: (v) => v.toFixed(1), min: 0.8, max: 8.0, step: 0.1 },
+        { key: 'arpSemis', id: 's-arpSemis', label: 'v-arpSemis', fmt: (v) => Math.round(v) + ' st', min: -12, max: 24, step: 1 },
+        { key: 'arpSpeed', id: 's-arpSpeed', label: 'v-arpSpeed', fmt: (v) => Math.round(v) + ' Hz', min: 0, max: 32, step: 1 },
+        { key: 'vibDepth', id: 's-vibDepth', label: 'v-vibDepth', fmt: (v) => Math.round(v) + '%', min: 0, max: 18, step: 1 },
+        { key: 'vibRate', id: 's-vibRate', label: 'v-vibRate', fmt: (v) => Math.round(v) + ' Hz', min: 0, max: 30, step: 1 },
+        { key: 'crunch', id: 's-crunch', label: 'v-crunch', fmt: (v) => Math.round(v) + '%', min: 0, max: 100, step: 2 }
+      ];
+
+      let activePresetId = 'jump';
+      let currentParams = Object.assign({ seed: 1337 }, PRESETS[0]);
+      let history = [];
+      let audioCtx = null;
+
+      function mulberry32(seed) {
+        let a = seed >>> 0;
+        return function () {
+          a |= 0;
+          a = (a + 0x6d2b79f5) | 0;
+          let t = Math.imul(a ^ (a >>> 15), 1 | a);
+          t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+          return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+        };
+      }
+
+      function synthesizeSamples(params) {
+        const sr = SAMPLE_RATE;
+        const total = Math.max(256, Math.floor(sr * params.duration));
+        const samples = new Float32Array(total);
+        const rng = mulberry32(params.seed || 1337);
+        const downsample = 1 + Math.floor((params.crunch / 100) * 14);
+        const quantLevels = Math.max(4, Math.round(64 - (params.crunch / 100) * 54));
+
+        let phase = 0;
+        let heldSample = 0;
+        let lpState = 0;
+        let noiseHold = 0;
+        const lpAlpha = 1 - Math.min(0.86, (params.crunch / 100) * 0.72);
+
+        for (let i = 0; i < total; i++) {
+          const t = i / sr;
+          const norm = i / total;
+
+          const arpStep = params.arpSpeed > 0 ? (Math.floor(t * params.arpSpeed) % 3) : 0;
+          const arpMult = Math.pow(2, (params.arpSemis * arpStep) / 12);
+          const baseFreq = params.startFreq + (params.endFreq - params.startFreq) * norm;
+          const vib = params.vibDepth > 0
+            ? 1 + (params.vibDepth / 100) * Math.sin(2 * Math.PI * params.vibRate * t)
+            : 1;
+          const instFreq = Math.max(28, baseFreq * arpMult * vib);
+
+          phase += instFreq / sr;
+          if (phase >= 1) phase -= Math.floor(phase);
+
+          let raw = 0;
+          if (params.wave === 'square') {
+            raw = phase < 0.5 ? 0.8 : -0.8;
+          } else if (params.wave === 'sawtooth') {
+            raw = 2 * phase - 1;
+          } else if (params.wave === 'triangle') {
+            raw = 1 - 4 * Math.abs(phase - 0.5);
+          } else {
+            if (i % Math.max(1, Math.floor(sr / (instFreq * 8))) === 0) {
+              noiseHold = rng() * 2 - 1;
+            }
+            raw = noiseHold;
+          }
+
+          if (i % downsample === 0) {
+            heldSample = Math.round(raw * quantLevels) / quantLevels;
+          }
+          lpState += lpAlpha * (heldSample - lpState);
+
+          const atkSamples = Math.max(1, Math.floor(params.attack * sr));
+          const atkEnv = i < atkSamples ? i / atkSamples : 1;
+          const decEnv = Math.exp(-norm * params.decay);
+          const tailFade = 1 - Math.pow(norm, 6);
+          const amp = atkEnv * decEnv * tailFade * params.volume;
+
+          samples[i] = Math.max(-0.96, Math.min(0.96, lpState * amp));
+        }
+        return { sr, samples };
+      }
+
+      function encodeWav(sr, samples) {
+        const buf = new ArrayBuffer(44 + samples.length * 2);
+        const view = new DataView(buf);
+        function writeStr(off, str) {
+          for (let i = 0; i < str.length; i++) view.setUint8(off + i, str.charCodeAt(i));
+        }
+        writeStr(0, 'RIFF');
+        view.setUint32(4, 36 + samples.length * 2, true);
+        writeStr(8, 'WAVE');
+        writeStr(12, 'fmt ');
+        view.setUint32(16, 16, true);
+        view.setUint16(20, 1, true);
+        view.setUint16(22, 1, true);
+        view.setUint32(24, sr, true);
+        view.setUint32(28, sr * 2, true);
+        view.setUint16(32, 2, true);
+        view.setUint16(34, 16, true);
+        writeStr(36, 'data');
+        view.setUint32(40, samples.length * 2, true);
+
+        let offset = 44;
+        for (let i = 0; i < samples.length; i++) {
+          const s = Math.max(-1, Math.min(1, samples[i]));
+          view.setInt16(offset, s < 0 ? s * 0x8000 : s * 0x7fff, true);
+          offset += 2;
+        }
+        return new Blob([buf], { type: 'audio/wav' });
+      }
+
+      function crc32(bytes) {
+        let crc = 0xffffffff;
+        for (let i = 0; i < bytes.length; i++) {
+          crc ^= bytes[i];
+          for (let j = 0; j < 8; j++) {
+            crc = (crc >>> 1) ^ (crc & 1 ? 0xedb88320 : 0);
+          }
+        }
+        return (crc ^ 0xffffffff) >>> 0;
+      }
+
+      function buildStoredZip(files) {
+        const enc = new TextEncoder();
+        const localParts = [];
+        const centralParts = [];
+        let offset = 0;
+
+        files.forEach((file) => {
+          const nameBytes = enc.encode(file.name);
+          const dataBytes = file.bytes;
+          const crc = crc32(dataBytes);
+
+          const lfh = new Uint8Array(30 + nameBytes.length);
+          const lv = new DataView(lfh.buffer);
+          lv.setUint32(0, 0x04034b50, true);
+          lv.setUint16(4, 20, true);
+          lv.setUint16(8, 0, true);
+          lv.setUint32(14, crc, true);
+          lv.setUint32(18, dataBytes.length, true);
+          lv.setUint32(22, dataBytes.length, true);
+          lv.setUint16(26, nameBytes.length, true);
+          lfh.set(nameBytes, 30);
+          localParts.push(lfh, dataBytes);
+
+          const cdh = new Uint8Array(46 + nameBytes.length);
+          const cv = new DataView(cdh.buffer);
+          cv.setUint32(0, 0x02014b50, true);
+          cv.setUint16(4, 20, true);
+          cv.setUint16(6, 20, true);
+          cv.setUint32(16, crc, true);
+          cv.setUint32(20, dataBytes.length, true);
+          cv.setUint32(24, dataBytes.length, true);
+          cv.setUint16(28, nameBytes.length, true);
+          cv.setUint32(42, offset, true);
+          cdh.set(nameBytes, 46);
+          centralParts.push(cdh);
+
+          offset += lfh.length + dataBytes.length;
+        });
+
+        let cdSize = 0;
+        centralParts.forEach((p) => { cdSize += p.length; });
+        const eocd = new Uint8Array(22);
+        const ev = new DataView(eocd.buffer);
+        ev.setUint32(0, 0x06054b50, true);
+        ev.setUint16(8, files.length, true);
+        ev.setUint16(10, files.length, true);
+        ev.setUint32(12, cdSize, true);
+        ev.setUint32(16, offset, true);
+
+        return new Blob([...localParts, ...centralParts, eocd], { type: 'application/zip' });
+      }
+
+      function clamp(val, min, max) {
+        return Math.max(min, Math.min(max, val));
+      }
+
+      function mutateParams(base, ratio) {
+        const next = Object.assign({}, base);
+        SLIDER_META.forEach((m) => {
+          const factor = 1 + (Math.random() * 2 - 1) * ratio;
+          let v = m.key === 'arpSemis'
+            ? base[m.key] + Math.round((Math.random() * 2 - 1) * 3)
+            : base[m.key] * factor;
+          v = clamp(v, m.min, m.max);
+          next[m.key] = Math.round(v / m.step) * m.step;
+        });
+        next.seed = Math.floor(Math.random() * 99999) + 1;
+        return next;
+      }
+
+      function drawOscilloscope(params) {
+        const { sr, samples } = synthesizeSamples(params);
+        const canvas = document.getElementById('wave-canvas');
+        const c = canvas.getContext('2d');
+        const w = canvas.width;
+        const h = canvas.height;
+        c.clearRect(0, 0, w, h);
+
+        c.strokeStyle = 'rgba(148, 163, 184, 0.16)';
+        c.lineWidth = 1;
+        c.beginPath();
+        c.moveTo(0, h / 2);
+        c.lineTo(w, h / 2);
+        c.stroke();
+
+        const step = Math.max(1, Math.floor(samples.length / w));
+        c.fillStyle = 'rgba(56, 189, 248, 0.18)';
+        for (let x = 0; x < w; x++) {
+          let lo = 1;
+          let hi = -1;
+          const start = x * step;
+          const end = Math.min(samples.length, start + step);
+          for (let j = start; j < end; j++) {
+            if (samples[j] < lo) lo = samples[j];
+            if (samples[j] > hi) hi = samples[j];
+          }
+          const yTop = h / 2 - hi * (h * 0.44);
+          const yBot = h / 2 - lo * (h * 0.44);
+          c.fillRect(x, yTop, 1, Math.max(1, yBot - yTop));
+        }
+
+        c.strokeStyle = '#38bdf8';
+        c.lineWidth = 2;
+        c.beginPath();
+        for (let x = 0; x < w; x++) {
+          const s = samples[Math.min(samples.length - 1, x * step)] || 0;
+          const y = h / 2 - s * (h * 0.44);
+          if (x === 0) c.moveTo(x, y);
+          else c.lineTo(x, y);
+        }
+        c.stroke();
+
+        document.getElementById('audio-stats').textContent =
+          (sr / 1000).toFixed(1) + ' kHz • 16-bit PCM • ' + samples.length + ' samples';
+      }
+
+      function playParams(params) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (!Ctx) return;
+        if (!audioCtx) audioCtx = new Ctx();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const { sr, samples } = synthesizeSamples(params);
+        const ab = audioCtx.createBuffer(1, samples.length, sr);
+        ab.getChannelData(0).set(samples);
+        const src = audioCtx.createBufferSource();
+        src.buffer = ab;
+        src.connect(audioCtx.destination);
+        src.start();
+      }
+
+      function triggerBlobDownload(blob, filename) {
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      }
+
+      function pushHistory(label, params) {
+        const copy = Object.assign({}, params);
+        history.unshift({ label, params: copy });
+        if (history.length > 6) history.length = 6;
+        renderHistory();
+      }
+
+      function renderHistory() {
+        const grid = document.getElementById('history-grid');
+        grid.innerHTML = '';
+        history.forEach((item, idx) => {
+          const card = document.createElement('div');
+          card.className = 'history-item';
+
+          const playBtn = document.createElement('button');
+          playBtn.type = 'button';
+          playBtn.className = 'history-play';
+          playBtn.textContent = (idx + 1) + '. ' + item.label;
+          playBtn.addEventListener('click', () => {
+            currentParams = Object.assign({}, item.params);
+            syncControlsFromParams();
+            drawOscilloscope(currentParams);
+            playParams(currentParams);
+          });
+
+          const dlBtn = document.createElement('button');
+          dlBtn.type = 'button';
+          dlBtn.className = 'history-dl';
+          dlBtn.textContent = '.WAV';
+          dlBtn.addEventListener('click', () => {
+            const { sr, samples } = synthesizeSamples(item.params);
+            triggerBlobDownload(
+              encodeWav(sr, samples),
+              'retrosfx-' + item.params.id + '-' + item.params.seed + '.wav'
+            );
+          });
+
+          card.appendChild(playBtn);
+          card.appendChild(dlBtn);
+          grid.appendChild(card);
+        });
+      }
+
+      function syncControlsFromParams() {
+        document.getElementById('active-preset-name').textContent = currentParams.name || 'Custom';
+        document.querySelectorAll('.wave-btn').forEach((btn) => {
+          btn.classList.toggle('active', btn.getAttribute('data-wave') === currentParams.wave);
+        });
+        SLIDER_META.forEach((m) => {
+          const el = document.getElementById(m.id);
+          const lbl = document.getElementById(m.label);
+          if (el) el.value = String(currentParams[m.key]);
+          if (lbl) lbl.textContent = m.fmt(Number(currentParams[m.key]));
+        });
+      }
+
+      function renderPresets() {
+        const host = document.getElementById('preset-grid');
+        host.innerHTML = '';
+        PRESETS.forEach((p) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'preset-btn' + (activePresetId === p.id ? ' active' : '');
+          b.textContent = p.name;
+          b.addEventListener('click', () => {
+            activePresetId = p.id;
+            currentParams = Object.assign({ seed: 1337 }, p);
+            renderPresets();
+            syncControlsFromParams();
+            drawOscilloscope(currentParams);
+            playParams(currentParams);
+            pushHistory(p.name, currentParams);
+          });
+          host.appendChild(b);
+        });
+      }
+
+      document.querySelectorAll('.wave-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentParams.wave = btn.getAttribute('data-wave');
+          syncControlsFromParams();
+          drawOscilloscope(currentParams);
+          playParams(currentParams);
+        });
+      });
+
+      SLIDER_META.forEach((m) => {
+        const el = document.getElementById(m.id);
+        el.addEventListener('input', () => {
+          currentParams[m.key] = Number(el.value);
+          document.getElementById(m.label).textContent = m.fmt(currentParams[m.key]);
+          drawOscilloscope(currentParams);
+        });
+      });
+
+      document.getElementById('btn-play').addEventListener('click', () => {
+        playParams(currentParams);
+      });
+
+      document.getElementById('btn-mutate').addEventListener('click', () => {
+        currentParams = mutateParams(currentParams, 0.15);
+        syncControlsFromParams();
+        drawOscilloscope(currentParams);
+        playParams(currentParams);
+        pushHistory((currentParams.name || 'Custom') + ' Mut', currentParams);
+        document.getElementById('sfx-feedback').textContent = 'Mutated current parameters ±15%.';
+      });
+
+      document.getElementById('btn-random').addEventListener('click', () => {
+        const waves = ['square', 'sawtooth', 'triangle', 'noise'];
+        const chosen = PRESETS[Math.floor(Math.random() * PRESETS.length)];
+        activePresetId = chosen.id;
+        currentParams = mutateParams(chosen, 0.45);
+        currentParams.wave = waves[Math.floor(Math.random() * waves.length)];
+        currentParams.name = chosen.name + ' Rnd';
+        renderPresets();
+        syncControlsFromParams();
+        drawOscilloscope(currentParams);
+        playParams(currentParams);
+        pushHistory(currentParams.name, currentParams);
+        document.getElementById('sfx-feedback').textContent = 'Generated randomized retro patch (' + currentParams.wave + ').';
+      });
+
+      document.getElementById('btn-download-wav').addEventListener('click', () => {
+        const { sr, samples } = synthesizeSamples(currentParams);
+        const blob = encodeWav(sr, samples);
+        const name = 'retrosfx-' + (currentParams.id || 'custom') + '.wav';
+        triggerBlobDownload(blob, name);
+        document.getElementById('sfx-feedback').textContent = 'Exported CC0 44.1 kHz .WAV: ' + name;
+      });
+
+      document.getElementById('btn-download-pack').addEventListener('click', async () => {
+        const packFiles = [];
+        const baseId = currentParams.id || 'custom';
+        for (let v = 1; v <= 5; v++) {
+          const variant = v === 1 ? Object.assign({}, currentParams) : mutateParams(currentParams, 0.15);
+          const { sr, samples } = synthesizeSamples(variant);
+          const ab = await encodeWav(sr, samples).arrayBuffer();
+          packFiles.push({
+            name: 'retrosfx-' + baseId + '-var' + v + '.wav',
+            bytes: new Uint8Array(ab)
+          });
+        }
+        const licenseText = 'RetroSFX Forge — StreamCraft Studio\nLicense: CC0 1.0 Universal (Public Domain) — free for commercial & indie games.\nMore tools & 550+ assets: https://oscarinusz.github.io/streamcraft-studio/tools/index.html\n';
+        packFiles.push({ name: 'LICENSE-CC0.txt', bytes: new TextEncoder().encode(licenseText) });
+        const zipBlob = buildStoredZip(packFiles);
+        const zipName = 'retrosfx-' + baseId + '-5x-variations-cc0.zip';
+        triggerBlobDownload(zipBlob, zipName);
+        document.getElementById('sfx-feedback').textContent = 'Exported 5-variation CC0 ZIP pack: ' + zipName;
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.code === 'Space' && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) {
+          e.preventDefault();
+          playParams(currentParams);
+        }
+      });
+
+      renderPresets();
+      syncControlsFromParams();
+      drawOscilloscope(currentParams);
+      pushHistory(PRESETS[0].name, currentParams);
+    })();
+  </script>
+</body>
+</html>
