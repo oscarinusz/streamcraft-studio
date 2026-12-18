@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 21:52:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:25:02 GMT</lastBuildDate>
     <item>
       <title>RetroSFX Forge — Free 8-Bit Game SFX Synth &amp; .WAV Generator (CC0)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/retro-sfx-generator.html</link>
@@ -144,6 +144,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>Board Games &amp; Miniature Painting Cozy OBS Overlay</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/board-games-tabletop-obs-setup.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/board-games-tabletop-obs-setup.html</guid>
+      <description>Frame overhead desk cameras and miniature painting close-ups with warm Cozy Lofi Café borders, project tickers, and chill Starting Soon screens.</description>
+    </item>
+    <item>
+      <title>Hackathon &amp; Build-in-Public Live Stream OBS Overlay</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/crypto-dev-hackathon-obs-setup.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/crypto-dev-hackathon-obs-setup.html</guid>
+      <description>Stream weekend hackathons or SaaS build sprints with retro terminal or frosted glass countdowns, progress goal bars, and project tickers.</description>
+    </item>
+    <item>
       <title>Co-Working &amp; Deep Work Live Stream OBS Pomodoro Overlay</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/coworking-focus-pomodoro-youtube.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/coworking-focus-pomodoro-youtube.html</guid>
@@ -190,18 +202,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/final-fantasy-xiv-ff14-obs.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/final-fantasy-xiv-ff14-obs.html</guid>
       <description>Protect party chat privacy cleanly with themed FFXIV OBS Chat Boxes, Duty Finder Starting Soon scenes, and matching webcam frames.</description>
-    </item>
-    <item>
-      <title>Diablo 4 Obsidian RPG OBS Overlay &amp; Pit Tier Goal Bar</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/diablo-4-obsidian-rpg-overlay.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/diablo-4-obsidian-rpg-overlay.html</guid>
-      <description>Dark obsidian &amp; antique gold frames, ember Starting Soon screens, and Pit/paragon Goal Bars crafted for Diablo 4.</description>
-    </item>
-    <item>
-      <title>Rust Survival Streamer OBS Overlay &amp; Wipe Day Subathon Clock</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/rust-survival-obs-overlay.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/rust-survival-obs-overlay.html</guid>
-      <description>Survive 24h Rust wipe marathons with crash-proof local HTML Subathon timers, Goal Bars, and sniper-safe map covers.</description>
     </item>
   </channel>
 </rss>

@@ -44,7 +44,7 @@
 - [Français: Overlays OBS Gratuits et Widgets](https://oscarinusz.github.io/streamcraft-studio/fr/overlays-obs-gratuits.html)
 - [Deutsch: Kostenlose OBS Overlays & Widgets](https://oscarinusz.github.io/streamcraft-studio/de/kostenlose-obs-overlays.html)
 
-## Niche OBS Setup Guides (80)
+## Niche OBS Setup Guides (82)
 - [Niche Setups Directory](https://oscarinusz.github.io/streamcraft-studio/niches/index.html)
 - [Zero-Lag Valorant OBS Overlay & Tactical Esports HUD](https://oscarinusz.github.io/streamcraft-studio/niches/valorant-obs-overlay.html): Run a sharp Tactical Esports webcam frame, goal bar, and Starting Soon timer in OBS for Valorant without dropping a single in-game frame.
 - [Minecraft OBS Stream Overlay, Subathon Clock & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/minecraft-stream-overlay.html): Build a distraction-free Minecraft OBS overlay with transparent webcam borders, SMP event tickers, and zero-lag Starting Soon screens.
@@ -126,3 +126,5 @@
 - [EA FC & NBA 2K Streamer Tactical OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/nba-2k-fifa-fc-sports-obs.html): Broadcast Ultimate Team & MyCareer streams with sharp Tactical Esports webcam frames, win-streak goal bars, and ticker banners.
 - [YouTube Recording & Talking-Head OBS Frame + Lower Thirds](https://oscarinusz.github.io/streamcraft-studio/niches/podcast-youtube-video-essay-obs.html): Record polished YouTube talking-head tutorials and podcasts directly in OBS with pre-styled Minimal Glass webcam frames and live tickers.
 - [Co-Working & Deep Work Stream OBS Pomodoro Clock](https://oscarinusz.github.io/streamcraft-studio/niches/coworking-focus-pomodoro-youtube.html): Host structured deep-work co-working streams on YouTube & Twitch with transparent Pomodoro timers, Cozy Lofi scenes, and task tickers.
+- [Build-in-Public & Hackathon OBS Countdown + Ticker](https://oscarinusz.github.io/streamcraft-studio/niches/crypto-dev-hackathon-obs-setup.html): Stream weekend hackathons or SaaS build sprints with retro terminal or frosted glass countdowns, progress goal bars, and project tickers.
+- [Board Games & Mini Painting Cozy Lofi OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/board-games-tabletop-obs-setup.html): Frame overhead desk cameras and miniature painting close-ups with warm Cozy Lofi Café borders, project tickers, and chill Starting Soon screens.

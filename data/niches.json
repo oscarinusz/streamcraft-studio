@@ -2478,5 +2478,67 @@
         "a": "Yes!"
       }
     ]
+  },
+  {
+    "slug": "crypto-dev-hackathon-obs-setup",
+    "title": "Hackathon & Build-in-Public Live Stream OBS Overlay",
+    "h1": "Build-in-Public & Hackathon OBS Countdown + Ticker",
+    "metaDescription": "Stream weekend hackathons or SaaS build sprints with retro terminal or frosted glass countdowns, progress goal bars, and project tickers.",
+    "category": "Study & Focus",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "retro-crt",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "30 or 60 FPS",
+      "bitrate": "5000 kbps",
+      "sourceSize": "1920 × 76"
+    },
+    "presetQuery": "?widget=live-ticker&theme=retro-crt#studio",
+    "tips": [
+      "Run the 48-hour Hackathon countdown with our Subathon/Countdown Timer (?hours=48&mins=0).",
+      "List shipped features and demo URL inside the bottom Broadcast Ticker.",
+      "Share GitHub and X handles automatically via Social Rotator."
+    ],
+    "faqs": [
+      {
+        "q": "Works for X / YouTube / Twitch multistreams?",
+        "a": "Yes!"
+      },
+      {
+        "q": "Zero cloud dependencies?",
+        "a": "100% local HTML."
+      }
+    ]
+  },
+  {
+    "slug": "board-games-tabletop-obs-setup",
+    "title": "Board Games & Miniature Painting Cozy OBS Overlay",
+    "h1": "Board Games & Mini Painting Cozy Lofi OBS Overlay",
+    "metaDescription": "Frame overhead desk cameras and miniature painting close-ups with warm Cozy Lofi Café borders, project tickers, and chill Starting Soon screens.",
+    "category": "Creator",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "cozy-lofi",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=cozy-lofi#studio",
+    "tips": [
+      "Use two Webcam Frames: 16:9 for overhead painting cam and 4:3 corner cam for your face.",
+      "List current miniature kit and paint recipe in the Broadcast Live Ticker.",
+      "Cozy Lofi warm lighting reduces eye strain during long hobby streams."
+    ],
+    "faqs": [
+      {
+        "q": "Supports multiple camera frames?",
+        "a": "Yes, add multiple Browser Sources with custom ?channel= params."
+      },
+      {
+        "q": "Easy to set up?",
+        "a": "Takes 30 seconds in OBS."
+      }
+    ]
   }
 ]
