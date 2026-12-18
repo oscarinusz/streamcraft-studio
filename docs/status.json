@@ -1,7 +1,7 @@
 {
   "brand": "StreamCraft Studio",
   "version": "11.0.0",
-  "lastCloudRunUtc": "2026-12-18T12:09:55.084Z",
+  "lastCloudRunUtc": "2026-12-18T21:41:34.700Z",
   "lastPublishDate": "2026-12-18",
   "publishedNichesCount": 82,
   "queuedNichesRemaining": 58,
@@ -21,9 +21,8 @@
     },
     {
       "url": "https://streamcraftstudio.itch.io/streamcraft-studio-animated-obs-browser-source-widgets",
-      "status": 0,
-      "reachable": false,
-      "note": "AbortError"
+      "status": 429,
+      "reachable": true
     }
   ]
 }
