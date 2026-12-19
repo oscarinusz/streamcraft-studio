@@ -2540,5 +2540,67 @@
         "a": "Takes 30 seconds in OBS."
       }
     ]
+  },
+  {
+    "slug": "digital-agency-client-obs-pack",
+    "title": "Streamer Agency & Freelancer Commercial OBS Overlay License",
+    "h1": "Commercial OBS Overlay Suite for Streamer Agencies & Editors",
+    "metaDescription": "Install 42 zero-lag OBS HTML widgets and 6 StreamElements CSS themes for paying creator clients under one affordable 19€ Commercial License.",
+    "category": "Creator",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080 / 1440p",
+      "fps": "60 FPS",
+      "bitrate": "Client Spec",
+      "sourceSize": "All 7 Widget Sizes"
+    },
+    "presetQuery": "?widget=scene-screen&theme=minimal-glass#studio",
+    "tips": [
+      "Send clients clean single .html files they load as Local Files — zero ongoing tech support or broken links!",
+      "Customize client channel names, handles, and colors rapidly via HTML or URL query params.",
+      "Pro Commercial License covers unlimited client & agency broadcast installations for one 19€ purchase."
+    ],
+    "faqs": [
+      {
+        "q": "Can I deliver these customized to paying Fiverr/Upwork/agency clients?",
+        "a": "Yes! The Pro Suite includes a Commercial License for client broadcast installations (excluding raw ZIP template resale)."
+      },
+      {
+        "q": "Do clients need any plugins?",
+        "a": "No plugins, zero accounts, works out of the box in OBS."
+      }
+    ]
+  },
+  {
+    "slug": "hollow-knight-silksong-obs-overlay",
+    "title": "Metroidvania & Hollow Knight Obsidian/Minimal OBS Overlay",
+    "h1": "Metroidvania & Hollow Knight Dark Minimal OBS Overlay",
+    "metaDescription": "Moody Minimal Glass and Obsidian RPG OBS overlays that preserve dark cave contrast and boss clarity during Metroidvania runs.",
+    "category": "Gaming",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=rpg-fantasy#studio",
+    "tips": [
+      "Keep top-left soul/mask meter completely uncovered; mount cam bottom-left or top-right.",
+      "Track Pantheon or boss-hitless attempts in the Goal Bar.",
+      "60 FPS capture ensures tight platforming stays crisp."
+    ],
+    "faqs": [
+      {
+        "q": "Zero input latency added?",
+        "a": "Zero — HTML runs solely inside OBS."
+      },
+      {
+        "q": "Free theme available?",
+        "a": "Minimal Glass is free."
+      }
+    ]
   }
 ]

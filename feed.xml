@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 21:41:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:18:54 GMT</lastBuildDate>
     <item>
       <title>RetroSFX Forge — Free 8-Bit Game SFX Synth &amp; .WAV Generator (CC0)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/retro-sfx-generator.html</link>
@@ -144,6 +144,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>Metroidvania &amp; Hollow Knight Obsidian/Minimal OBS Overlay</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/hollow-knight-silksong-obs-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/hollow-knight-silksong-obs-overlay.html</guid>
+      <description>Moody Minimal Glass and Obsidian RPG OBS overlays that preserve dark cave contrast and boss clarity during Metroidvania runs.</description>
+    </item>
+    <item>
+      <title>Streamer Agency &amp; Freelancer Commercial OBS Overlay License</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/digital-agency-client-obs-pack.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/digital-agency-client-obs-pack.html</guid>
+      <description>Install 42 zero-lag OBS HTML widgets and 6 StreamElements CSS themes for paying creator clients under one affordable 19€ Commercial License.</description>
+    </item>
+    <item>
       <title>Board Games &amp; Miniature Painting Cozy OBS Overlay</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/board-games-tabletop-obs-setup.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/board-games-tabletop-obs-setup.html</guid>
@@ -190,18 +202,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/phasmophobia-horror-obs-overlay.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/phasmophobia-horror-obs-overlay.html</guid>
       <description>Preserve dark haunted-house visibility while framing your scare-cam cleanly with Minimal Glass or Tactical Esports overlays.</description>
-    </item>
-    <item>
-      <title>Palworld &amp; Survival Crafting OBS Overlay &amp; Paldeck Goal Bar</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/palworld-minimal-glass-obs.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/palworld-minimal-glass-obs.html</guid>
-      <description>Keep Palworld base UI and Pal party slots unobstructed with frosted Minimal Glass OBS overlays and Paldeck progress bars.</description>
-    </item>
-    <item>
-      <title>Final Fantasy XIV (FFXIV) Cozy &amp; RPG OBS Overlay + Chat Cover</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/final-fantasy-xiv-ff14-obs.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/final-fantasy-xiv-ff14-obs.html</guid>
-      <description>Protect party chat privacy cleanly with themed FFXIV OBS Chat Boxes, Duty Finder Starting Soon scenes, and matching webcam frames.</description>
     </item>
   </channel>
 </rss>
