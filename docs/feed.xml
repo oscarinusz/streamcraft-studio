@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 20:57:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:00:00 GMT</lastBuildDate>
     <item>
       <title>RetroSFX Forge — Free 8-Bit Game SFX Synth &amp; .WAV Generator (CC0)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/retro-sfx-generator.html</link>
@@ -144,6 +144,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>Marvel Rivals Tactical Esports OBS Webcam Frame &amp; Rank Tracker</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/marvel-rivals-esports-obs-hud.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/marvel-rivals-esports-obs-hud.html</guid>
+      <description>Aggressive crimson Tactical Esports frames and ranked climb Goal Bars tailored for Marvel Rivals 6v6 teamfight streams.</description>
+    </item>
+    <item>
+      <title>Monster Hunter Wilds Obsidian RPG OBS Overlay &amp; Hunt Goal Bar</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/monster-hunter-wilds-rpg-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/monster-hunter-wilds-rpg-obs.html</guid>
+      <description>Match Monster Hunter Wilds hunts with antique gold Obsidian RPG Starting Soon timers, crown-hunt goal bars, and lobby tickers.</description>
+    </item>
+    <item>
       <title>Metroidvania &amp; Hollow Knight Obsidian/Minimal OBS Overlay</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/hollow-knight-silksong-obs-overlay.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/hollow-knight-silksong-obs-overlay.html</guid>
@@ -190,18 +202,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/gran-turismo-f1-sim-obs.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/gran-turismo-f1-sim-obs.html</guid>
       <description>Clean Tactical Esports overlays and bottom lap-time tickers that never block F1 HUDs or steering wheel cams.</description>
-    </item>
-    <item>
-      <title>Indie JRPG &amp; Pixel Art Retro CRT OBS Overlay</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/sea-of-stars-retro-crt-obs.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/sea-of-stars-retro-crt-obs.html</guid>
-      <description>Frame turn-based JRPG battles cleanly with Retro CRT Arcade or Obsidian RPG overlays and custom 8-bit alert WAVs.</description>
-    </item>
-    <item>
-      <title>Phasmophobia Dark Minimal OBS Overlay &amp; Ghost Goal Bar</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/phasmophobia-horror-obs-overlay.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/phasmophobia-horror-obs-overlay.html</guid>
-      <description>Preserve dark haunted-house visibility while framing your scare-cam cleanly with Minimal Glass or Tactical Esports overlays.</description>
     </item>
   </channel>
 </rss>

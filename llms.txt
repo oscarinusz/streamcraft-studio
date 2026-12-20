@@ -44,7 +44,7 @@
 - [Français: Overlays OBS Gratuits et Widgets](https://oscarinusz.github.io/streamcraft-studio/fr/overlays-obs-gratuits.html)
 - [Deutsch: Kostenlose OBS Overlays & Widgets](https://oscarinusz.github.io/streamcraft-studio/de/kostenlose-obs-overlays.html)
 
-## Niche OBS Setup Guides (84)
+## Niche OBS Setup Guides (86)
 - [Niche Setups Directory](https://oscarinusz.github.io/streamcraft-studio/niches/index.html)
 - [Zero-Lag Valorant OBS Overlay & Tactical Esports HUD](https://oscarinusz.github.io/streamcraft-studio/niches/valorant-obs-overlay.html): Run a sharp Tactical Esports webcam frame, goal bar, and Starting Soon timer in OBS for Valorant without dropping a single in-game frame.
 - [Minecraft OBS Stream Overlay, Subathon Clock & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/minecraft-stream-overlay.html): Build a distraction-free Minecraft OBS overlay with transparent webcam borders, SMP event tickers, and zero-lag Starting Soon screens.
@@ -130,3 +130,5 @@
 - [Board Games & Mini Painting Cozy Lofi OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/board-games-tabletop-obs-setup.html): Frame overhead desk cameras and miniature painting close-ups with warm Cozy Lofi Café borders, project tickers, and chill Starting Soon screens.
 - [Commercial OBS Overlay Suite for Streamer Agencies & Editors](https://oscarinusz.github.io/streamcraft-studio/niches/digital-agency-client-obs-pack.html): Install 42 zero-lag OBS HTML widgets and 6 StreamElements CSS themes for paying creator clients under one affordable 19€ Commercial License.
 - [Metroidvania & Hollow Knight Dark Minimal OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/hollow-knight-silksong-obs-overlay.html): Moody Minimal Glass and Obsidian RPG OBS overlays that preserve dark cave contrast and boss clarity during Metroidvania runs.
+- [Monster Hunter Wilds Obsidian RPG OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/monster-hunter-wilds-rpg-obs.html): Match Monster Hunter Wilds hunts with antique gold Obsidian RPG Starting Soon timers, crown-hunt goal bars, and lobby tickers.
+- [Marvel Rivals Tactical Esports OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/marvel-rivals-esports-obs-hud.html): Aggressive crimson Tactical Esports frames and ranked climb Goal Bars tailored for Marvel Rivals 6v6 teamfight streams.
