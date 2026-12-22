@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 14:30:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:10:15 GMT</lastBuildDate>
     <item>
       <title>RetroSFX Forge — Free 8-Bit Game SFX Synth &amp; .WAV Generator (CC0)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/retro-sfx-generator.html</link>
@@ -144,6 +144,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>Destiny 2 Sci-Fi Cyberpunk OBS Overlay &amp; Raid Subathon Timer</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/destiny-2-cyberpunk-obs-overlay.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/destiny-2-cyberpunk-obs-overlay.html</guid>
+      <description>Neon Cyberpunk Starting Soon scenes, Day-1 raid countdown clocks, and glowing webcam borders built for Destiny 2.</description>
+    </item>
+    <item>
+      <title>Productivity, Notion &amp; Med-School Study OBS Pomodoro Setup</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/study-notion-productivity-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/study-notion-productivity-obs.html</guid>
+      <description>Track 50/10 study sprints and exam countdown goals cleanly with Minimal Glass transparent OBS timers and zero noise.</description>
+    </item>
+    <item>
       <title>Cozy VTuber Just Chatting OBS Overlay, Chat Box &amp; Goal Bar</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/vtuber-just-chatting-cozy-obs.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/vtuber-just-chatting-cozy-obs.html</guid>
@@ -190,18 +202,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/crypto-dev-hackathon-obs-setup.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/crypto-dev-hackathon-obs-setup.html</guid>
       <description>Stream weekend hackathons or SaaS build sprints with retro terminal or frosted glass countdowns, progress goal bars, and project tickers.</description>
-    </item>
-    <item>
-      <title>Co-Working &amp; Deep Work Live Stream OBS Pomodoro Overlay</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/coworking-focus-pomodoro-youtube.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/coworking-focus-pomodoro-youtube.html</guid>
-      <description>Host structured deep-work co-working streams on YouTube &amp; Twitch with transparent Pomodoro timers, Cozy Lofi scenes, and task tickers.</description>
-    </item>
-    <item>
-      <title>YouTube Video Essay &amp; Offline Recording Minimal OBS Studio</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/podcast-youtube-video-essay-obs.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/podcast-youtube-video-essay-obs.html</guid>
-      <description>Record polished YouTube talking-head tutorials and podcasts directly in OBS with pre-styled Minimal Glass webcam frames and live tickers.</description>
     </item>
   </channel>
 </rss>

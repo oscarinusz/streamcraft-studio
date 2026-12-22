@@ -2726,5 +2726,67 @@
         "a": "Yes, in Pro Suite."
       }
     ]
+  },
+  {
+    "slug": "study-notion-productivity-obs",
+    "title": "Productivity, Notion & Med-School Study OBS Pomodoro Setup",
+    "h1": "Med School & Productivity Stream OBS Pomodoro Timer",
+    "metaDescription": "Track 50/10 study sprints and exam countdown goals cleanly with Minimal Glass transparent OBS timers and zero noise.",
+    "category": "Study & Focus",
+    "recommendedWidget": "subathon-timer",
+    "recommendedTheme": "minimal-glass",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "30 FPS",
+      "bitrate": "3500–4500 kbps",
+      "sourceSize": "640 × 180"
+    },
+    "presetQuery": "?widget=subathon-timer&theme=minimal-glass#studio",
+    "tips": [
+      "Switch the Timer widget to Pomodoro mode and display exam/subject goals in the Goal Bar.",
+      "Minimal Glass stays crisp over Notion, Anki, or iPad screen-mirror captures.",
+      "Works 100% offline with zero distraction."
+    ],
+    "faqs": [
+      {
+        "q": "Free to download?",
+        "a": "Yes, Minimal Glass is 100% free."
+      },
+      {
+        "q": "Works with iPad AirPlay/capture?",
+        "a": "Yes."
+      }
+    ]
+  },
+  {
+    "slug": "destiny-2-cyberpunk-obs-overlay",
+    "title": "Destiny 2 Sci-Fi Cyberpunk OBS Overlay & Raid Subathon Timer",
+    "h1": "Destiny 2 Sci-Fi Neon OBS Overlay & Raid Timer",
+    "metaDescription": "Neon Cyberpunk Starting Soon scenes, Day-1 raid countdown clocks, and glowing webcam borders built for Destiny 2.",
+    "category": "Gaming",
+    "recommendedWidget": "subathon-timer",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "640 × 180"
+    },
+    "presetQuery": "?widget=subathon-timer&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Use the Countdown timer during Day-1 Raid contest marathons.",
+      "Keep bottom-left clear for ability energy and radar top-left.",
+      "Share Bungie ID and Discord LFG in Broadcast Live Ticker."
+    ],
+    "faqs": [
+      {
+        "q": "Safe with BattlEye?",
+        "a": "Yes, Browser Sources stay inside OBS."
+      },
+      {
+        "q": "Zero lag?",
+        "a": "Yes."
+      }
+    ]
   }
 ]

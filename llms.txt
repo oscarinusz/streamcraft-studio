@@ -44,7 +44,7 @@
 - [Français: Overlays OBS Gratuits et Widgets](https://oscarinusz.github.io/streamcraft-studio/fr/overlays-obs-gratuits.html)
 - [Deutsch: Kostenlose OBS Overlays & Widgets](https://oscarinusz.github.io/streamcraft-studio/de/kostenlose-obs-overlays.html)
 
-## Niche OBS Setup Guides (88)
+## Niche OBS Setup Guides (90)
 - [Niche Setups Directory](https://oscarinusz.github.io/streamcraft-studio/niches/index.html)
 - [Zero-Lag Valorant OBS Overlay & Tactical Esports HUD](https://oscarinusz.github.io/streamcraft-studio/niches/valorant-obs-overlay.html): Run a sharp Tactical Esports webcam frame, goal bar, and Starting Soon timer in OBS for Valorant without dropping a single in-game frame.
 - [Minecraft OBS Stream Overlay, Subathon Clock & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/minecraft-stream-overlay.html): Build a distraction-free Minecraft OBS overlay with transparent webcam borders, SMP event tickers, and zero-lag Starting Soon screens.
@@ -134,3 +134,5 @@
 - [Marvel Rivals Tactical Esports OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/marvel-rivals-esports-obs-hud.html): Aggressive crimson Tactical Esports frames and ranked climb Goal Bars tailored for Marvel Rivals 6v6 teamfight streams.
 - [Gaming News, React & Tier-List OBS Broadcast Ticker](https://oscarinusz.github.io/streamcraft-studio/niches/counter-strike-skin-case-obs.html): Frame browser tier-lists and YouTube react sessions cleanly with Minimal Glass lower-third news tickers, webcam frames, and chat boxes.
 - [Cozy Lofi VTuber Just Chatting OBS Overlay Pack](https://oscarinusz.github.io/streamcraft-studio/niches/vtuber-just-chatting-cozy-obs.html): Warm Cozy Lofi Café chat boxes, bokeh Starting Soon scenes, and transparent Goal Bars designed for cozy PNGTuber & VTuber channels.
+- [Med School & Productivity Stream OBS Pomodoro Timer](https://oscarinusz.github.io/streamcraft-studio/niches/study-notion-productivity-obs.html): Track 50/10 study sprints and exam countdown goals cleanly with Minimal Glass transparent OBS timers and zero noise.
+- [Destiny 2 Sci-Fi Neon OBS Overlay & Raid Timer](https://oscarinusz.github.io/streamcraft-studio/niches/destiny-2-cyberpunk-obs-overlay.html): Neon Cyberpunk Starting Soon scenes, Day-1 raid countdown clocks, and glowing webcam borders built for Destiny 2.
