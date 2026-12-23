@@ -44,7 +44,7 @@
 - [Français: Overlays OBS Gratuits et Widgets](https://oscarinusz.github.io/streamcraft-studio/fr/overlays-obs-gratuits.html)
 - [Deutsch: Kostenlose OBS Overlays & Widgets](https://oscarinusz.github.io/streamcraft-studio/de/kostenlose-obs-overlays.html)
 
-## Niche OBS Setup Guides (90)
+## Niche OBS Setup Guides (92)
 - [Niche Setups Directory](https://oscarinusz.github.io/streamcraft-studio/niches/index.html)
 - [Zero-Lag Valorant OBS Overlay & Tactical Esports HUD](https://oscarinusz.github.io/streamcraft-studio/niches/valorant-obs-overlay.html): Run a sharp Tactical Esports webcam frame, goal bar, and Starting Soon timer in OBS for Valorant without dropping a single in-game frame.
 - [Minecraft OBS Stream Overlay, Subathon Clock & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/minecraft-stream-overlay.html): Build a distraction-free Minecraft OBS overlay with transparent webcam borders, SMP event tickers, and zero-lag Starting Soon screens.
@@ -136,3 +136,5 @@
 - [Cozy Lofi VTuber Just Chatting OBS Overlay Pack](https://oscarinusz.github.io/streamcraft-studio/niches/vtuber-just-chatting-cozy-obs.html): Warm Cozy Lofi Café chat boxes, bokeh Starting Soon scenes, and transparent Goal Bars designed for cozy PNGTuber & VTuber channels.
 - [Med School & Productivity Stream OBS Pomodoro Timer](https://oscarinusz.github.io/streamcraft-studio/niches/study-notion-productivity-obs.html): Track 50/10 study sprints and exam countdown goals cleanly with Minimal Glass transparent OBS timers and zero noise.
 - [Destiny 2 Sci-Fi Neon OBS Overlay & Raid Timer](https://oscarinusz.github.io/streamcraft-studio/niches/destiny-2-cyberpunk-obs-overlay.html): Neon Cyberpunk Starting Soon scenes, Day-1 raid countdown clocks, and glowing webcam borders built for Destiny 2.
+- [Hardware Synth & Live Jam Cyberpunk OBS Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/spotify-music-dj-visualizer-obs.html): Frame hardware synths, modular racks, and Ableton sessions with Cyberpunk Neon overlays and 320 kbps OBS audio specs.
+- [90s Retro Terminal CRT OBS Overlay & Twitch Panels](https://oscarinusz.github.io/streamcraft-studio/niches/retro-twitch-stream-pack-90s.html): Nostalgic green phosphor CRT overlays, 4:3 webcam frames, 8-bit alert WAVs, and matching Twitch profile panels.

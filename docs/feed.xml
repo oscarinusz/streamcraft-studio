@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 22:49:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:09:33 GMT</lastBuildDate>
     <item>
       <title>RetroSFX Forge — Free 8-Bit Game SFX Synth &amp; .WAV Generator (CC0)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/retro-sfx-generator.html</link>
@@ -144,6 +144,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>90s Terminal &amp; Retro CRT Twitch Stream Overlay Pack</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/retro-twitch-stream-pack-90s.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/retro-twitch-stream-pack-90s.html</guid>
+      <description>Nostalgic green phosphor CRT overlays, 4:3 webcam frames, 8-bit alert WAVs, and matching Twitch profile panels.</description>
+    </item>
+    <item>
+      <title>Music Producer &amp; Synth Jam Cyberpunk OBS Overlay Setup</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/spotify-music-dj-visualizer-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/spotify-music-dj-visualizer-obs.html</guid>
+      <description>Frame hardware synths, modular racks, and Ableton sessions with Cyberpunk Neon overlays and 320 kbps OBS audio specs.</description>
+    </item>
+    <item>
       <title>Destiny 2 Sci-Fi Cyberpunk OBS Overlay &amp; Raid Subathon Timer</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/destiny-2-cyberpunk-obs-overlay.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/destiny-2-cyberpunk-obs-overlay.html</guid>
@@ -190,18 +202,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/digital-agency-client-obs-pack.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/digital-agency-client-obs-pack.html</guid>
       <description>Install 42 zero-lag OBS HTML widgets and 6 StreamElements CSS themes for paying creator clients under one affordable 19€ Commercial License.</description>
-    </item>
-    <item>
-      <title>Board Games &amp; Miniature Painting Cozy OBS Overlay</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/board-games-tabletop-obs-setup.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/board-games-tabletop-obs-setup.html</guid>
-      <description>Frame overhead desk cameras and miniature painting close-ups with warm Cozy Lofi Café borders, project tickers, and chill Starting Soon screens.</description>
-    </item>
-    <item>
-      <title>Hackathon &amp; Build-in-Public Live Stream OBS Overlay</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/crypto-dev-hackathon-obs-setup.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/crypto-dev-hackathon-obs-setup.html</guid>
-      <description>Stream weekend hackathons or SaaS build sprints with retro terminal or frosted glass countdowns, progress goal bars, and project tickers.</description>
     </item>
   </channel>
 </rss>

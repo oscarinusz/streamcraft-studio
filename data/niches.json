@@ -2788,5 +2788,67 @@
         "a": "Yes."
       }
     ]
+  },
+  {
+    "slug": "spotify-music-dj-visualizer-obs",
+    "title": "Music Producer & Synth Jam Cyberpunk OBS Overlay Setup",
+    "h1": "Hardware Synth & Live Jam Cyberpunk OBS Overlay",
+    "metaDescription": "Frame hardware synths, modular racks, and Ableton sessions with Cyberpunk Neon overlays and 320 kbps OBS audio specs.",
+    "category": "Aesthetic",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps + 320k Audio",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Set OBS Audio Bitrate to 320 kbps and disable any noise suppression filters on your stereo synth bus!",
+      "Frame your overhead gear camera inside the Cyberpunk Neon Webcam Frame.",
+      "List synth gear & BPM in the bottom Broadcast Ticker."
+    ],
+    "faqs": [
+      {
+        "q": "Does it interfere with ASIO audio?",
+        "a": "Zero audio interference."
+      },
+      {
+        "q": "Works on Twitch & YouTube?",
+        "a": "Yes."
+      }
+    ]
+  },
+  {
+    "slug": "retro-twitch-stream-pack-90s",
+    "title": "90s Terminal & Retro CRT Twitch Stream Overlay Pack",
+    "h1": "90s Retro Terminal CRT OBS Overlay & Twitch Panels",
+    "metaDescription": "Nostalgic green phosphor CRT overlays, 4:3 webcam frames, 8-bit alert WAVs, and matching Twitch profile panels.",
+    "category": "Aesthetic",
+    "recommendedWidget": "social-rotator",
+    "recommendedTheme": "retro-crt",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "520 × 110"
+    },
+    "presetQuery": "?widget=social-rotator&theme=retro-crt#studio",
+    "tips": [
+      "Match Retro CRT OBS widgets with our 8-bit chiptune alert .WAV generator.",
+      "Create Retro CRT Twitch About Me & Schedule panels in our Panel Maker.",
+      "Use 4:3 Webcam Frame ratio for authentic 90s broadcast proportions."
+    ],
+    "faqs": [
+      {
+        "q": "Includes Retro CRT Chat CSS?",
+        "a": "Yes, in the Pro Suite."
+      },
+      {
+        "q": "One-time price?",
+        "a": "19€ via Payhip or $19 on itch.io."
+      }
+    ]
   }
 ]
