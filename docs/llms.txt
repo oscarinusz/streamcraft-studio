@@ -44,7 +44,7 @@
 - [Français: Overlays OBS Gratuits et Widgets](https://oscarinusz.github.io/streamcraft-studio/fr/overlays-obs-gratuits.html)
 - [Deutsch: Kostenlose OBS Overlays & Widgets](https://oscarinusz.github.io/streamcraft-studio/de/kostenlose-obs-overlays.html)
 
-## Niche OBS Setup Guides (94)
+## Niche OBS Setup Guides (96)
 - [Niche Setups Directory](https://oscarinusz.github.io/streamcraft-studio/niches/index.html)
 - [Zero-Lag Valorant OBS Overlay & Tactical Esports HUD](https://oscarinusz.github.io/streamcraft-studio/niches/valorant-obs-overlay.html): Run a sharp Tactical Esports webcam frame, goal bar, and Starting Soon timer in OBS for Valorant without dropping a single in-game frame.
 - [Minecraft OBS Stream Overlay, Subathon Clock & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/minecraft-stream-overlay.html): Build a distraction-free Minecraft OBS overlay with transparent webcam borders, SMP event tickers, and zero-lag Starting Soon screens.
@@ -140,3 +140,5 @@
 - [90s Retro Terminal CRT OBS Overlay & Twitch Panels](https://oscarinusz.github.io/streamcraft-studio/niches/retro-twitch-stream-pack-90s.html): Nostalgic green phosphor CRT overlays, 4:3 webcam frames, 8-bit alert WAVs, and matching Twitch profile panels.
 - [No-Cam Gameplay Stream OBS Goal Bar, Ticker & Chat Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/no-mic-gameplay-minimal-obs.html): Make no-mic / no-webcam gameplay streams look polished and interactive using subtle Minimal Glass Goal Bars, Tickers & Chat Boxes.
 - [Zero-Lag OBS Overlays Built for Low-End PCs & Laptops](https://oscarinusz.github.io/streamcraft-studio/niches/laptop-low-end-pc-obs-overlay.html): Ditch heavy 50MB animated WebM videos that lag laptops — run tiny 6KB local HTML overlays with smooth 60fps CSS.
+- [Temporizador Subathon Gratis para OBS (Kick y Twitch en Español)](https://oscarinusz.github.io/streamcraft-studio/niches/kick-subathon-maraton-espanol.html): Configura tu reloj de Subathon en español en OBS Studio sin webs de terceros que se caigan. Incluye botones +5m y Pausa en local.
+- [Vertical 9:16 OBS Widgets for TikTok Live & YouTube Shorts](https://oscarinusz.github.io/streamcraft-studio/niches/youtube-shorts-vertical-obs-hud.html): Responsive local HTML Goal Bars, Subathon Clocks, and Social Rotators that scale automatically on 1080×1920 vertical OBS canvases.
