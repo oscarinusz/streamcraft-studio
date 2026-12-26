@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 22:34:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:57:50 GMT</lastBuildDate>
     <item>
       <title>RetroSFX Forge — Free 8-Bit Game SFX Synth &amp; .WAV Generator (CC0)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/retro-sfx-generator.html</link>
@@ -144,6 +144,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>Timer de Subathon e Overlay OBS Grátis em Português</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/subathon-tiktok-brazil-obs-pt.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/subathon-tiktok-brazil-obs-pt.html</guid>
+      <description>Crie barra de metas, moldura de webcam e timer de subathon leve em HTML para OBS Studio em português sem pagar mensalidade.</description>
+    </item>
+    <item>
+      <title>Charity Stream Countdown, Ticker &amp; Milestone Bar for OBS</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/stream-charity-tiltify-obs-hud.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/stream-charity-tiltify-obs-hud.html</guid>
+      <description>Show live fundraising progress, donor shoutouts, and marathon timers in OBS with zero fees taken from your charity drive.</description>
+    </item>
+    <item>
       <title>YouTube Shorts &amp; TikTok Live Vertical (9:16) OBS Widgets</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/youtube-shorts-vertical-obs-hud.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/youtube-shorts-vertical-obs-hud.html</guid>
@@ -190,18 +202,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/study-notion-productivity-obs.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/study-notion-productivity-obs.html</guid>
       <description>Track 50/10 study sprints and exam countdown goals cleanly with Minimal Glass transparent OBS timers and zero noise.</description>
-    </item>
-    <item>
-      <title>Cozy VTuber Just Chatting OBS Overlay, Chat Box &amp; Goal Bar</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/vtuber-just-chatting-cozy-obs.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/vtuber-just-chatting-cozy-obs.html</guid>
-      <description>Warm Cozy Lofi Café chat boxes, bokeh Starting Soon scenes, and transparent Goal Bars designed for cozy PNGTuber &amp; VTuber channels.</description>
-    </item>
-    <item>
-      <title>Gaming News &amp; Live Tier-List OBS Broadcast Ticker + Chat</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/counter-strike-skin-case-obs.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/counter-strike-skin-case-obs.html</guid>
-      <description>Frame browser tier-lists and YouTube react sessions cleanly with Minimal Glass lower-third news tickers, webcam frames, and chat boxes.</description>
     </item>
   </channel>
 </rss>
