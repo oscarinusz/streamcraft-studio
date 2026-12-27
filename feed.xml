@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 21:29:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:46:24 GMT</lastBuildDate>
     <item>
       <title>RetroSFX Forge — Free 8-Bit Game SFX Synth &amp; .WAV Generator (CC0)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/retro-sfx-generator.html</link>
@@ -144,6 +144,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>Freelancer OBS Broadcast Kit &amp; Multi-Theme Client Suite</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/stream-overlay-agency-fiverr-kit.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/stream-overlay-agency-fiverr-kit.html</guid>
+      <description>Deliver turnkey 6-theme OBS packages (Starting Soon, Webcam, Goal Bar, Ticker, Socials, Chat CSS) to creator clients with commercial rights.</description>
+    </item>
+    <item>
+      <title>Professional Zoom &amp; Google Meet Webcam Frame via OBS Virtual Camera</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/obs-virtual-camera-zoom-meet.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/obs-virtual-camera-zoom-meet.html</guid>
+      <description>Add a sleek Minimal Glass webcam frame, nameplate, and ticker to Zoom, Google Meet, or MS Teams calls in 30 seconds via OBS Virtual Camera.</description>
+    </item>
+    <item>
       <title>Timer de Subathon e Overlay OBS Grátis em Português</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/subathon-tiktok-brazil-obs-pt.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/subathon-tiktok-brazil-obs-pt.html</guid>
@@ -190,18 +202,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/spotify-music-dj-visualizer-obs.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/spotify-music-dj-visualizer-obs.html</guid>
       <description>Frame hardware synths, modular racks, and Ableton sessions with Cyberpunk Neon overlays and 320 kbps OBS audio specs.</description>
-    </item>
-    <item>
-      <title>Destiny 2 Sci-Fi Cyberpunk OBS Overlay &amp; Raid Subathon Timer</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/destiny-2-cyberpunk-obs-overlay.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/destiny-2-cyberpunk-obs-overlay.html</guid>
-      <description>Neon Cyberpunk Starting Soon scenes, Day-1 raid countdown clocks, and glowing webcam borders built for Destiny 2.</description>
-    </item>
-    <item>
-      <title>Productivity, Notion &amp; Med-School Study OBS Pomodoro Setup</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/study-notion-productivity-obs.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/study-notion-productivity-obs.html</guid>
-      <description>Track 50/10 study sprints and exam countdown goals cleanly with Minimal Glass transparent OBS timers and zero noise.</description>
     </item>
   </channel>
 </rss>
