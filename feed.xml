@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 21:57:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:12:34 GMT</lastBuildDate>
     <item>
       <title>RetroSFX Forge — Free 8-Bit Game SFX Synth &amp; .WAV Generator (CC0)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/retro-sfx-generator.html</link>
@@ -144,6 +144,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>Ludum Dare 48h Game Jam Countdown OBS Timer Overlay</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/ludum-dare-48h-game-jam-timer.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/ludum-dare-48h-game-jam-timer.html</guid>
+      <description>Track 48-hour and 72-hour Ludum Dare sprints directly in OBS with a transparent countdown clock and RetroSFX CC0 rapid prototyping links.</description>
+    </item>
+    <item>
+      <title>Godot 4 Indie GameDev Devlog OBS Overlay &amp; Shader Setup</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/godot-4-indie-gamedev-devlog-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/godot-4-indie-gamedev-devlog-obs.html</guid>
+      <description>Showcase live Godot 4 GDScript coding sessions with clean zero-lag OBS browser frames, shader dev tickers, and minimal overlays that keep the scene tree readable.</description>
+    </item>
+    <item>
       <title>Freelancer OBS Broadcast Kit &amp; Multi-Theme Client Suite</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/stream-overlay-agency-fiverr-kit.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/stream-overlay-agency-fiverr-kit.html</guid>
@@ -190,18 +202,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/no-mic-gameplay-minimal-obs.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/no-mic-gameplay-minimal-obs.html</guid>
       <description>Make no-mic / no-webcam gameplay streams look polished and interactive using subtle Minimal Glass Goal Bars, Tickers &amp; Chat Boxes.</description>
-    </item>
-    <item>
-      <title>90s Terminal &amp; Retro CRT Twitch Stream Overlay Pack</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/retro-twitch-stream-pack-90s.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/retro-twitch-stream-pack-90s.html</guid>
-      <description>Nostalgic green phosphor CRT overlays, 4:3 webcam frames, 8-bit alert WAVs, and matching Twitch profile panels.</description>
-    </item>
-    <item>
-      <title>Music Producer &amp; Synth Jam Cyberpunk OBS Overlay Setup</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/spotify-music-dj-visualizer-obs.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/spotify-music-dj-visualizer-obs.html</guid>
-      <description>Frame hardware synths, modular racks, and Ableton sessions with Cyberpunk Neon overlays and 320 kbps OBS audio specs.</description>
     </item>
   </channel>
 </rss>
