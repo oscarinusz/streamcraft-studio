@@ -44,7 +44,7 @@
 - [Français: Overlays OBS Gratuits et Widgets](https://oscarinusz.github.io/streamcraft-studio/fr/overlays-obs-gratuits.html)
 - [Deutsch: Kostenlose OBS Overlays & Widgets](https://oscarinusz.github.io/streamcraft-studio/de/kostenlose-obs-overlays.html)
 
-## Niche OBS Setup Guides (102)
+## Niche OBS Setup Guides (104)
 - [Niche Setups Directory](https://oscarinusz.github.io/streamcraft-studio/niches/index.html)
 - [Zero-Lag Valorant OBS Overlay & Tactical Esports HUD](https://oscarinusz.github.io/streamcraft-studio/niches/valorant-obs-overlay.html): Run a sharp Tactical Esports webcam frame, goal bar, and Starting Soon timer in OBS for Valorant without dropping a single in-game frame.
 - [Minecraft OBS Stream Overlay, Subathon Clock & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/minecraft-stream-overlay.html): Build a distraction-free Minecraft OBS overlay with transparent webcam borders, SMP event tickers, and zero-lag Starting Soon screens.
@@ -148,3 +148,5 @@
 - [Freelancer & Studio Broadcast Kit (6 Cohesive Themes, 42 Files)](https://oscarinusz.github.io/streamcraft-studio/niches/stream-overlay-agency-fiverr-kit.html): Deliver turnkey 6-theme OBS packages (Starting Soon, Webcam, Goal Bar, Ticker, Socials, Chat CSS) to creator clients with commercial rights.
 - [Godot 4 Devlog OBS Overlay, Live Ticker & Coding Webcam Frame](https://oscarinusz.github.io/streamcraft-studio/niches/godot-4-indie-gamedev-devlog-obs.html): Showcase live Godot 4 GDScript coding sessions with clean zero-lag OBS browser frames, shader dev tickers, and minimal overlays that keep the scene tree readable.
 - [Ludum Dare 48h Game Jam Countdown Timer & Milestone Ticker](https://oscarinusz.github.io/streamcraft-studio/niches/ludum-dare-48h-game-jam-timer.html): Track 48-hour and 72-hour Ludum Dare sprints directly in OBS with a transparent countdown clock and RetroSFX CC0 rapid prototyping links.
+- [GMTK Game Jam Countdown Clock & Feature Checklist Ticker](https://oscarinusz.github.io/streamcraft-studio/niches/gmtk-game-jam-stream-kit.html): Run clean GMTK Game Jam streams without blocking code editors using compact local HTML timers, pixel webcam frames, and itch.io submission links.
+- [Brackeys & Godot Wild Jam Countdown & Playtest Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/brackeys-game-jam-godot-obs.html): Host Godot Wild Jam or Brackeys Game Jam devlogs with a clean jam countdown clock, GitHub commit ticker, and MIT 2D shader links.
