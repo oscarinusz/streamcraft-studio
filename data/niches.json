@@ -3222,5 +3222,67 @@
         "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
       }
     ]
+  },
+  {
+    "slug": "aseprite-pixel-art-commission-obs",
+    "title": "Aseprite 2D Pixel Art Commission & Tileset Stream Overlay",
+    "h1": "Aseprite Pixel Art Stream Webcam Frame & Palette Ticker",
+    "metaDescription": "Keep your pixel grid sharp and readable during Aseprite sprite commissions with crisp 1080p lossless-text OBS layouts and transparent Minimal Glass frames.",
+    "category": "Pixel Art",
+    "recommendedWidget": "webcam-frame",
+    "recommendedTheme": "cozy-lofi",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1280 × 720"
+    },
+    "presetQuery": "?widget=webcam-frame&theme=cozy-lofi#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "metroidvania-2d-level-design-obs",
+    "title": "2D Metroidvania Level Design & Pixel Tileset Devlog OBS",
+    "h1": "2D Metroidvania Boss & Map Devlog OBS Setup",
+    "metaDescription": "Stream Metroidvania tilemap building, shader tests, and combat tuning with low-footprint local OBS overlays plus CC0 SFX & tileset kits.",
+    "category": "GameDev",
+    "recommendedWidget": "scene-screen",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1920 × 1080"
+    },
+    "presetQuery": "?widget=scene-screen&theme=rpg-fantasy#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
   }
 ]

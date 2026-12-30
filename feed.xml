@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 23:13:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:25:19 GMT</lastBuildDate>
     <item>
       <title>RetroSFX Forge — Free 8-Bit Game SFX Synth &amp; .WAV Generator (CC0)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/retro-sfx-generator.html</link>
@@ -144,6 +144,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>2D Metroidvania Level Design &amp; Pixel Tileset Devlog OBS</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/metroidvania-2d-level-design-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/metroidvania-2d-level-design-obs.html</guid>
+      <description>Stream Metroidvania tilemap building, shader tests, and combat tuning with low-footprint local OBS overlays plus CC0 SFX &amp; tileset kits.</description>
+    </item>
+    <item>
+      <title>Aseprite 2D Pixel Art Commission &amp; Tileset Stream Overlay</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/aseprite-pixel-art-commission-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/aseprite-pixel-art-commission-obs.html</guid>
+      <description>Keep your pixel grid sharp and readable during Aseprite sprite commissions with crisp 1080p lossless-text OBS layouts and transparent Minimal Glass frames.</description>
+    </item>
+    <item>
       <title>Brackeys &amp; Godot Wild Jam Dev Stream OBS Overlay</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/brackeys-game-jam-godot-obs.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/brackeys-game-jam-godot-obs.html</guid>
@@ -190,18 +202,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/stream-charity-tiltify-obs-hud.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/stream-charity-tiltify-obs-hud.html</guid>
       <description>Show live fundraising progress, donor shoutouts, and marathon timers in OBS with zero fees taken from your charity drive.</description>
-    </item>
-    <item>
-      <title>YouTube Shorts &amp; TikTok Live Vertical (9:16) OBS Widgets</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/youtube-shorts-vertical-obs-hud.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/youtube-shorts-vertical-obs-hud.html</guid>
-      <description>Responsive local HTML Goal Bars, Subathon Clocks, and Social Rotators that scale automatically on 1080×1920 vertical OBS canvases.</description>
-    </item>
-    <item>
-      <title>Cómo Hacer un Subathon en Kick o Twitch con Temporizador Gratis</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/kick-subathon-maraton-espanol.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/kick-subathon-maraton-espanol.html</guid>
-      <description>Configura tu reloj de Subathon en español en OBS Studio sin webs de terceros que se caigan. Incluye botones +5m y Pausa en local.</description>
     </item>
   </channel>
 </rss>
