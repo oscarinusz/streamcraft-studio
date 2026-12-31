@@ -3284,5 +3284,67 @@
         "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
       }
     ]
+  },
+  {
+    "slug": "roguelike-deckbuilder-indie-obs",
+    "title": "Roguelike Deckbuilder & Tactical UI Dev Stream OBS HUD",
+    "h1": "Roguelike Deckbuilder Playtest & Balance Ticker Overlay",
+    "metaDescription": "Preview card UI kits, run damage numbers, and patch notes live on stream using local HTML overlays and interactive GameForge HUD previews.",
+    "category": "GameDev",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "rpg-fantasy",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "1920 × 76"
+    },
+    "presetQuery": "?widget=live-ticker&theme=rpg-fantasy#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "survivors-like-bullet-heaven-obs",
+    "title": "Survivors-Like & Bullet Heaven Indie Stream OBS Overlay",
+    "h1": "Survivors-Like Wave Playtest Goal Bar & VFX Overlay",
+    "metaDescription": "Broadcast fast-paced Vampire Survivors-style playtests with 60fps zero-drop OBS frames, hit-stop showcases, and minimal corner tickers.",
+    "category": "Gaming",
+    "recommendedWidget": "goal-bar",
+    "recommendedTheme": "tactical-esports",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps",
+      "sourceSize": "800 × 160"
+    },
+    "presetQuery": "?widget=goal-bar&theme=tactical-esports#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
   }
 ]

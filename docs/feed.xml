@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 23:54:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:27:14 GMT</lastBuildDate>
     <item>
       <title>RetroSFX Forge — Free 8-Bit Game SFX Synth &amp; .WAV Generator (CC0)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/retro-sfx-generator.html</link>
@@ -144,6 +144,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>Survivors-Like &amp; Bullet Heaven Indie Stream OBS Overlay</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/survivors-like-bullet-heaven-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/survivors-like-bullet-heaven-obs.html</guid>
+      <description>Broadcast fast-paced Vampire Survivors-style playtests with 60fps zero-drop OBS frames, hit-stop showcases, and minimal corner tickers.</description>
+    </item>
+    <item>
+      <title>Roguelike Deckbuilder &amp; Tactical UI Dev Stream OBS HUD</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/roguelike-deckbuilder-indie-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/roguelike-deckbuilder-indie-obs.html</guid>
+      <description>Preview card UI kits, run damage numbers, and patch notes live on stream using local HTML overlays and interactive GameForge HUD previews.</description>
+    </item>
+    <item>
       <title>2D Metroidvania Level Design &amp; Pixel Tileset Devlog OBS</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/metroidvania-2d-level-design-obs.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/metroidvania-2d-level-design-obs.html</guid>
@@ -190,18 +202,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/obs-virtual-camera-zoom-meet.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/obs-virtual-camera-zoom-meet.html</guid>
       <description>Add a sleek Minimal Glass webcam frame, nameplate, and ticker to Zoom, Google Meet, or MS Teams calls in 30 seconds via OBS Virtual Camera.</description>
-    </item>
-    <item>
-      <title>Timer de Subathon e Overlay OBS Grátis em Português</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/subathon-tiktok-brazil-obs-pt.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/subathon-tiktok-brazil-obs-pt.html</guid>
-      <description>Crie barra de metas, moldura de webcam e timer de subathon leve em HTML para OBS Studio em português sem pagar mensalidade.</description>
-    </item>
-    <item>
-      <title>Charity Stream Countdown, Ticker &amp; Milestone Bar for OBS</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/stream-charity-tiltify-obs-hud.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/stream-charity-tiltify-obs-hud.html</guid>
-      <description>Show live fundraising progress, donor shoutouts, and marathon timers in OBS with zero fees taken from your charity drive.</description>
     </item>
   </channel>
 </rss>

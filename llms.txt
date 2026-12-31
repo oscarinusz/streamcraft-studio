@@ -44,7 +44,7 @@
 - [Français: Overlays OBS Gratuits et Widgets](https://oscarinusz.github.io/streamcraft-studio/fr/overlays-obs-gratuits.html)
 - [Deutsch: Kostenlose OBS Overlays & Widgets](https://oscarinusz.github.io/streamcraft-studio/de/kostenlose-obs-overlays.html)
 
-## Niche OBS Setup Guides (106)
+## Niche OBS Setup Guides (108)
 - [Niche Setups Directory](https://oscarinusz.github.io/streamcraft-studio/niches/index.html)
 - [Zero-Lag Valorant OBS Overlay & Tactical Esports HUD](https://oscarinusz.github.io/streamcraft-studio/niches/valorant-obs-overlay.html): Run a sharp Tactical Esports webcam frame, goal bar, and Starting Soon timer in OBS for Valorant without dropping a single in-game frame.
 - [Minecraft OBS Stream Overlay, Subathon Clock & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/minecraft-stream-overlay.html): Build a distraction-free Minecraft OBS overlay with transparent webcam borders, SMP event tickers, and zero-lag Starting Soon screens.
@@ -152,3 +152,5 @@
 - [Brackeys & Godot Wild Jam Countdown & Playtest Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/brackeys-game-jam-godot-obs.html): Host Godot Wild Jam or Brackeys Game Jam devlogs with a clean jam countdown clock, GitHub commit ticker, and MIT 2D shader links.
 - [Aseprite Pixel Art Stream Webcam Frame & Palette Ticker](https://oscarinusz.github.io/streamcraft-studio/niches/aseprite-pixel-art-commission-obs.html): Keep your pixel grid sharp and readable during Aseprite sprite commissions with crisp 1080p lossless-text OBS layouts and transparent Minimal Glass frames.
 - [2D Metroidvania Boss & Map Devlog OBS Setup](https://oscarinusz.github.io/streamcraft-studio/niches/metroidvania-2d-level-design-obs.html): Stream Metroidvania tilemap building, shader tests, and combat tuning with low-footprint local OBS overlays plus CC0 SFX & tileset kits.
+- [Roguelike Deckbuilder Playtest & Balance Ticker Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/roguelike-deckbuilder-indie-obs.html): Preview card UI kits, run damage numbers, and patch notes live on stream using local HTML overlays and interactive GameForge HUD previews.
+- [Survivors-Like Wave Playtest Goal Bar & VFX Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/survivors-like-bullet-heaven-obs.html): Broadcast fast-paced Vampire Survivors-style playtests with 60fps zero-drop OBS frames, hit-stop showcases, and minimal corner tickers.
