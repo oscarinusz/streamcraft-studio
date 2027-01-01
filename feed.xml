@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 23:14:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:47:34 GMT</lastBuildDate>
     <item>
       <title>RetroSFX Forge — Free 8-Bit Game SFX Synth &amp; .WAV Generator (CC0)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/retro-sfx-generator.html</link>
@@ -144,6 +144,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>16x16 Dungeon Crawler &amp; Traps Devlog OBS CRT Setup</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/dungeon-crawler-16x16-devlog-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/dungeon-crawler-16x16-devlog-obs.html</guid>
+      <description>Showcase crisp pixel dungeons and animated traps with Retro CRT OBS headers, compact camera borders, and itch.io wishlist goal bars.</description>
+    </item>
+    <item>
+      <title>Cozy Farming Sim Devlog &amp; Pixel RPG Asset OBS Overlay</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/cozy-farming-sim-indie-devlog.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/cozy-farming-sim-indie-devlog.html</guid>
+      <description>Match Stardew-inspired cozy devlogs with warm amber Cozy Lofi OBS scenes, seasonal sprite showcases, and relaxing focus clocks.</description>
+    </item>
+    <item>
       <title>Survivors-Like &amp; Bullet Heaven Indie Stream OBS Overlay</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/survivors-like-bullet-heaven-obs.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/survivors-like-bullet-heaven-obs.html</guid>
@@ -190,18 +202,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/godot-4-indie-gamedev-devlog-obs.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/godot-4-indie-gamedev-devlog-obs.html</guid>
       <description>Showcase live Godot 4 GDScript coding sessions with clean zero-lag OBS browser frames, shader dev tickers, and minimal overlays that keep the scene tree readable.</description>
-    </item>
-    <item>
-      <title>Freelancer OBS Broadcast Kit &amp; Multi-Theme Client Suite</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/stream-overlay-agency-fiverr-kit.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/stream-overlay-agency-fiverr-kit.html</guid>
-      <description>Deliver turnkey 6-theme OBS packages (Starting Soon, Webcam, Goal Bar, Ticker, Socials, Chat CSS) to creator clients with commercial rights.</description>
-    </item>
-    <item>
-      <title>Professional Zoom &amp; Google Meet Webcam Frame via OBS Virtual Camera</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/obs-virtual-camera-zoom-meet.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/obs-virtual-camera-zoom-meet.html</guid>
-      <description>Add a sleek Minimal Glass webcam frame, nameplate, and ticker to Zoom, Google Meet, or MS Teams calls in 30 seconds via OBS Virtual Camera.</description>
     </item>
   </channel>
 </rss>

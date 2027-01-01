@@ -44,7 +44,7 @@
 - [Français: Overlays OBS Gratuits et Widgets](https://oscarinusz.github.io/streamcraft-studio/fr/overlays-obs-gratuits.html)
 - [Deutsch: Kostenlose OBS Overlays & Widgets](https://oscarinusz.github.io/streamcraft-studio/de/kostenlose-obs-overlays.html)
 
-## Niche OBS Setup Guides (108)
+## Niche OBS Setup Guides (110)
 - [Niche Setups Directory](https://oscarinusz.github.io/streamcraft-studio/niches/index.html)
 - [Zero-Lag Valorant OBS Overlay & Tactical Esports HUD](https://oscarinusz.github.io/streamcraft-studio/niches/valorant-obs-overlay.html): Run a sharp Tactical Esports webcam frame, goal bar, and Starting Soon timer in OBS for Valorant without dropping a single in-game frame.
 - [Minecraft OBS Stream Overlay, Subathon Clock & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/minecraft-stream-overlay.html): Build a distraction-free Minecraft OBS overlay with transparent webcam borders, SMP event tickers, and zero-lag Starting Soon screens.
@@ -154,3 +154,5 @@
 - [2D Metroidvania Boss & Map Devlog OBS Setup](https://oscarinusz.github.io/streamcraft-studio/niches/metroidvania-2d-level-design-obs.html): Stream Metroidvania tilemap building, shader tests, and combat tuning with low-footprint local OBS overlays plus CC0 SFX & tileset kits.
 - [Roguelike Deckbuilder Playtest & Balance Ticker Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/roguelike-deckbuilder-indie-obs.html): Preview card UI kits, run damage numbers, and patch notes live on stream using local HTML overlays and interactive GameForge HUD previews.
 - [Survivors-Like Wave Playtest Goal Bar & VFX Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/survivors-like-bullet-heaven-obs.html): Broadcast fast-paced Vampire Survivors-style playtests with 60fps zero-drop OBS frames, hit-stop showcases, and minimal corner tickers.
+- [Cozy Farming Sim Indie Devlog Scene & Pomodoro Clock](https://oscarinusz.github.io/streamcraft-studio/niches/cozy-farming-sim-indie-devlog.html): Match Stardew-inspired cozy devlogs with warm amber Cozy Lofi OBS scenes, seasonal sprite showcases, and relaxing focus clocks.
+- [16x16 Dungeon Tileset & Pixel Crawler Devlog Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/dungeon-crawler-16x16-devlog-obs.html): Showcase crisp pixel dungeons and animated traps with Retro CRT OBS headers, compact camera borders, and itch.io wishlist goal bars.
