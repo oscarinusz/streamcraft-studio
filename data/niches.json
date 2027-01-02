@@ -3408,5 +3408,67 @@
         "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
       }
     ]
+  },
+  {
+    "slug": "chiptune-8bit-famitracker-stream",
+    "title": "8-Bit Chiptune Music Production & BeepBox Stream Overlay",
+    "h1": "8-Bit Chiptune Composer & Retro SFX Live Stream HUD",
+    "metaDescription": "Show DAW piano rolls and hardware chiptune trackers cleanly with Retro CRT corner tickers, sub goals, and local WAV synth downloads.",
+    "category": "Music",
+    "recommendedWidget": "live-ticker",
+    "recommendedTheme": "retro-crt",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "5000 kbps (320k Audio)",
+      "sourceSize": "1920 × 76"
+    },
+    "presetQuery": "?widget=live-ticker&theme=retro-crt#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
+  },
+  {
+    "slug": "game-audio-sfx-foley-obs",
+    "title": "Indie Game Sound Design & Retro SFX Synthesis Stream Kit",
+    "h1": "Game Audio Foley & .WAV SFX Synthesis Stream Overlay",
+    "metaDescription": "Design retro SFX, boss stingers, and looping town themes live without DAW CPU spikes using lightweight GPU-friendly local OBS overlays.",
+    "category": "Audio",
+    "recommendedWidget": "social-rotator",
+    "recommendedTheme": "cyberpunk-neon",
+    "obsSpec": {
+      "resolution": "1920 × 1080",
+      "fps": "60 FPS",
+      "bitrate": "6000 kbps (320k Audio)",
+      "sourceSize": "520 × 110"
+    },
+    "presetQuery": "?widget=social-rotator&theme=cyberpunk-neon#studio",
+    "tips": [
+      "Add the exported .html widget via OBS Studio -> Sources -> Browser -> Local file for zero external server lag.",
+      "Pair with our Free 17 Browser Tools (RetroSFX 8-Bit .WAV Synth, Godot 4 Shader Playground & Tileset Previewer).",
+      "Unlock all 6 Pro Themes + 550+ Commercial Game Assets in the 19 EUR All-10-Packs Mega Bundle."
+    ],
+    "faqs": [
+      {
+        "q": "Does this overlay drop FPS in OBS?",
+        "a": "No — pure GPU-accelerated CSS transforms and local HTML use near-zero CPU."
+      },
+      {
+        "q": "Can I edit colors, text and handles?",
+        "a": "Yes — customize live in the Studio or pass URL query overrides before exporting."
+      }
+    ]
   }
 ]

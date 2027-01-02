@@ -44,7 +44,7 @@
 - [Français: Overlays OBS Gratuits et Widgets](https://oscarinusz.github.io/streamcraft-studio/fr/overlays-obs-gratuits.html)
 - [Deutsch: Kostenlose OBS Overlays & Widgets](https://oscarinusz.github.io/streamcraft-studio/de/kostenlose-obs-overlays.html)
 
-## Niche OBS Setup Guides (110)
+## Niche OBS Setup Guides (112)
 - [Niche Setups Directory](https://oscarinusz.github.io/streamcraft-studio/niches/index.html)
 - [Zero-Lag Valorant OBS Overlay & Tactical Esports HUD](https://oscarinusz.github.io/streamcraft-studio/niches/valorant-obs-overlay.html): Run a sharp Tactical Esports webcam frame, goal bar, and Starting Soon timer in OBS for Valorant without dropping a single in-game frame.
 - [Minecraft OBS Stream Overlay, Subathon Clock & Goal Bar](https://oscarinusz.github.io/streamcraft-studio/niches/minecraft-stream-overlay.html): Build a distraction-free Minecraft OBS overlay with transparent webcam borders, SMP event tickers, and zero-lag Starting Soon screens.
@@ -156,3 +156,5 @@
 - [Survivors-Like Wave Playtest Goal Bar & VFX Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/survivors-like-bullet-heaven-obs.html): Broadcast fast-paced Vampire Survivors-style playtests with 60fps zero-drop OBS frames, hit-stop showcases, and minimal corner tickers.
 - [Cozy Farming Sim Indie Devlog Scene & Pomodoro Clock](https://oscarinusz.github.io/streamcraft-studio/niches/cozy-farming-sim-indie-devlog.html): Match Stardew-inspired cozy devlogs with warm amber Cozy Lofi OBS scenes, seasonal sprite showcases, and relaxing focus clocks.
 - [16x16 Dungeon Tileset & Pixel Crawler Devlog Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/dungeon-crawler-16x16-devlog-obs.html): Showcase crisp pixel dungeons and animated traps with Retro CRT OBS headers, compact camera borders, and itch.io wishlist goal bars.
+- [8-Bit Chiptune Composer & Retro SFX Live Stream HUD](https://oscarinusz.github.io/streamcraft-studio/niches/chiptune-8bit-famitracker-stream.html): Show DAW piano rolls and hardware chiptune trackers cleanly with Retro CRT corner tickers, sub goals, and local WAV synth downloads.
+- [Game Audio Foley & .WAV SFX Synthesis Stream Overlay](https://oscarinusz.github.io/streamcraft-studio/niches/game-audio-sfx-foley-obs.html): Design retro SFX, boss stingers, and looping town themes live without DAW CPU spikes using lightweight GPU-friendly local OBS overlays.

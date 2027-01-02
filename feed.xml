@@ -4,7 +4,7 @@
     <title>StreamCraft Studio — Free OBS Widgets &amp; Streamer Guides</title>
     <link>https://oscarinusz.github.io/streamcraft-studio/</link>
     <description>Zero-lag local HTML OBS widgets, 10 free creator tools, GameForge Kit, and niche OBS setup guides.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 23:20:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:15:01 GMT</lastBuildDate>
     <item>
       <title>RetroSFX Forge — Free 8-Bit Game SFX Synth &amp; .WAV Generator (CC0)</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/tools/retro-sfx-generator.html</link>
@@ -144,6 +144,18 @@
       <description>Calculate NVENC/x264 bitrate, Twitch vs Kick vs YouTube payouts, Subathon runtime &amp; sponsor rates.</description>
     </item>
     <item>
+      <title>Indie Game Sound Design &amp; Retro SFX Synthesis Stream Kit</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/game-audio-sfx-foley-obs.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/game-audio-sfx-foley-obs.html</guid>
+      <description>Design retro SFX, boss stingers, and looping town themes live without DAW CPU spikes using lightweight GPU-friendly local OBS overlays.</description>
+    </item>
+    <item>
+      <title>8-Bit Chiptune Music Production &amp; BeepBox Stream Overlay</title>
+      <link>https://oscarinusz.github.io/streamcraft-studio/niches/chiptune-8bit-famitracker-stream.html</link>
+      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/chiptune-8bit-famitracker-stream.html</guid>
+      <description>Show DAW piano rolls and hardware chiptune trackers cleanly with Retro CRT corner tickers, sub goals, and local WAV synth downloads.</description>
+    </item>
+    <item>
       <title>16x16 Dungeon Crawler &amp; Traps Devlog OBS CRT Setup</title>
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/dungeon-crawler-16x16-devlog-obs.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/dungeon-crawler-16x16-devlog-obs.html</guid>
@@ -190,18 +202,6 @@
       <link>https://oscarinusz.github.io/streamcraft-studio/niches/gmtk-game-jam-stream-kit.html</link>
       <guid>https://oscarinusz.github.io/streamcraft-studio/niches/gmtk-game-jam-stream-kit.html</guid>
       <description>Run clean GMTK Game Jam streams without blocking code editors using compact local HTML timers, pixel webcam frames, and itch.io submission links.</description>
-    </item>
-    <item>
-      <title>Ludum Dare 48h Game Jam Countdown OBS Timer Overlay</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/ludum-dare-48h-game-jam-timer.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/ludum-dare-48h-game-jam-timer.html</guid>
-      <description>Track 48-hour and 72-hour Ludum Dare sprints directly in OBS with a transparent countdown clock and RetroSFX CC0 rapid prototyping links.</description>
-    </item>
-    <item>
-      <title>Godot 4 Indie GameDev Devlog OBS Overlay &amp; Shader Setup</title>
-      <link>https://oscarinusz.github.io/streamcraft-studio/niches/godot-4-indie-gamedev-devlog-obs.html</link>
-      <guid>https://oscarinusz.github.io/streamcraft-studio/niches/godot-4-indie-gamedev-devlog-obs.html</guid>
-      <description>Showcase live Godot 4 GDScript coding sessions with clean zero-lag OBS browser frames, shader dev tickers, and minimal overlays that keep the scene tree readable.</description>
     </item>
   </channel>
 </rss>
